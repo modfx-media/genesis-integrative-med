@@ -13,7 +13,11 @@ export function middleware(request: NextRequest) {
     return NextResponse.next();
   }
   if (pathname !== "/" && !pathname.endsWith("/")) {
-    const url = request.nextUrl.clone();
+    // Build the target from the raw request URL, not request.nextUrl. With
+    // trailingSlash: true, NextURL strips the trailing slash again when it is
+    // serialised, so cloning nextUrl produced a 308 back to the same
+    // slash-less URL (a self-redirect loop on /contact, /services, etc.).
+    const url = new URL(request.url);
     url.pathname = `${pathname}/`;
     return NextResponse.redirect(url, 308);
   }

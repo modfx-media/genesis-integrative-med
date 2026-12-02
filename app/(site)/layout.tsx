@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import { MotionConfig } from "motion/react";
 import Script from "next/script";
 
+import LeadTracking from "@/app/components/analytics/LeadTracking";
 import BookNowBanner from "@/app/components/BookNowBanner";
 import BookingPopupProvider from "@/app/components/booking/BookingPopupProvider";
 import Footer from "@/app/components/Footer";
@@ -124,6 +125,7 @@ export default async function RootLayout({
             <BookNowBanner />
           </BookingPopupProvider>
         </MotionConfig>
+        <LeadTracking />
         <Script
           async
           src="https://www.googletagmanager.com/gtag/js?id=G-ECJR0J4REF"
