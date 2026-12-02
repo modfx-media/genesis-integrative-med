@@ -1,39 +1,21 @@
-import { isFiveStarReview, type GoogleReview, type GoogleReviewsMeta } from "./reviews";
+import type { GoogleReview, GoogleReviewsMeta } from "./reviews";
 
+// Review and AggregateRating markup was removed. Google does not show
+// review stars for a business's own reviews of itself (self-serving
+// reviews on LocalBusiness/Organization), and the policy risk is not worth
+// it. The visible Google reviews on the site are unchanged. The arguments
+// are kept so existing callers do not have to change.
 export function buildGoogleReviewsJsonLd(
   reviews: GoogleReview[],
   meta: GoogleReviewsMeta,
 ) {
-  const visible = reviews.filter(isFiveStarReview);
+  void reviews;
+  void meta;
 
   return {
     "@context": "https://schema.org",
     "@type": "MedicalClinic",
     name: "Genesis Integrative Medicine",
     url: "https://genesisintegrativemed.com/",
-    ...(meta.rating > 0 && meta.reviewCount > 0
-      ? {
-          aggregateRating: {
-            "@type": "AggregateRating",
-            ratingValue: meta.rating,
-            reviewCount: meta.reviewCount,
-            bestRating: "5",
-          },
-        }
-      : {}),
-    ...(visible.length > 0
-      ? {
-          review: visible.map((review) => ({
-            "@type": "Review",
-            author: { "@type": "Person", name: review.name },
-            reviewRating: {
-              "@type": "Rating",
-              ratingValue: "5",
-              bestRating: "5",
-            },
-            reviewBody: review.quote,
-          })),
-        }
-      : {}),
   };
 }

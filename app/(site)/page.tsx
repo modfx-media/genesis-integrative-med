@@ -214,19 +214,8 @@ const medicalClinicJsonLd = {
 
 export default async function Home() {
   const { meta } = await getDisplayedGoogleReviews();
-  const clinicJsonLd = {
-    ...medicalClinicJsonLd,
-    ...(meta.rating > 0 && meta.reviewCount > 0
-      ? {
-          aggregateRating: {
-            "@type": "AggregateRating",
-            ratingValue: meta.rating,
-            reviewCount: meta.reviewCount,
-            bestRating: "5",
-          },
-        }
-      : {}),
-  };
+  // No star-rating markup here: self-serving review schema was removed.
+  const clinicJsonLd = medicalClinicJsonLd;
 
   return (
     <CMSRoute path={"/"}>
