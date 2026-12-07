@@ -38,6 +38,20 @@ export const LEGACY_POST_SLUGS = [
   "losing-weight-lowers-your-risk-of-these-common-conditions",
   "break-free-from-chronic-pain-how-noninvasive-pain-care-in-geneva-il-is-changing-lives",
   "do-i-have-plantar-fasciitis",
+  // Batch A (Dec 2026): root slugs that still returned 404 on 7 Dec 2026
+  // although the migrated post is live at /blog/<slug>/ (GSC impressions in
+  // Aug-Sep 2026; verified with curl).
+  "arthritis-pain-without-relying-surgery",
+  "avoid-knee-surgery-in-geneva-with-regenerative-options",
+  "cold-laser-therapy-for-knee-pain-in-geneva",
+  "cold-laser-therapy-for-arthritis-pain",
+  "everyday-habits-knee-pain-worse",
+  "living-with-neuropathy-when-seek-treatment",
+  "non-surgical-back-pain-treatment-therapies",
+  "say-goodbye-to-chronic-pain-how-cold-laser-therapy-in-geneva-can-transform-your-life",
+  "shockwave-and-cold-laser-heel-pain",
+  "turning-to-shockwave-therapy-for-tendonitis",
+  "when-shoulder-pain-demands-specialist",
 ] as const;
 
 export const LEGACY_ONE_OFF_REDIRECTS = [
@@ -47,6 +61,27 @@ export const LEGACY_ONE_OFF_REDIRECTS = [
     // published service route).
     sourceSlug: "improve-your-overall-wellness-with-iv-nutrition-therapy",
     destination: "/services/",
+  },
+] as const;
+
+/**
+ * Retired site routes (not WordPress slugs). Each source path is given
+ * without slashes; both the slashed and slash-less forms 301 in one hop.
+ */
+export const RETIRED_ROUTE_REDIRECTS = [
+  {
+    // Service page was removed in the Aug 2026 rebuild and now 404s (GSC:
+    // 236 impressions Aug 11-Sep 7 2026). No IV service page exists on the
+    // live site, so it follows the IV-nutrition blog post to the services
+    // index, the same destination already used above.
+    sourcePath: "services/iv-nutrition-therapy",
+    destination: "/services/",
+  },
+  {
+    // Duplicate of /conditions-treated/sciatica/ (same title, description
+    // and H1). Google reports it "Crawled - currently not indexed".
+    sourcePath: "services/sciatica",
+    destination: "/conditions-treated/sciatica/",
   },
 ] as const;
 
@@ -71,5 +106,20 @@ export function buildLegacyRedirects(): LegacyRedirect[] {
     ...LEGACY_ONE_OFF_REDIRECTS.flatMap((entry) =>
       pair(entry.sourceSlug, entry.destination),
     ),
+    ...RETIRED_ROUTE_REDIRECTS.flatMap((entry) =>
+      pair(entry.sourcePath, entry.destination),
+    ),
   ];
+}
+
+/**
+ * Slashed source paths of every redirect. A URL that redirects must never be
+ * listed in the sitemap.
+ */
+export function redirectSourcePaths(): Set<string> {
+  return new Set(
+    buildLegacyRedirects()
+      .map((item) => item.source)
+      .filter((source) => source.endsWith("/")),
+  );
 }

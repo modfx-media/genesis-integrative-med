@@ -5,6 +5,8 @@ import {
   buildLegacyRedirects,
   LEGACY_ONE_OFF_REDIRECTS,
   LEGACY_POST_SLUGS,
+  redirectSourcePaths,
+  RETIRED_ROUTE_REDIRECTS,
 } from "./legacy-redirects";
 
 test("legacy post slugs are unique and non-empty", () => {
@@ -47,7 +49,10 @@ test("buildLegacyRedirects emits single-hop 301s with no chains or loops", () =>
   assert.equal(new Set(sources).size, sources.length);
   assert.equal(
     redirects.length,
-    (LEGACY_POST_SLUGS.length + LEGACY_ONE_OFF_REDIRECTS.length) * 2,
+    (LEGACY_POST_SLUGS.length +
+      LEGACY_ONE_OFF_REDIRECTS.length +
+      RETIRED_ROUTE_REDIRECTS.length) *
+      2,
   );
 
   for (const item of redirects) {
@@ -69,4 +74,50 @@ test("buildLegacyRedirects emits single-hop 301s with no chains or loops", () =>
     assert.equal(slash.destination, dest);
     assert.equal(bare.destination, dest);
   }
+});
+
+test("batch A: the 11 remaining root slugs map 1:1 to their /blog/ posts", () => {
+  const batchA = [
+    "arthritis-pain-without-relying-surgery",
+    "avoid-knee-surgery-in-geneva-with-regenerative-options",
+    "cold-laser-therapy-for-knee-pain-in-geneva",
+    "cold-laser-therapy-for-arthritis-pain",
+    "everyday-habits-knee-pain-worse",
+    "living-with-neuropathy-when-seek-treatment",
+    "non-surgical-back-pain-treatment-therapies",
+    "say-goodbye-to-chronic-pain-how-cold-laser-therapy-in-geneva-can-transform-your-life",
+    "shockwave-and-cold-laser-heel-pain",
+    "turning-to-shockwave-therapy-for-tendonitis",
+    "when-shoulder-pain-demands-specialist",
+  ];
+  const all = new Set<string>(LEGACY_POST_SLUGS);
+  assert.equal(LEGACY_POST_SLUGS.length, 36);
+  for (const slug of batchA) assert.ok(all.has(slug), slug);
+});
+
+test("batch A: retired service routes 301 in one hop to live pages", () => {
+  const redirects = buildLegacyRedirects();
+  const expect: Record<string, string> = {
+    "/services/iv-nutrition-therapy/": "/services/",
+    "/services/iv-nutrition-therapy": "/services/",
+    "/services/sciatica/": "/conditions-treated/sciatica/",
+    "/services/sciatica": "/conditions-treated/sciatica/",
+  };
+  for (const [source, destination] of Object.entries(expect)) {
+    const hit = redirects.find((item) => item.source === source);
+    assert.ok(hit, source);
+    assert.equal(hit.destination, destination);
+    assert.equal(hit.statusCode, 301);
+  }
+});
+
+test("redirect sources are slashed and cover the retired routes (kept out of the sitemap)", () => {
+  const sources = redirectSourcePaths();
+  assert.ok(sources.has("/services/sciatica/"));
+  assert.ok(sources.has("/services/iv-nutrition-therapy/"));
+  assert.ok(sources.has("/best-peptides-weight-loss/"));
+  for (const source of sources) assert.ok(source.endsWith("/"));
+  // Live destinations must never be treated as redirect sources.
+  assert.equal(sources.has("/conditions-treated/sciatica/"), false);
+  assert.equal(sources.has("/services/"), false);
 });

@@ -2,10 +2,11 @@ import type { MetadataRoute } from "next";
 
 import { CONDITIONS_SUBNAV, SERVICES_SUBNAV } from "@/app/lib/site-config";
 import { AREA_CITIES, AREA_TOPICS, areaCityUrlPath, areaComboUrlPath } from "@/app/lib/areas-we-serve-content";
-import { pageHref, postHref, POSTS_PER_PAGE } from "@/app/lib/blog-content";
+import { postHref } from "@/app/lib/blog-content";
 import { getPublishedBlogSlugs } from "@/app/lib/ranked/posts";
 import { queryPublishedPagesForSitemap, queryPublishedPostsForSitemap } from "@/lib/cms/queries";
 import { toPublicPath } from "@/lib/cms/urls";
+import { redirectSourcePaths } from "@/lib/legacy-redirects";
 
 
 export const revalidate = 300;
@@ -92,12 +93,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const p = postHref(slug);
     return url(p, "monthly", 0.6, lastMod.get(p));
   });
-  const total = Math.max(1, Math.ceil(slugs.length / POSTS_PER_PAGE));
-  const blogPaginationPages: Entry[] = [];
-  for (let page = 2; page <= total; page += 1) {
-    blogPaginationPages.push(url(pageHref(page), "weekly", 0.4));
-  }
+  // Blog pagination (/blog/page/N/) stays live and crawlable through the
+  // on-page links, but is not listed: it has no search demand of its own.
 
+  const redirected = redirectSourcePaths();
   const combined = [
     ...staticPages,
     ...servicePages,
@@ -105,10 +104,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...areaCityPages,
     ...areaComboPages,
     ...blogPostPages,
-    ...blogPaginationPages,
   ].filter((entry) => {
     const path = entry.url.replace(SITE_URL, "") || "/";
-    return !skip.has(path);
+    return !skip.has(path) && !redirected.has(path);
   });
 
   return combined;
