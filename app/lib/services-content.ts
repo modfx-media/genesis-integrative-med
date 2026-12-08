@@ -943,7 +943,7 @@ export const PEPTIDE_WEIGHT_LOSS_CONTENT: ServicePageContent = {
     h1: "Medical Weight Loss Program",
     subtitle: "Medical Weight Loss in Geneva",
     intro:
-      "Welcome to Genesis Integrative Medicine, where we redefine the journey to a healthier, more vibrant you. Our cutting-edge services cater to those seeking effective and non-invasive weight loss treatments. Explore the transformative power of our Lipotropic Peptides and Lipo Laser Therapy. Visit Genesis Integrative Medicine today!",
+      "Welcome to Genesis Integrative Medicine, where we redefine the journey to a healthier, more vibrant you. Our cutting-edge services cater to those seeking effective and non-invasive weight loss treatments. Explore the transformative power of our Lipotropic Peptides. Visit Genesis Integrative Medicine today!",
   },
   highlights: [
     { icon: "target", label: "Metabolism reset", note: "Not just speed-up" },
@@ -960,7 +960,7 @@ export const PEPTIDE_WEIGHT_LOSS_CONTENT: ServicePageContent = {
   serviceJsonLd: {
     name: "Medical Weight Loss Program",
     description:
-      "A doctor-directed medical weight loss program combining Lipotropic Peptides and Lipo Laser Therapy to reset metabolism and reduce stubborn fat naturally.",
+      "A doctor-directed medical weight loss program using Lipotropic Peptides to reset metabolism and reduce stubborn fat naturally.",
     canonicalServiceUrl:
       "https://genesisintegrativemed.com/services/peptide-weight-loss/",
   },
@@ -972,21 +972,6 @@ export const PEPTIDE_WEIGHT_LOSS_CONTENT: ServicePageContent = {
         "Lipotropic compounds are a combination of amino acids, vitamins, and minerals that help metabolize fat in the body. Lipotropic peptides can speed up the process of fat breakdown and enhance your weight loss results.",
       ],
     },
-    {
-      kind: "prose",
-      heading: "Lipo Laser Therapy",
-      image: {
-        src: "/images/services/peptide/lipo-laser.webp",
-        alt: "Lipo laser therapy for body contouring",
-        width: 1200,
-        height: 800,
-      },
-      paragraphs: [
-        "Lipo Laser Therapy is a safe and non-invasive form of body sculpting. It reduces inches from your body by eliminating fat cells. Treatments target specific parts of the body using advanced laser technology that is virtually painless with little to no down time.",
-        "This non-invasive approach leverages laser energy to penetrate deep into adipose tissue, promoting the release of stored fat. Witness the magic unfold as your body naturally eliminates these fat cells, leaving you with noticeable and lasting results.",
-      ],
-    },
-
     {
       kind: "prose",
       heading: "About Our Medical Weight Loss Program",
@@ -1047,13 +1032,6 @@ export const PEPTIDE_WEIGHT_LOSS_CONTENT: ServicePageContent = {
       ],
     },
     {
-      kind: "prose",
-      heading: "invisa-RED\u2122 Laser Technology",
-      paragraphs: [
-        "invisa-RED\u2122 is the latest innovation in body slimming laser lipo technology that can be used to shorten the time it takes to reach your desired weight loss goal. Treatments are safe, non-invasive alternative to traditional fat reduction procedures. Each session removes up to an inch of unwanted fat from any problem area. Treatments are ideal for both men and women, eliminating fat in areas that are unresponsive to diet and exercise.",
-      ],
-    },
-    {
       kind: "subsections",
       heading: "Program Benefits",
       subs: [
@@ -1067,32 +1045,6 @@ export const PEPTIDE_WEIGHT_LOSS_CONTENT: ServicePageContent = {
             "Lifestyle Modification Counseling",
           ],
         },
-        {
-          heading: "Body Contouring And Aesthetics",
-          items: [
-            "Cellulite Elimination",
-            "Stretch mark-Fading",
-            "Wrinkle Reduction",
-            "Increase Collagen Production",
-            "Tightens and Rejuvenates Skin",
-            "Improved Circulation",
-            "Area Specification Fat Reduction",
-          ],
-        },
-      ],
-    },
-    {
-      kind: "list",
-      heading: "The Following Areas Can Be Treated",
-      items: [
-        "Chin",
-        "Arms",
-        "Waist",
-        "Hips",
-        "Back",
-        "Buttocks",
-        "Legs (Front/Back)",
-        "Chest (men)",
       ],
     },
     {

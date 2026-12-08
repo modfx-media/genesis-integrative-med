@@ -33,7 +33,4 @@ export const COMMITTED_COVER_SLUGS: readonly string[] = []
 /**
  * Hand-picked local covers for Ranked slugs. String map only — never fs.stat public/.
  */
-export const COMMITTED_COVER_BY_SLUG: Readonly<Record<string, string>> = {
-  'laser-lipo-effectiveness-for-stubborn-midlife-belly-fat':
-    '/images/blog/sasun-bughdaryan-KswNFGi1s44-unsplash.jpg',
-}
+export const COMMITTED_COVER_BY_SLUG: Readonly<Record<string, string>> = {}

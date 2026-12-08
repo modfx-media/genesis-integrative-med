@@ -804,8 +804,8 @@ export const CAUSES_OF_KNEE_PAIN_POST: BlogPostContent = {
     secondary: { label: "Contact us", href: "/contact/" },
   },
   prev: {
-    title: "Five Things You Need to Know About Laser Lipo",
-    href: "/need-to-know-about-laser-lipo/",
+    title: "Telehealth: The Advantages of Telemedicine",
+    href: "/telehealth-the-advantages-of-telemedicine/",
   },
   meta: {
     title: "Knee Pain: Find Relief and Treatment Options",
@@ -1280,8 +1280,8 @@ export const UNDERSTANDING_NEUROPATHY_TREATMENT_OPTIONS_POST: BlogPostContent = 
     href: "/prp-for-sports-joint-injuries-timeline-return-to-play/",
   },
   next: {
-    title: "Laser Lipo Effectiveness for Stubborn Midlife Belly Fat",
-    href: "/laser-lipo-effectiveness-for-stubborn-midlife-belly-fat/",
+    title: "Questioning Disc Surgery? Disc Pain Specialists in Geneva Explain Options",
+    href: "/geneva-disc-pain-care-non-surgical-and-surgical-paths/",
   },
   meta: {
     title: "Understanding Neuropathy Treatment Options in Geneva IL",
@@ -1570,8 +1570,8 @@ export const GENEVA_DISC_PAIN_CARE_POST: BlogPostContent = {
     secondary: { label: "Contact us", href: "/contact/" },
   },
   prev: {
-    title: "Laser Lipo Effectiveness for Stubborn Midlife Belly Fat",
-    href: "/laser-lipo-effectiveness-for-stubborn-midlife-belly-fat/",
+    title: "Understanding Neuropathy Treatment Options in Geneva IL",
+    href: "/understanding-neuropathy-treatment-options-in-geneva-il/",
   },
   next: {
     title: "Inside Medical Weight Loss in Geneva IL: Beyond Quick-Fix Diets",
@@ -2158,12 +2158,10 @@ export const BLOG_POST_CONTENT: Readonly<Record<string, BlogPostContent>> = {
   [PRP_CANDIDATES_ARTHRITIS_SPORTS_POST.slug]: PRP_CANDIDATES_ARTHRITIS_SPORTS_POST,
   [MEDICAL_WEIGHT_LOSS_OPTIONS_GENEVA_POST.slug]: MEDICAL_WEIGHT_LOSS_OPTIONS_GENEVA_POST,
   [GENEVA_DISC_PAIN_CARE_POST.slug]: GENEVA_DISC_PAIN_CARE_POST,
-  [LASER_LIPO_EFFECTIVENESS_MIDLIFE_POST.slug]: LASER_LIPO_EFFECTIVENESS_MIDLIFE_POST,
   [UNDERSTANDING_NEUROPATHY_TREATMENT_OPTIONS_POST.slug]: UNDERSTANDING_NEUROPATHY_TREATMENT_OPTIONS_POST,
   [PRP_SPORTS_JOINT_INJURIES_TIMELINE_POST.slug]: PRP_SPORTS_JOINT_INJURIES_TIMELINE_POST,
   [LIVING_WITH_NEUROPATHY_POST.slug]: LIVING_WITH_NEUROPATHY_POST,
   [HOW_PRP_ARTHRITIS_POST.slug]: HOW_PRP_ARTHRITIS_POST,
-  [LASER_LIPO_POST.slug]: LASER_LIPO_POST,
   [CAUSES_OF_KNEE_PAIN_POST.slug]: CAUSES_OF_KNEE_PAIN_POST,
   [PRP_ATHLETES_POST.slug]: PRP_ATHLETES_POST,
 };

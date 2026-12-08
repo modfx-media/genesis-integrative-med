@@ -19,9 +19,11 @@ const nextConfig: NextConfig = {
   outputFileTracingExcludes: {
     "*": ["./public/images/**", "./public/**/*.mp4", "./public/**/*.webm"],
   },
+  // Sources and destinations live in lib/legacy-redirects.ts.
   async redirects() {
     return buildLegacyRedirects();
   },
+
   serverExternalPackages: [
     "pg",
     "@payloadcms/db-vercel-postgres",

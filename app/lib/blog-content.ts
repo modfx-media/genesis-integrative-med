@@ -103,14 +103,6 @@ export const BLOG_POSTS: readonly BlogPost[] = [
     category: "Disc Pain",
   },
   {
-    slug: "laser-lipo-effectiveness-for-stubborn-midlife-belly-fat",
-    title: "Laser Lipo Effectiveness for Stubborn Midlife Belly Fat",
-    date: "2026-09-07",
-    excerpt: "Shrinking Stubborn Belly Fat Without Major Surgery Midlife belly fat can feel very unfair. You eat better than you did when you were younger, you try to move more, yet your waistband still feels tight\u2026",
-    image: "/images/blog/laser-lipo-for-stubborn-belly-fat.webp",
-    category: "Cold Laser",
-  },
-  {
     slug: "understanding-neuropathy-treatment-options-in-geneva-il",
     title: "Understanding Neuropathy Treatment Options in Geneva IL",
     date: "2026-08-31",
@@ -527,14 +519,6 @@ export const BLOG_POSTS: readonly BlogPost[] = [
     category: "Knee Pain",
   },
   {
-    slug: "need-to-know-about-laser-lipo",
-    title: "Five Things You Need to Know About Laser Lipo",
-    date: "2024-02-02",
-    excerpt: "If you are wondering how the therapy of laser for weight loss works, contact one of our lipo laser experts\u2026",
-    image: "/images/blog/need-to-know-about-laser-lipo.jpg",
-    category: "Weight Loss",
-  },
-  {
     slug: "telehealth-the-advantages-of-telemedicine",
     title: "Telehealth: The Advantages of Telemedicine",
     date: "2021-11-29",
@@ -565,14 +549,6 @@ export const BLOG_POSTS: readonly BlogPost[] = [
     excerpt: "Every now and then, we all get headaches. However, if you are suffering from headaches or migraines more regularly you\u2019re\u2026",
     image: "/images/blog/get-to-the-root-cause-of-headaches.webp",
     category: "Headaches",
-  },
-  {
-    slug: "eliminate-unwanted-fat-with-invisa-red-laser-treatments",
-    title: "Eliminate Unwanted Fat With invisa-RED\u2122 Laser Treatments",
-    date: "2020-02-01",
-    excerpt: "Carrying excess weight can be quite harmful to your health. In fact, obesity is a chronic condition impacting more than\u2026",
-    image: "/images/blog/eliminate-unwanted-fat-with-invisa-red-laser-treatments.jpg",
-    category: "Wellness",
   },
   {
     slug: "take-a-nonsurgical-approach-to-pain-with-regenerative-medicine",

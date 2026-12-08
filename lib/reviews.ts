@@ -32,7 +32,7 @@ export const googleReviews: GoogleReview[] = [
     rating: 5,
     relativeTime: "a month ago",
     quote:
-      "Dr. Nate and his entire care team are amazing! From the moment you walk into the door and are greeted by Kim or Dr. Nate's wife, Oksana in PT, Angela in nutrition/dietary, and Dr. Nate himself, everyone truly listens to your concerns and provides genuine and compassionate care. In just the short time I have been going, I've noticed a huge improvement in my neck/back issues, pain, and sleep. I highly recommend these guys to anyone who  could benefit from a chiropractic need.\n\nAdditionally, I have been to other chiropractors in the area and I've felt like a customer in a sales office. At Dr. Nate's office, no one is trying to upsell you on anything.\n\nHands down amazing!",
+      "Dr. Nate and his entire care team are amazing! From the moment you walk into the door and are greeted by Kim or Dr. Nate's wife, Oksana in PT, and Dr. Nate himself, everyone truly listens to your concerns and provides genuine and compassionate care. In just the short time I have been going, I've noticed a huge improvement in my neck/back issues, pain, and sleep. I highly recommend these guys to anyone who  could benefit from a chiropractic need.\n\nAdditionally, I have been to other chiropractors in the area and I've felt like a customer in a sales office. At Dr. Nate's office, no one is trying to upsell you on anything.\n\nHands down amazing!",
   },
   {
     name: "Melissa Miller",
@@ -122,13 +122,6 @@ export const googleReviews: GoogleReview[] = [
     relativeTime: "27 Mar 2025",
     quote:
       "Dr. Nate is so great, he is always open to helping you with anything you need! The rest of the staff that I've interacted with have been great, super friendly and helpful as well! The team at Genesis Integrative Medicine is the one you want to go to for any of your holistic medicine needs!",
-  },
-  {
-    name: "SueEllen Edwards",
-    rating: 5,
-    relativeTime: "26 Mar 2025",
-    quote:
-      "Angela is just fabulous! Easy, helpful, caring and a great reset to feeling your best! Treat yourself and your friends to more energy today!",
   },
   {
     name: "Kurt Weber",

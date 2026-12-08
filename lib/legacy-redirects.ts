@@ -14,7 +14,6 @@
 
 export const LEGACY_POST_SLUGS = [
   "best-peptides-weight-loss",
-  "need-to-know-about-laser-lipo",
   "healing-strategies-elbow-tendonitis",
   "lipotropic-injections-genesis",
   "best-chiropractor-near-me",
@@ -26,7 +25,6 @@ export const LEGACY_POST_SLUGS = [
   "how-to-lose-weight-without-starving",
   "genesis-and-bursitis",
   "peptides-for-weight-loss",
-  "eliminate-unwanted-fat-with-invisa-red-laser-treatments",
   "cold-laser-therapy-drug-free-treatment-for-joint-and-muscle-pain",
   "take-a-nonsurgical-approach-to-pain-with-regenerative-medicine",
   "telehealth-the-advantages-of-telemedicine",
@@ -82,6 +80,28 @@ export const RETIRED_ROUTE_REDIRECTS = [
     // and H1). Google reports it "Crawled - currently not indexed".
     sourcePath: "services/sciatica",
     destination: "/conditions-treated/sciatica/",
+  },
+  {
+    // Lipo laser is no longer offered. Old articles and root URLs go to the
+    // medical weight loss program, which is still available.
+    sourcePath: "blog/laser-lipo-effectiveness-for-stubborn-midlife-belly-fat",
+    destination: "/services/peptide-weight-loss/",
+  },
+  {
+    sourcePath: "blog/need-to-know-about-laser-lipo",
+    destination: "/services/peptide-weight-loss/",
+  },
+  {
+    sourcePath: "need-to-know-about-laser-lipo",
+    destination: "/services/peptide-weight-loss/",
+  },
+  {
+    sourcePath: "blog/eliminate-unwanted-fat-with-invisa-red-laser-treatments",
+    destination: "/services/peptide-weight-loss/",
+  },
+  {
+    sourcePath: "eliminate-unwanted-fat-with-invisa-red-laser-treatments",
+    destination: "/services/peptide-weight-loss/",
   },
 ] as const;
 
