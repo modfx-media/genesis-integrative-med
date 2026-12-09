@@ -82,9 +82,26 @@ export const RETIRED_ROUTE_REDIRECTS = [
     destination: "/conditions-treated/sciatica/",
   },
   {
-    // Lipo laser is no longer offered. Old articles and root URLs go to the
-    // medical weight loss program, which is still available.
+    // The laser fat-reduction treatment is no longer offered. Old articles
+    // and root URLs go to the medical weight loss program, which is still
+    // available.
     sourcePath: "blog/laser-lipo-effectiveness-for-stubborn-midlife-belly-fat",
+    destination: "/services/peptide-weight-loss/",
+  },
+  {
+    // Root WordPress URL of the same article (404 before this redirect).
+    sourcePath: "laser-lipo-effectiveness-for-stubborn-midlife-belly-fat",
+    destination: "/services/peptide-weight-loss/",
+  },
+  {
+    // Scheduled CMS post (Payload post id 80, goes live 13 Dec 2026). The
+    // service is no longer offered, so the URL must never serve a page. This
+    // redirect wins over the route even if the CMS entry is published.
+    sourcePath: "blog/lipo-laser-work-stubborn-areas",
+    destination: "/services/peptide-weight-loss/",
+  },
+  {
+    sourcePath: "lipo-laser-work-stubborn-areas",
     destination: "/services/peptide-weight-loss/",
   },
   {

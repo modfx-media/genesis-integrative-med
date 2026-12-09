@@ -104,6 +104,14 @@ test("batch A: retired service routes 301 in one hop to live pages", () => {
     "/services/sciatica": "/conditions-treated/sciatica/",
     "/blog/laser-lipo-effectiveness-for-stubborn-midlife-belly-fat/":
       "/services/peptide-weight-loss/",
+    "/laser-lipo-effectiveness-for-stubborn-midlife-belly-fat/":
+      "/services/peptide-weight-loss/",
+    "/laser-lipo-effectiveness-for-stubborn-midlife-belly-fat":
+      "/services/peptide-weight-loss/",
+    "/blog/lipo-laser-work-stubborn-areas/": "/services/peptide-weight-loss/",
+    "/blog/lipo-laser-work-stubborn-areas": "/services/peptide-weight-loss/",
+    "/lipo-laser-work-stubborn-areas/": "/services/peptide-weight-loss/",
+    "/lipo-laser-work-stubborn-areas": "/services/peptide-weight-loss/",
     "/blog/need-to-know-about-laser-lipo/": "/services/peptide-weight-loss/",
     "/need-to-know-about-laser-lipo/": "/services/peptide-weight-loss/",
     "/blog/eliminate-unwanted-fat-with-invisa-red-laser-treatments/":
