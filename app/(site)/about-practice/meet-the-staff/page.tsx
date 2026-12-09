@@ -108,19 +108,6 @@ const jsonLd = [
         position: 3,
         item: {
           "@type": "Person",
-          name: "Angela Warmuth",
-          jobTitle: "Weight Loss Consultant",
-          worksFor: {
-            "@type": "MedicalClinic",
-            name: "Genesis Integrative Medicine",
-          },
-        },
-      },
-      {
-        "@type": "ListItem",
-        position: 4,
-        item: {
-          "@type": "Person",
           name: "Tori Sapienza Conroy",
           jobTitle: "Community Outreach & Marketing Director",
           worksFor: {
@@ -161,22 +148,6 @@ const STAFF = [
     },
     bio: [
       "Oksana has an extensive background in rehabilitative therapy, always having a passion for helping people achieve their goals and putting her patients first. She believes in movement, that people must move their bodies in order to stay healthy for as long as possible. She is also passionate about yoga and it\u2019s benefits, as being active is one of her biggest contributors to both her happiness and her health.",
-    ],
-  },
-  {
-    name: "Angela Warmuth",
-    title: "Weight Loss Consultant",
-    image: {
-      src: "/images/staff/angela-warmuth.jpg",
-      alt: "Angela Warmuth, Weight Loss Consultant at Genesis Integrative Medicine",
-      width: 2416,
-      height: 2440,
-    },
-    bio: [
-      "Angela is our Lead Weight Loss Consultant with over 33 years of experience in the medical and weight loss field.",
-      "She loves improving the overall health & well-being of all her clients through our customized weight loss programs",
-      "Losing weight is very personal and each client is unique in their journey. She very much enjoys figuring out with each client the absolute best path for them to reach their goals.",
-      "Angela enjoys spending her free time with her family & friends, boating, floating, anything on the water, Glamping LOL, and nature walks/hikes!",
     ],
   },
   {

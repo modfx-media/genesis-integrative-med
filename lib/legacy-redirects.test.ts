@@ -91,7 +91,7 @@ test("batch A: the 11 remaining root slugs map 1:1 to their /blog/ posts", () =>
     "when-shoulder-pain-demands-specialist",
   ];
   const all = new Set<string>(LEGACY_POST_SLUGS);
-  assert.equal(LEGACY_POST_SLUGS.length, 36);
+  assert.equal(LEGACY_POST_SLUGS.length, 34);
   for (const slug of batchA) assert.ok(all.has(slug), slug);
 });
 
@@ -102,6 +102,14 @@ test("batch A: retired service routes 301 in one hop to live pages", () => {
     "/services/iv-nutrition-therapy": "/services/",
     "/services/sciatica/": "/conditions-treated/sciatica/",
     "/services/sciatica": "/conditions-treated/sciatica/",
+    "/blog/laser-lipo-effectiveness-for-stubborn-midlife-belly-fat/":
+      "/services/peptide-weight-loss/",
+    "/blog/need-to-know-about-laser-lipo/": "/services/peptide-weight-loss/",
+    "/need-to-know-about-laser-lipo/": "/services/peptide-weight-loss/",
+    "/blog/eliminate-unwanted-fat-with-invisa-red-laser-treatments/":
+      "/services/peptide-weight-loss/",
+    "/eliminate-unwanted-fat-with-invisa-red-laser-treatments/":
+      "/services/peptide-weight-loss/",
   };
   for (const [source, destination] of Object.entries(expect)) {
     const hit = redirects.find((item) => item.source === source);

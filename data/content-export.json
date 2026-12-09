@@ -1035,7 +1035,7 @@
             "kicker": "Genesis Integrative Medicine",
             "h1": "Medical Weight Loss Program",
             "subtitle": "Medical Weight Loss in Geneva",
-            "intro": "Welcome to Genesis Integrative Medicine, where we redefine the journey to a healthier, more vibrant you. Our cutting-edge services cater to those seeking effective and non-invasive weight loss treatments. Explore the transformative power of our Lipotropic Peptides and Lipo Laser Therapy. Visit Genesis Integrative Medicine today!"
+            "intro": "Welcome to Genesis Integrative Medicine, where we redefine the journey to a healthier, more vibrant you. Our cutting-edge services cater to those seeking effective and non-invasive weight loss treatments. Explore the transformative power of our Lipotropic Peptides. Visit Genesis Integrative Medicine today!"
           },
           "highlights": [
             {
@@ -1067,7 +1067,7 @@
           },
           "serviceJsonLd": {
             "name": "Medical Weight Loss Program",
-            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides and Lipo Laser Therapy to reset metabolism and reduce stubborn fat naturally.",
+            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides to reset metabolism and reduce stubborn fat naturally.",
             "canonicalServiceUrl": "https://genesisintegrativemed.com/services/peptide-weight-loss/"
           },
           "sections": [
@@ -1076,20 +1076,6 @@
               "heading": "Lipotropic Peptides",
               "paragraphs": [
                 "Lipotropic compounds are a combination of amino acids, vitamins, and minerals that help metabolize fat in the body. Lipotropic peptides can speed up the process of fat breakdown and enhance your weight loss results."
-              ]
-            },
-            {
-              "kind": "prose",
-              "heading": "Lipo Laser Therapy",
-              "image": {
-                "src": "/images/services/peptide/lipo-laser.webp",
-                "alt": "Lipo laser therapy for body contouring",
-                "width": 1200,
-                "height": 800
-              },
-              "paragraphs": [
-                "Lipo Laser Therapy is a safe and non-invasive form of body sculpting. It reduces inches from your body by eliminating fat cells. Treatments target specific parts of the body using advanced laser technology that is virtually painless with little to no down time.",
-                "This non-invasive approach leverages laser energy to penetrate deep into adipose tissue, promoting the release of stored fat. Witness the magic unfold as your body naturally eliminates these fat cells, leaving you with noticeable and lasting results."
               ]
             },
             {
@@ -1149,13 +1135,6 @@
               ]
             },
             {
-              "kind": "prose",
-              "heading": "invisa-RED™ Laser Technology",
-              "paragraphs": [
-                "invisa-RED™ is the latest innovation in body slimming laser lipo technology that can be used to shorten the time it takes to reach your desired weight loss goal. Treatments are safe, non-invasive alternative to traditional fat reduction procedures. Each session removes up to an inch of unwanted fat from any problem area. Treatments are ideal for both men and women, eliminating fat in areas that are unresponsive to diet and exercise."
-              ]
-            },
-            {
               "kind": "subsections",
               "heading": "Program Benefits",
               "subs": [
@@ -1168,33 +1147,7 @@
                     "Lowers Cortisol Level",
                     "Lifestyle Modification Counseling"
                   ]
-                },
-                {
-                  "heading": "Body Contouring And Aesthetics",
-                  "items": [
-                    "Cellulite Elimination",
-                    "Stretch mark-Fading",
-                    "Wrinkle Reduction",
-                    "Increase Collagen Production",
-                    "Tightens and Rejuvenates Skin",
-                    "Improved Circulation",
-                    "Area Specification Fat Reduction"
-                  ]
                 }
-              ]
-            },
-            {
-              "kind": "list",
-              "heading": "The Following Areas Can Be Treated",
-              "items": [
-                "Chin",
-                "Arms",
-                "Waist",
-                "Hips",
-                "Back",
-                "Buttocks",
-                "Legs (Front/Back)",
-                "Chest (men)"
               ]
             },
             {
@@ -6456,7 +6409,7 @@
           },
           "serviceJsonLd": {
             "name": "Peptide Weight Loss for St. Charles, IL patients",
-            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides and Lipo Laser Therapy to reset metabolism and reduce stubborn fat naturally. Serving patients from St. Charles, IL.",
+            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides to reset metabolism and reduce stubborn fat naturally. Serving patients from St. Charles, IL.",
             "canonicalServiceUrl": "https://genesisintegrativemed.com/areas-we-serve/st-charles/peptide-weight-loss/"
           },
           "sections": [
@@ -6473,20 +6426,6 @@
               "heading": "Lipotropic Peptides",
               "paragraphs": [
                 "Lipotropic compounds are a combination of amino acids, vitamins, and minerals that help metabolize fat in the body. Lipotropic peptides can speed up the process of fat breakdown and enhance your weight loss results."
-              ]
-            },
-            {
-              "kind": "prose",
-              "heading": "Lipo Laser Therapy",
-              "image": {
-                "src": "/images/services/peptide/lipo-laser.webp",
-                "alt": "Lipo laser therapy for body contouring",
-                "width": 1200,
-                "height": 800
-              },
-              "paragraphs": [
-                "Lipo Laser Therapy is a safe and non-invasive form of body sculpting. It reduces inches from your body by eliminating fat cells. Treatments target specific parts of the body using advanced laser technology that is virtually painless with little to no down time.",
-                "This non-invasive approach leverages laser energy to penetrate deep into adipose tissue, promoting the release of stored fat. Witness the magic unfold as your body naturally eliminates these fat cells, leaving you with noticeable and lasting results."
               ]
             },
             {
@@ -6546,13 +6485,6 @@
               ]
             },
             {
-              "kind": "prose",
-              "heading": "invisa-RED™ Laser Technology",
-              "paragraphs": [
-                "invisa-RED™ is the latest innovation in body slimming laser lipo technology that can be used to shorten the time it takes to reach your desired weight loss goal. Treatments are safe, non-invasive alternative to traditional fat reduction procedures. Each session removes up to an inch of unwanted fat from any problem area. Treatments are ideal for both men and women, eliminating fat in areas that are unresponsive to diet and exercise."
-              ]
-            },
-            {
               "kind": "subsections",
               "heading": "Program Benefits",
               "subs": [
@@ -6565,33 +6497,7 @@
                     "Lowers Cortisol Level",
                     "Lifestyle Modification Counseling"
                   ]
-                },
-                {
-                  "heading": "Body Contouring And Aesthetics",
-                  "items": [
-                    "Cellulite Elimination",
-                    "Stretch mark-Fading",
-                    "Wrinkle Reduction",
-                    "Increase Collagen Production",
-                    "Tightens and Rejuvenates Skin",
-                    "Improved Circulation",
-                    "Area Specification Fat Reduction"
-                  ]
                 }
-              ]
-            },
-            {
-              "kind": "list",
-              "heading": "The Following Areas Can Be Treated",
-              "items": [
-                "Chin",
-                "Arms",
-                "Waist",
-                "Hips",
-                "Back",
-                "Buttocks",
-                "Legs (Front/Back)",
-                "Chest (men)"
               ]
             },
             {
@@ -8092,7 +7998,7 @@
           },
           "serviceJsonLd": {
             "name": "Peptide Weight Loss for Batavia, IL patients",
-            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides and Lipo Laser Therapy to reset metabolism and reduce stubborn fat naturally. Serving patients from Batavia, IL.",
+            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides to reset metabolism and reduce stubborn fat naturally. Serving patients from Batavia, IL.",
             "canonicalServiceUrl": "https://genesisintegrativemed.com/areas-we-serve/batavia/peptide-weight-loss/"
           },
           "sections": [
@@ -8109,20 +8015,6 @@
               "heading": "Lipotropic Peptides",
               "paragraphs": [
                 "Lipotropic compounds are a combination of amino acids, vitamins, and minerals that help metabolize fat in the body. Lipotropic peptides can speed up the process of fat breakdown and enhance your weight loss results."
-              ]
-            },
-            {
-              "kind": "prose",
-              "heading": "Lipo Laser Therapy",
-              "image": {
-                "src": "/images/services/peptide/lipo-laser.webp",
-                "alt": "Lipo laser therapy for body contouring",
-                "width": 1200,
-                "height": 800
-              },
-              "paragraphs": [
-                "Lipo Laser Therapy is a safe and non-invasive form of body sculpting. It reduces inches from your body by eliminating fat cells. Treatments target specific parts of the body using advanced laser technology that is virtually painless with little to no down time.",
-                "This non-invasive approach leverages laser energy to penetrate deep into adipose tissue, promoting the release of stored fat. Witness the magic unfold as your body naturally eliminates these fat cells, leaving you with noticeable and lasting results."
               ]
             },
             {
@@ -8182,13 +8074,6 @@
               ]
             },
             {
-              "kind": "prose",
-              "heading": "invisa-RED™ Laser Technology",
-              "paragraphs": [
-                "invisa-RED™ is the latest innovation in body slimming laser lipo technology that can be used to shorten the time it takes to reach your desired weight loss goal. Treatments are safe, non-invasive alternative to traditional fat reduction procedures. Each session removes up to an inch of unwanted fat from any problem area. Treatments are ideal for both men and women, eliminating fat in areas that are unresponsive to diet and exercise."
-              ]
-            },
-            {
               "kind": "subsections",
               "heading": "Program Benefits",
               "subs": [
@@ -8201,33 +8086,7 @@
                     "Lowers Cortisol Level",
                     "Lifestyle Modification Counseling"
                   ]
-                },
-                {
-                  "heading": "Body Contouring And Aesthetics",
-                  "items": [
-                    "Cellulite Elimination",
-                    "Stretch mark-Fading",
-                    "Wrinkle Reduction",
-                    "Increase Collagen Production",
-                    "Tightens and Rejuvenates Skin",
-                    "Improved Circulation",
-                    "Area Specification Fat Reduction"
-                  ]
                 }
-              ]
-            },
-            {
-              "kind": "list",
-              "heading": "The Following Areas Can Be Treated",
-              "items": [
-                "Chin",
-                "Arms",
-                "Waist",
-                "Hips",
-                "Back",
-                "Buttocks",
-                "Legs (Front/Back)",
-                "Chest (men)"
               ]
             },
             {
@@ -9728,7 +9587,7 @@
           },
           "serviceJsonLd": {
             "name": "Peptide Weight Loss for North Aurora, IL patients",
-            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides and Lipo Laser Therapy to reset metabolism and reduce stubborn fat naturally. Serving patients from North Aurora, IL.",
+            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides to reset metabolism and reduce stubborn fat naturally. Serving patients from North Aurora, IL.",
             "canonicalServiceUrl": "https://genesisintegrativemed.com/areas-we-serve/north-aurora/peptide-weight-loss/"
           },
           "sections": [
@@ -9745,20 +9604,6 @@
               "heading": "Lipotropic Peptides",
               "paragraphs": [
                 "Lipotropic compounds are a combination of amino acids, vitamins, and minerals that help metabolize fat in the body. Lipotropic peptides can speed up the process of fat breakdown and enhance your weight loss results."
-              ]
-            },
-            {
-              "kind": "prose",
-              "heading": "Lipo Laser Therapy",
-              "image": {
-                "src": "/images/services/peptide/lipo-laser.webp",
-                "alt": "Lipo laser therapy for body contouring",
-                "width": 1200,
-                "height": 800
-              },
-              "paragraphs": [
-                "Lipo Laser Therapy is a safe and non-invasive form of body sculpting. It reduces inches from your body by eliminating fat cells. Treatments target specific parts of the body using advanced laser technology that is virtually painless with little to no down time.",
-                "This non-invasive approach leverages laser energy to penetrate deep into adipose tissue, promoting the release of stored fat. Witness the magic unfold as your body naturally eliminates these fat cells, leaving you with noticeable and lasting results."
               ]
             },
             {
@@ -9818,13 +9663,6 @@
               ]
             },
             {
-              "kind": "prose",
-              "heading": "invisa-RED™ Laser Technology",
-              "paragraphs": [
-                "invisa-RED™ is the latest innovation in body slimming laser lipo technology that can be used to shorten the time it takes to reach your desired weight loss goal. Treatments are safe, non-invasive alternative to traditional fat reduction procedures. Each session removes up to an inch of unwanted fat from any problem area. Treatments are ideal for both men and women, eliminating fat in areas that are unresponsive to diet and exercise."
-              ]
-            },
-            {
               "kind": "subsections",
               "heading": "Program Benefits",
               "subs": [
@@ -9837,33 +9675,7 @@
                     "Lowers Cortisol Level",
                     "Lifestyle Modification Counseling"
                   ]
-                },
-                {
-                  "heading": "Body Contouring And Aesthetics",
-                  "items": [
-                    "Cellulite Elimination",
-                    "Stretch mark-Fading",
-                    "Wrinkle Reduction",
-                    "Increase Collagen Production",
-                    "Tightens and Rejuvenates Skin",
-                    "Improved Circulation",
-                    "Area Specification Fat Reduction"
-                  ]
                 }
-              ]
-            },
-            {
-              "kind": "list",
-              "heading": "The Following Areas Can Be Treated",
-              "items": [
-                "Chin",
-                "Arms",
-                "Waist",
-                "Hips",
-                "Back",
-                "Buttocks",
-                "Legs (Front/Back)",
-                "Chest (men)"
               ]
             },
             {
@@ -11364,7 +11176,7 @@
           },
           "serviceJsonLd": {
             "name": "Peptide Weight Loss for South Elgin, IL patients",
-            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides and Lipo Laser Therapy to reset metabolism and reduce stubborn fat naturally. Serving patients from South Elgin, IL.",
+            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides to reset metabolism and reduce stubborn fat naturally. Serving patients from South Elgin, IL.",
             "canonicalServiceUrl": "https://genesisintegrativemed.com/areas-we-serve/south-elgin/peptide-weight-loss/"
           },
           "sections": [
@@ -11381,20 +11193,6 @@
               "heading": "Lipotropic Peptides",
               "paragraphs": [
                 "Lipotropic compounds are a combination of amino acids, vitamins, and minerals that help metabolize fat in the body. Lipotropic peptides can speed up the process of fat breakdown and enhance your weight loss results."
-              ]
-            },
-            {
-              "kind": "prose",
-              "heading": "Lipo Laser Therapy",
-              "image": {
-                "src": "/images/services/peptide/lipo-laser.webp",
-                "alt": "Lipo laser therapy for body contouring",
-                "width": 1200,
-                "height": 800
-              },
-              "paragraphs": [
-                "Lipo Laser Therapy is a safe and non-invasive form of body sculpting. It reduces inches from your body by eliminating fat cells. Treatments target specific parts of the body using advanced laser technology that is virtually painless with little to no down time.",
-                "This non-invasive approach leverages laser energy to penetrate deep into adipose tissue, promoting the release of stored fat. Witness the magic unfold as your body naturally eliminates these fat cells, leaving you with noticeable and lasting results."
               ]
             },
             {
@@ -11454,13 +11252,6 @@
               ]
             },
             {
-              "kind": "prose",
-              "heading": "invisa-RED™ Laser Technology",
-              "paragraphs": [
-                "invisa-RED™ is the latest innovation in body slimming laser lipo technology that can be used to shorten the time it takes to reach your desired weight loss goal. Treatments are safe, non-invasive alternative to traditional fat reduction procedures. Each session removes up to an inch of unwanted fat from any problem area. Treatments are ideal for both men and women, eliminating fat in areas that are unresponsive to diet and exercise."
-              ]
-            },
-            {
               "kind": "subsections",
               "heading": "Program Benefits",
               "subs": [
@@ -11473,33 +11264,7 @@
                     "Lowers Cortisol Level",
                     "Lifestyle Modification Counseling"
                   ]
-                },
-                {
-                  "heading": "Body Contouring And Aesthetics",
-                  "items": [
-                    "Cellulite Elimination",
-                    "Stretch mark-Fading",
-                    "Wrinkle Reduction",
-                    "Increase Collagen Production",
-                    "Tightens and Rejuvenates Skin",
-                    "Improved Circulation",
-                    "Area Specification Fat Reduction"
-                  ]
                 }
-              ]
-            },
-            {
-              "kind": "list",
-              "heading": "The Following Areas Can Be Treated",
-              "items": [
-                "Chin",
-                "Arms",
-                "Waist",
-                "Hips",
-                "Back",
-                "Buttocks",
-                "Legs (Front/Back)",
-                "Chest (men)"
               ]
             },
             {
@@ -13000,7 +12765,7 @@
           },
           "serviceJsonLd": {
             "name": "Peptide Weight Loss for Elburn, IL patients",
-            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides and Lipo Laser Therapy to reset metabolism and reduce stubborn fat naturally. Serving patients from Elburn, IL.",
+            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides to reset metabolism and reduce stubborn fat naturally. Serving patients from Elburn, IL.",
             "canonicalServiceUrl": "https://genesisintegrativemed.com/areas-we-serve/elburn/peptide-weight-loss/"
           },
           "sections": [
@@ -13017,20 +12782,6 @@
               "heading": "Lipotropic Peptides",
               "paragraphs": [
                 "Lipotropic compounds are a combination of amino acids, vitamins, and minerals that help metabolize fat in the body. Lipotropic peptides can speed up the process of fat breakdown and enhance your weight loss results."
-              ]
-            },
-            {
-              "kind": "prose",
-              "heading": "Lipo Laser Therapy",
-              "image": {
-                "src": "/images/services/peptide/lipo-laser.webp",
-                "alt": "Lipo laser therapy for body contouring",
-                "width": 1200,
-                "height": 800
-              },
-              "paragraphs": [
-                "Lipo Laser Therapy is a safe and non-invasive form of body sculpting. It reduces inches from your body by eliminating fat cells. Treatments target specific parts of the body using advanced laser technology that is virtually painless with little to no down time.",
-                "This non-invasive approach leverages laser energy to penetrate deep into adipose tissue, promoting the release of stored fat. Witness the magic unfold as your body naturally eliminates these fat cells, leaving you with noticeable and lasting results."
               ]
             },
             {
@@ -13090,13 +12841,6 @@
               ]
             },
             {
-              "kind": "prose",
-              "heading": "invisa-RED™ Laser Technology",
-              "paragraphs": [
-                "invisa-RED™ is the latest innovation in body slimming laser lipo technology that can be used to shorten the time it takes to reach your desired weight loss goal. Treatments are safe, non-invasive alternative to traditional fat reduction procedures. Each session removes up to an inch of unwanted fat from any problem area. Treatments are ideal for both men and women, eliminating fat in areas that are unresponsive to diet and exercise."
-              ]
-            },
-            {
               "kind": "subsections",
               "heading": "Program Benefits",
               "subs": [
@@ -13109,33 +12853,7 @@
                     "Lowers Cortisol Level",
                     "Lifestyle Modification Counseling"
                   ]
-                },
-                {
-                  "heading": "Body Contouring And Aesthetics",
-                  "items": [
-                    "Cellulite Elimination",
-                    "Stretch mark-Fading",
-                    "Wrinkle Reduction",
-                    "Increase Collagen Production",
-                    "Tightens and Rejuvenates Skin",
-                    "Improved Circulation",
-                    "Area Specification Fat Reduction"
-                  ]
                 }
-              ]
-            },
-            {
-              "kind": "list",
-              "heading": "The Following Areas Can Be Treated",
-              "items": [
-                "Chin",
-                "Arms",
-                "Waist",
-                "Hips",
-                "Back",
-                "Buttocks",
-                "Legs (Front/Back)",
-                "Chest (men)"
               ]
             },
             {
@@ -14636,7 +14354,7 @@
           },
           "serviceJsonLd": {
             "name": "Peptide Weight Loss for Sugar Grove, IL patients",
-            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides and Lipo Laser Therapy to reset metabolism and reduce stubborn fat naturally. Serving patients from Sugar Grove, IL.",
+            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides to reset metabolism and reduce stubborn fat naturally. Serving patients from Sugar Grove, IL.",
             "canonicalServiceUrl": "https://genesisintegrativemed.com/areas-we-serve/sugar-grove/peptide-weight-loss/"
           },
           "sections": [
@@ -14653,20 +14371,6 @@
               "heading": "Lipotropic Peptides",
               "paragraphs": [
                 "Lipotropic compounds are a combination of amino acids, vitamins, and minerals that help metabolize fat in the body. Lipotropic peptides can speed up the process of fat breakdown and enhance your weight loss results."
-              ]
-            },
-            {
-              "kind": "prose",
-              "heading": "Lipo Laser Therapy",
-              "image": {
-                "src": "/images/services/peptide/lipo-laser.webp",
-                "alt": "Lipo laser therapy for body contouring",
-                "width": 1200,
-                "height": 800
-              },
-              "paragraphs": [
-                "Lipo Laser Therapy is a safe and non-invasive form of body sculpting. It reduces inches from your body by eliminating fat cells. Treatments target specific parts of the body using advanced laser technology that is virtually painless with little to no down time.",
-                "This non-invasive approach leverages laser energy to penetrate deep into adipose tissue, promoting the release of stored fat. Witness the magic unfold as your body naturally eliminates these fat cells, leaving you with noticeable and lasting results."
               ]
             },
             {
@@ -14726,13 +14430,6 @@
               ]
             },
             {
-              "kind": "prose",
-              "heading": "invisa-RED™ Laser Technology",
-              "paragraphs": [
-                "invisa-RED™ is the latest innovation in body slimming laser lipo technology that can be used to shorten the time it takes to reach your desired weight loss goal. Treatments are safe, non-invasive alternative to traditional fat reduction procedures. Each session removes up to an inch of unwanted fat from any problem area. Treatments are ideal for both men and women, eliminating fat in areas that are unresponsive to diet and exercise."
-              ]
-            },
-            {
               "kind": "subsections",
               "heading": "Program Benefits",
               "subs": [
@@ -14745,33 +14442,7 @@
                     "Lowers Cortisol Level",
                     "Lifestyle Modification Counseling"
                   ]
-                },
-                {
-                  "heading": "Body Contouring And Aesthetics",
-                  "items": [
-                    "Cellulite Elimination",
-                    "Stretch mark-Fading",
-                    "Wrinkle Reduction",
-                    "Increase Collagen Production",
-                    "Tightens and Rejuvenates Skin",
-                    "Improved Circulation",
-                    "Area Specification Fat Reduction"
-                  ]
                 }
-              ]
-            },
-            {
-              "kind": "list",
-              "heading": "The Following Areas Can Be Treated",
-              "items": [
-                "Chin",
-                "Arms",
-                "Waist",
-                "Hips",
-                "Back",
-                "Buttocks",
-                "Legs (Front/Back)",
-                "Chest (men)"
               ]
             },
             {
@@ -16272,7 +15943,7 @@
           },
           "serviceJsonLd": {
             "name": "Peptide Weight Loss for West Chicago, IL patients",
-            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides and Lipo Laser Therapy to reset metabolism and reduce stubborn fat naturally. Serving patients from West Chicago, IL.",
+            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides to reset metabolism and reduce stubborn fat naturally. Serving patients from West Chicago, IL.",
             "canonicalServiceUrl": "https://genesisintegrativemed.com/areas-we-serve/west-chicago/peptide-weight-loss/"
           },
           "sections": [
@@ -16289,20 +15960,6 @@
               "heading": "Lipotropic Peptides",
               "paragraphs": [
                 "Lipotropic compounds are a combination of amino acids, vitamins, and minerals that help metabolize fat in the body. Lipotropic peptides can speed up the process of fat breakdown and enhance your weight loss results."
-              ]
-            },
-            {
-              "kind": "prose",
-              "heading": "Lipo Laser Therapy",
-              "image": {
-                "src": "/images/services/peptide/lipo-laser.webp",
-                "alt": "Lipo laser therapy for body contouring",
-                "width": 1200,
-                "height": 800
-              },
-              "paragraphs": [
-                "Lipo Laser Therapy is a safe and non-invasive form of body sculpting. It reduces inches from your body by eliminating fat cells. Treatments target specific parts of the body using advanced laser technology that is virtually painless with little to no down time.",
-                "This non-invasive approach leverages laser energy to penetrate deep into adipose tissue, promoting the release of stored fat. Witness the magic unfold as your body naturally eliminates these fat cells, leaving you with noticeable and lasting results."
               ]
             },
             {
@@ -16362,13 +16019,6 @@
               ]
             },
             {
-              "kind": "prose",
-              "heading": "invisa-RED™ Laser Technology",
-              "paragraphs": [
-                "invisa-RED™ is the latest innovation in body slimming laser lipo technology that can be used to shorten the time it takes to reach your desired weight loss goal. Treatments are safe, non-invasive alternative to traditional fat reduction procedures. Each session removes up to an inch of unwanted fat from any problem area. Treatments are ideal for both men and women, eliminating fat in areas that are unresponsive to diet and exercise."
-              ]
-            },
-            {
               "kind": "subsections",
               "heading": "Program Benefits",
               "subs": [
@@ -16381,33 +16031,7 @@
                     "Lowers Cortisol Level",
                     "Lifestyle Modification Counseling"
                   ]
-                },
-                {
-                  "heading": "Body Contouring And Aesthetics",
-                  "items": [
-                    "Cellulite Elimination",
-                    "Stretch mark-Fading",
-                    "Wrinkle Reduction",
-                    "Increase Collagen Production",
-                    "Tightens and Rejuvenates Skin",
-                    "Improved Circulation",
-                    "Area Specification Fat Reduction"
-                  ]
                 }
-              ]
-            },
-            {
-              "kind": "list",
-              "heading": "The Following Areas Can Be Treated",
-              "items": [
-                "Chin",
-                "Arms",
-                "Waist",
-                "Hips",
-                "Back",
-                "Buttocks",
-                "Legs (Front/Back)",
-                "Chest (men)"
               ]
             },
             {
@@ -17908,7 +17532,7 @@
           },
           "serviceJsonLd": {
             "name": "Peptide Weight Loss for Wayne, IL patients",
-            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides and Lipo Laser Therapy to reset metabolism and reduce stubborn fat naturally. Serving patients from Wayne, IL.",
+            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides to reset metabolism and reduce stubborn fat naturally. Serving patients from Wayne, IL.",
             "canonicalServiceUrl": "https://genesisintegrativemed.com/areas-we-serve/wayne/peptide-weight-loss/"
           },
           "sections": [
@@ -17925,20 +17549,6 @@
               "heading": "Lipotropic Peptides",
               "paragraphs": [
                 "Lipotropic compounds are a combination of amino acids, vitamins, and minerals that help metabolize fat in the body. Lipotropic peptides can speed up the process of fat breakdown and enhance your weight loss results."
-              ]
-            },
-            {
-              "kind": "prose",
-              "heading": "Lipo Laser Therapy",
-              "image": {
-                "src": "/images/services/peptide/lipo-laser.webp",
-                "alt": "Lipo laser therapy for body contouring",
-                "width": 1200,
-                "height": 800
-              },
-              "paragraphs": [
-                "Lipo Laser Therapy is a safe and non-invasive form of body sculpting. It reduces inches from your body by eliminating fat cells. Treatments target specific parts of the body using advanced laser technology that is virtually painless with little to no down time.",
-                "This non-invasive approach leverages laser energy to penetrate deep into adipose tissue, promoting the release of stored fat. Witness the magic unfold as your body naturally eliminates these fat cells, leaving you with noticeable and lasting results."
               ]
             },
             {
@@ -17998,13 +17608,6 @@
               ]
             },
             {
-              "kind": "prose",
-              "heading": "invisa-RED™ Laser Technology",
-              "paragraphs": [
-                "invisa-RED™ is the latest innovation in body slimming laser lipo technology that can be used to shorten the time it takes to reach your desired weight loss goal. Treatments are safe, non-invasive alternative to traditional fat reduction procedures. Each session removes up to an inch of unwanted fat from any problem area. Treatments are ideal for both men and women, eliminating fat in areas that are unresponsive to diet and exercise."
-              ]
-            },
-            {
               "kind": "subsections",
               "heading": "Program Benefits",
               "subs": [
@@ -18017,33 +17620,7 @@
                     "Lowers Cortisol Level",
                     "Lifestyle Modification Counseling"
                   ]
-                },
-                {
-                  "heading": "Body Contouring And Aesthetics",
-                  "items": [
-                    "Cellulite Elimination",
-                    "Stretch mark-Fading",
-                    "Wrinkle Reduction",
-                    "Increase Collagen Production",
-                    "Tightens and Rejuvenates Skin",
-                    "Improved Circulation",
-                    "Area Specification Fat Reduction"
-                  ]
                 }
-              ]
-            },
-            {
-              "kind": "list",
-              "heading": "The Following Areas Can Be Treated",
-              "items": [
-                "Chin",
-                "Arms",
-                "Waist",
-                "Hips",
-                "Back",
-                "Buttocks",
-                "Legs (Front/Back)",
-                "Chest (men)"
               ]
             },
             {
@@ -19544,7 +19121,7 @@
           },
           "serviceJsonLd": {
             "name": "Peptide Weight Loss for Campton Hills, IL patients",
-            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides and Lipo Laser Therapy to reset metabolism and reduce stubborn fat naturally. Serving patients from Campton Hills, IL.",
+            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides to reset metabolism and reduce stubborn fat naturally. Serving patients from Campton Hills, IL.",
             "canonicalServiceUrl": "https://genesisintegrativemed.com/areas-we-serve/campton-hills/peptide-weight-loss/"
           },
           "sections": [
@@ -19561,20 +19138,6 @@
               "heading": "Lipotropic Peptides",
               "paragraphs": [
                 "Lipotropic compounds are a combination of amino acids, vitamins, and minerals that help metabolize fat in the body. Lipotropic peptides can speed up the process of fat breakdown and enhance your weight loss results."
-              ]
-            },
-            {
-              "kind": "prose",
-              "heading": "Lipo Laser Therapy",
-              "image": {
-                "src": "/images/services/peptide/lipo-laser.webp",
-                "alt": "Lipo laser therapy for body contouring",
-                "width": 1200,
-                "height": 800
-              },
-              "paragraphs": [
-                "Lipo Laser Therapy is a safe and non-invasive form of body sculpting. It reduces inches from your body by eliminating fat cells. Treatments target specific parts of the body using advanced laser technology that is virtually painless with little to no down time.",
-                "This non-invasive approach leverages laser energy to penetrate deep into adipose tissue, promoting the release of stored fat. Witness the magic unfold as your body naturally eliminates these fat cells, leaving you with noticeable and lasting results."
               ]
             },
             {
@@ -19634,13 +19197,6 @@
               ]
             },
             {
-              "kind": "prose",
-              "heading": "invisa-RED™ Laser Technology",
-              "paragraphs": [
-                "invisa-RED™ is the latest innovation in body slimming laser lipo technology that can be used to shorten the time it takes to reach your desired weight loss goal. Treatments are safe, non-invasive alternative to traditional fat reduction procedures. Each session removes up to an inch of unwanted fat from any problem area. Treatments are ideal for both men and women, eliminating fat in areas that are unresponsive to diet and exercise."
-              ]
-            },
-            {
               "kind": "subsections",
               "heading": "Program Benefits",
               "subs": [
@@ -19653,33 +19209,7 @@
                     "Lowers Cortisol Level",
                     "Lifestyle Modification Counseling"
                   ]
-                },
-                {
-                  "heading": "Body Contouring And Aesthetics",
-                  "items": [
-                    "Cellulite Elimination",
-                    "Stretch mark-Fading",
-                    "Wrinkle Reduction",
-                    "Increase Collagen Production",
-                    "Tightens and Rejuvenates Skin",
-                    "Improved Circulation",
-                    "Area Specification Fat Reduction"
-                  ]
                 }
-              ]
-            },
-            {
-              "kind": "list",
-              "heading": "The Following Areas Can Be Treated",
-              "items": [
-                "Chin",
-                "Arms",
-                "Waist",
-                "Hips",
-                "Back",
-                "Buttocks",
-                "Legs (Front/Back)",
-                "Chest (men)"
               ]
             },
             {
@@ -21180,7 +20710,7 @@
           },
           "serviceJsonLd": {
             "name": "Peptide Weight Loss for Elgin, IL patients",
-            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides and Lipo Laser Therapy to reset metabolism and reduce stubborn fat naturally. Serving patients from Elgin, IL.",
+            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides to reset metabolism and reduce stubborn fat naturally. Serving patients from Elgin, IL.",
             "canonicalServiceUrl": "https://genesisintegrativemed.com/areas-we-serve/elgin/peptide-weight-loss/"
           },
           "sections": [
@@ -21197,20 +20727,6 @@
               "heading": "Lipotropic Peptides",
               "paragraphs": [
                 "Lipotropic compounds are a combination of amino acids, vitamins, and minerals that help metabolize fat in the body. Lipotropic peptides can speed up the process of fat breakdown and enhance your weight loss results."
-              ]
-            },
-            {
-              "kind": "prose",
-              "heading": "Lipo Laser Therapy",
-              "image": {
-                "src": "/images/services/peptide/lipo-laser.webp",
-                "alt": "Lipo laser therapy for body contouring",
-                "width": 1200,
-                "height": 800
-              },
-              "paragraphs": [
-                "Lipo Laser Therapy is a safe and non-invasive form of body sculpting. It reduces inches from your body by eliminating fat cells. Treatments target specific parts of the body using advanced laser technology that is virtually painless with little to no down time.",
-                "This non-invasive approach leverages laser energy to penetrate deep into adipose tissue, promoting the release of stored fat. Witness the magic unfold as your body naturally eliminates these fat cells, leaving you with noticeable and lasting results."
               ]
             },
             {
@@ -21270,13 +20786,6 @@
               ]
             },
             {
-              "kind": "prose",
-              "heading": "invisa-RED™ Laser Technology",
-              "paragraphs": [
-                "invisa-RED™ is the latest innovation in body slimming laser lipo technology that can be used to shorten the time it takes to reach your desired weight loss goal. Treatments are safe, non-invasive alternative to traditional fat reduction procedures. Each session removes up to an inch of unwanted fat from any problem area. Treatments are ideal for both men and women, eliminating fat in areas that are unresponsive to diet and exercise."
-              ]
-            },
-            {
               "kind": "subsections",
               "heading": "Program Benefits",
               "subs": [
@@ -21289,33 +20798,7 @@
                     "Lowers Cortisol Level",
                     "Lifestyle Modification Counseling"
                   ]
-                },
-                {
-                  "heading": "Body Contouring And Aesthetics",
-                  "items": [
-                    "Cellulite Elimination",
-                    "Stretch mark-Fading",
-                    "Wrinkle Reduction",
-                    "Increase Collagen Production",
-                    "Tightens and Rejuvenates Skin",
-                    "Improved Circulation",
-                    "Area Specification Fat Reduction"
-                  ]
                 }
-              ]
-            },
-            {
-              "kind": "list",
-              "heading": "The Following Areas Can Be Treated",
-              "items": [
-                "Chin",
-                "Arms",
-                "Waist",
-                "Hips",
-                "Back",
-                "Buttocks",
-                "Legs (Front/Back)",
-                "Chest (men)"
               ]
             },
             {
@@ -22816,7 +22299,7 @@
           },
           "serviceJsonLd": {
             "name": "Peptide Weight Loss for Aurora, IL patients",
-            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides and Lipo Laser Therapy to reset metabolism and reduce stubborn fat naturally. Serving patients from Aurora, IL.",
+            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides to reset metabolism and reduce stubborn fat naturally. Serving patients from Aurora, IL.",
             "canonicalServiceUrl": "https://genesisintegrativemed.com/areas-we-serve/aurora/peptide-weight-loss/"
           },
           "sections": [
@@ -22833,20 +22316,6 @@
               "heading": "Lipotropic Peptides",
               "paragraphs": [
                 "Lipotropic compounds are a combination of amino acids, vitamins, and minerals that help metabolize fat in the body. Lipotropic peptides can speed up the process of fat breakdown and enhance your weight loss results."
-              ]
-            },
-            {
-              "kind": "prose",
-              "heading": "Lipo Laser Therapy",
-              "image": {
-                "src": "/images/services/peptide/lipo-laser.webp",
-                "alt": "Lipo laser therapy for body contouring",
-                "width": 1200,
-                "height": 800
-              },
-              "paragraphs": [
-                "Lipo Laser Therapy is a safe and non-invasive form of body sculpting. It reduces inches from your body by eliminating fat cells. Treatments target specific parts of the body using advanced laser technology that is virtually painless with little to no down time.",
-                "This non-invasive approach leverages laser energy to penetrate deep into adipose tissue, promoting the release of stored fat. Witness the magic unfold as your body naturally eliminates these fat cells, leaving you with noticeable and lasting results."
               ]
             },
             {
@@ -22906,13 +22375,6 @@
               ]
             },
             {
-              "kind": "prose",
-              "heading": "invisa-RED™ Laser Technology",
-              "paragraphs": [
-                "invisa-RED™ is the latest innovation in body slimming laser lipo technology that can be used to shorten the time it takes to reach your desired weight loss goal. Treatments are safe, non-invasive alternative to traditional fat reduction procedures. Each session removes up to an inch of unwanted fat from any problem area. Treatments are ideal for both men and women, eliminating fat in areas that are unresponsive to diet and exercise."
-              ]
-            },
-            {
               "kind": "subsections",
               "heading": "Program Benefits",
               "subs": [
@@ -22925,33 +22387,7 @@
                     "Lowers Cortisol Level",
                     "Lifestyle Modification Counseling"
                   ]
-                },
-                {
-                  "heading": "Body Contouring And Aesthetics",
-                  "items": [
-                    "Cellulite Elimination",
-                    "Stretch mark-Fading",
-                    "Wrinkle Reduction",
-                    "Increase Collagen Production",
-                    "Tightens and Rejuvenates Skin",
-                    "Improved Circulation",
-                    "Area Specification Fat Reduction"
-                  ]
                 }
-              ]
-            },
-            {
-              "kind": "list",
-              "heading": "The Following Areas Can Be Treated",
-              "items": [
-                "Chin",
-                "Arms",
-                "Waist",
-                "Hips",
-                "Back",
-                "Buttocks",
-                "Legs (Front/Back)",
-                "Chest (men)"
               ]
             },
             {
@@ -24452,7 +23888,7 @@
           },
           "serviceJsonLd": {
             "name": "Peptide Weight Loss for Montgomery, IL patients",
-            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides and Lipo Laser Therapy to reset metabolism and reduce stubborn fat naturally. Serving patients from Montgomery, IL.",
+            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides to reset metabolism and reduce stubborn fat naturally. Serving patients from Montgomery, IL.",
             "canonicalServiceUrl": "https://genesisintegrativemed.com/areas-we-serve/montgomery/peptide-weight-loss/"
           },
           "sections": [
@@ -24469,20 +23905,6 @@
               "heading": "Lipotropic Peptides",
               "paragraphs": [
                 "Lipotropic compounds are a combination of amino acids, vitamins, and minerals that help metabolize fat in the body. Lipotropic peptides can speed up the process of fat breakdown and enhance your weight loss results."
-              ]
-            },
-            {
-              "kind": "prose",
-              "heading": "Lipo Laser Therapy",
-              "image": {
-                "src": "/images/services/peptide/lipo-laser.webp",
-                "alt": "Lipo laser therapy for body contouring",
-                "width": 1200,
-                "height": 800
-              },
-              "paragraphs": [
-                "Lipo Laser Therapy is a safe and non-invasive form of body sculpting. It reduces inches from your body by eliminating fat cells. Treatments target specific parts of the body using advanced laser technology that is virtually painless with little to no down time.",
-                "This non-invasive approach leverages laser energy to penetrate deep into adipose tissue, promoting the release of stored fat. Witness the magic unfold as your body naturally eliminates these fat cells, leaving you with noticeable and lasting results."
               ]
             },
             {
@@ -24542,13 +23964,6 @@
               ]
             },
             {
-              "kind": "prose",
-              "heading": "invisa-RED™ Laser Technology",
-              "paragraphs": [
-                "invisa-RED™ is the latest innovation in body slimming laser lipo technology that can be used to shorten the time it takes to reach your desired weight loss goal. Treatments are safe, non-invasive alternative to traditional fat reduction procedures. Each session removes up to an inch of unwanted fat from any problem area. Treatments are ideal for both men and women, eliminating fat in areas that are unresponsive to diet and exercise."
-              ]
-            },
-            {
               "kind": "subsections",
               "heading": "Program Benefits",
               "subs": [
@@ -24561,33 +23976,7 @@
                     "Lowers Cortisol Level",
                     "Lifestyle Modification Counseling"
                   ]
-                },
-                {
-                  "heading": "Body Contouring And Aesthetics",
-                  "items": [
-                    "Cellulite Elimination",
-                    "Stretch mark-Fading",
-                    "Wrinkle Reduction",
-                    "Increase Collagen Production",
-                    "Tightens and Rejuvenates Skin",
-                    "Improved Circulation",
-                    "Area Specification Fat Reduction"
-                  ]
                 }
-              ]
-            },
-            {
-              "kind": "list",
-              "heading": "The Following Areas Can Be Treated",
-              "items": [
-                "Chin",
-                "Arms",
-                "Waist",
-                "Hips",
-                "Back",
-                "Buttocks",
-                "Legs (Front/Back)",
-                "Chest (men)"
               ]
             },
             {
@@ -26088,7 +25477,7 @@
           },
           "serviceJsonLd": {
             "name": "Peptide Weight Loss for Big Rock, IL patients",
-            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides and Lipo Laser Therapy to reset metabolism and reduce stubborn fat naturally. Serving patients from Big Rock, IL.",
+            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides to reset metabolism and reduce stubborn fat naturally. Serving patients from Big Rock, IL.",
             "canonicalServiceUrl": "https://genesisintegrativemed.com/areas-we-serve/big-rock/peptide-weight-loss/"
           },
           "sections": [
@@ -26105,20 +25494,6 @@
               "heading": "Lipotropic Peptides",
               "paragraphs": [
                 "Lipotropic compounds are a combination of amino acids, vitamins, and minerals that help metabolize fat in the body. Lipotropic peptides can speed up the process of fat breakdown and enhance your weight loss results."
-              ]
-            },
-            {
-              "kind": "prose",
-              "heading": "Lipo Laser Therapy",
-              "image": {
-                "src": "/images/services/peptide/lipo-laser.webp",
-                "alt": "Lipo laser therapy for body contouring",
-                "width": 1200,
-                "height": 800
-              },
-              "paragraphs": [
-                "Lipo Laser Therapy is a safe and non-invasive form of body sculpting. It reduces inches from your body by eliminating fat cells. Treatments target specific parts of the body using advanced laser technology that is virtually painless with little to no down time.",
-                "This non-invasive approach leverages laser energy to penetrate deep into adipose tissue, promoting the release of stored fat. Witness the magic unfold as your body naturally eliminates these fat cells, leaving you with noticeable and lasting results."
               ]
             },
             {
@@ -26178,13 +25553,6 @@
               ]
             },
             {
-              "kind": "prose",
-              "heading": "invisa-RED™ Laser Technology",
-              "paragraphs": [
-                "invisa-RED™ is the latest innovation in body slimming laser lipo technology that can be used to shorten the time it takes to reach your desired weight loss goal. Treatments are safe, non-invasive alternative to traditional fat reduction procedures. Each session removes up to an inch of unwanted fat from any problem area. Treatments are ideal for both men and women, eliminating fat in areas that are unresponsive to diet and exercise."
-              ]
-            },
-            {
               "kind": "subsections",
               "heading": "Program Benefits",
               "subs": [
@@ -26197,33 +25565,7 @@
                     "Lowers Cortisol Level",
                     "Lifestyle Modification Counseling"
                   ]
-                },
-                {
-                  "heading": "Body Contouring And Aesthetics",
-                  "items": [
-                    "Cellulite Elimination",
-                    "Stretch mark-Fading",
-                    "Wrinkle Reduction",
-                    "Increase Collagen Production",
-                    "Tightens and Rejuvenates Skin",
-                    "Improved Circulation",
-                    "Area Specification Fat Reduction"
-                  ]
                 }
-              ]
-            },
-            {
-              "kind": "list",
-              "heading": "The Following Areas Can Be Treated",
-              "items": [
-                "Chin",
-                "Arms",
-                "Waist",
-                "Hips",
-                "Back",
-                "Buttocks",
-                "Legs (Front/Back)",
-                "Chest (men)"
               ]
             },
             {
@@ -27724,7 +27066,7 @@
           },
           "serviceJsonLd": {
             "name": "Peptide Weight Loss for Hampshire, IL patients",
-            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides and Lipo Laser Therapy to reset metabolism and reduce stubborn fat naturally. Serving patients from Hampshire, IL.",
+            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides to reset metabolism and reduce stubborn fat naturally. Serving patients from Hampshire, IL.",
             "canonicalServiceUrl": "https://genesisintegrativemed.com/areas-we-serve/hampshire/peptide-weight-loss/"
           },
           "sections": [
@@ -27741,20 +27083,6 @@
               "heading": "Lipotropic Peptides",
               "paragraphs": [
                 "Lipotropic compounds are a combination of amino acids, vitamins, and minerals that help metabolize fat in the body. Lipotropic peptides can speed up the process of fat breakdown and enhance your weight loss results."
-              ]
-            },
-            {
-              "kind": "prose",
-              "heading": "Lipo Laser Therapy",
-              "image": {
-                "src": "/images/services/peptide/lipo-laser.webp",
-                "alt": "Lipo laser therapy for body contouring",
-                "width": 1200,
-                "height": 800
-              },
-              "paragraphs": [
-                "Lipo Laser Therapy is a safe and non-invasive form of body sculpting. It reduces inches from your body by eliminating fat cells. Treatments target specific parts of the body using advanced laser technology that is virtually painless with little to no down time.",
-                "This non-invasive approach leverages laser energy to penetrate deep into adipose tissue, promoting the release of stored fat. Witness the magic unfold as your body naturally eliminates these fat cells, leaving you with noticeable and lasting results."
               ]
             },
             {
@@ -27814,13 +27142,6 @@
               ]
             },
             {
-              "kind": "prose",
-              "heading": "invisa-RED™ Laser Technology",
-              "paragraphs": [
-                "invisa-RED™ is the latest innovation in body slimming laser lipo technology that can be used to shorten the time it takes to reach your desired weight loss goal. Treatments are safe, non-invasive alternative to traditional fat reduction procedures. Each session removes up to an inch of unwanted fat from any problem area. Treatments are ideal for both men and women, eliminating fat in areas that are unresponsive to diet and exercise."
-              ]
-            },
-            {
               "kind": "subsections",
               "heading": "Program Benefits",
               "subs": [
@@ -27833,33 +27154,7 @@
                     "Lowers Cortisol Level",
                     "Lifestyle Modification Counseling"
                   ]
-                },
-                {
-                  "heading": "Body Contouring And Aesthetics",
-                  "items": [
-                    "Cellulite Elimination",
-                    "Stretch mark-Fading",
-                    "Wrinkle Reduction",
-                    "Increase Collagen Production",
-                    "Tightens and Rejuvenates Skin",
-                    "Improved Circulation",
-                    "Area Specification Fat Reduction"
-                  ]
                 }
-              ]
-            },
-            {
-              "kind": "list",
-              "heading": "The Following Areas Can Be Treated",
-              "items": [
-                "Chin",
-                "Arms",
-                "Waist",
-                "Hips",
-                "Back",
-                "Buttocks",
-                "Legs (Front/Back)",
-                "Chest (men)"
               ]
             },
             {
@@ -29360,7 +28655,7 @@
           },
           "serviceJsonLd": {
             "name": "Peptide Weight Loss for Burlington, IL patients",
-            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides and Lipo Laser Therapy to reset metabolism and reduce stubborn fat naturally. Serving patients from Burlington, IL.",
+            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides to reset metabolism and reduce stubborn fat naturally. Serving patients from Burlington, IL.",
             "canonicalServiceUrl": "https://genesisintegrativemed.com/areas-we-serve/burlington/peptide-weight-loss/"
           },
           "sections": [
@@ -29377,20 +28672,6 @@
               "heading": "Lipotropic Peptides",
               "paragraphs": [
                 "Lipotropic compounds are a combination of amino acids, vitamins, and minerals that help metabolize fat in the body. Lipotropic peptides can speed up the process of fat breakdown and enhance your weight loss results."
-              ]
-            },
-            {
-              "kind": "prose",
-              "heading": "Lipo Laser Therapy",
-              "image": {
-                "src": "/images/services/peptide/lipo-laser.webp",
-                "alt": "Lipo laser therapy for body contouring",
-                "width": 1200,
-                "height": 800
-              },
-              "paragraphs": [
-                "Lipo Laser Therapy is a safe and non-invasive form of body sculpting. It reduces inches from your body by eliminating fat cells. Treatments target specific parts of the body using advanced laser technology that is virtually painless with little to no down time.",
-                "This non-invasive approach leverages laser energy to penetrate deep into adipose tissue, promoting the release of stored fat. Witness the magic unfold as your body naturally eliminates these fat cells, leaving you with noticeable and lasting results."
               ]
             },
             {
@@ -29450,13 +28731,6 @@
               ]
             },
             {
-              "kind": "prose",
-              "heading": "invisa-RED™ Laser Technology",
-              "paragraphs": [
-                "invisa-RED™ is the latest innovation in body slimming laser lipo technology that can be used to shorten the time it takes to reach your desired weight loss goal. Treatments are safe, non-invasive alternative to traditional fat reduction procedures. Each session removes up to an inch of unwanted fat from any problem area. Treatments are ideal for both men and women, eliminating fat in areas that are unresponsive to diet and exercise."
-              ]
-            },
-            {
               "kind": "subsections",
               "heading": "Program Benefits",
               "subs": [
@@ -29469,33 +28743,7 @@
                     "Lowers Cortisol Level",
                     "Lifestyle Modification Counseling"
                   ]
-                },
-                {
-                  "heading": "Body Contouring And Aesthetics",
-                  "items": [
-                    "Cellulite Elimination",
-                    "Stretch mark-Fading",
-                    "Wrinkle Reduction",
-                    "Increase Collagen Production",
-                    "Tightens and Rejuvenates Skin",
-                    "Improved Circulation",
-                    "Area Specification Fat Reduction"
-                  ]
                 }
-              ]
-            },
-            {
-              "kind": "list",
-              "heading": "The Following Areas Can Be Treated",
-              "items": [
-                "Chin",
-                "Arms",
-                "Waist",
-                "Hips",
-                "Back",
-                "Buttocks",
-                "Legs (Front/Back)",
-                "Chest (men)"
               ]
             },
             {
@@ -30996,7 +30244,7 @@
           },
           "serviceJsonLd": {
             "name": "Peptide Weight Loss for Maple Park, IL patients",
-            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides and Lipo Laser Therapy to reset metabolism and reduce stubborn fat naturally. Serving patients from Maple Park, IL.",
+            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides to reset metabolism and reduce stubborn fat naturally. Serving patients from Maple Park, IL.",
             "canonicalServiceUrl": "https://genesisintegrativemed.com/areas-we-serve/maple-park/peptide-weight-loss/"
           },
           "sections": [
@@ -31013,20 +30261,6 @@
               "heading": "Lipotropic Peptides",
               "paragraphs": [
                 "Lipotropic compounds are a combination of amino acids, vitamins, and minerals that help metabolize fat in the body. Lipotropic peptides can speed up the process of fat breakdown and enhance your weight loss results."
-              ]
-            },
-            {
-              "kind": "prose",
-              "heading": "Lipo Laser Therapy",
-              "image": {
-                "src": "/images/services/peptide/lipo-laser.webp",
-                "alt": "Lipo laser therapy for body contouring",
-                "width": 1200,
-                "height": 800
-              },
-              "paragraphs": [
-                "Lipo Laser Therapy is a safe and non-invasive form of body sculpting. It reduces inches from your body by eliminating fat cells. Treatments target specific parts of the body using advanced laser technology that is virtually painless with little to no down time.",
-                "This non-invasive approach leverages laser energy to penetrate deep into adipose tissue, promoting the release of stored fat. Witness the magic unfold as your body naturally eliminates these fat cells, leaving you with noticeable and lasting results."
               ]
             },
             {
@@ -31086,13 +30320,6 @@
               ]
             },
             {
-              "kind": "prose",
-              "heading": "invisa-RED™ Laser Technology",
-              "paragraphs": [
-                "invisa-RED™ is the latest innovation in body slimming laser lipo technology that can be used to shorten the time it takes to reach your desired weight loss goal. Treatments are safe, non-invasive alternative to traditional fat reduction procedures. Each session removes up to an inch of unwanted fat from any problem area. Treatments are ideal for both men and women, eliminating fat in areas that are unresponsive to diet and exercise."
-              ]
-            },
-            {
               "kind": "subsections",
               "heading": "Program Benefits",
               "subs": [
@@ -31105,33 +30332,7 @@
                     "Lowers Cortisol Level",
                     "Lifestyle Modification Counseling"
                   ]
-                },
-                {
-                  "heading": "Body Contouring And Aesthetics",
-                  "items": [
-                    "Cellulite Elimination",
-                    "Stretch mark-Fading",
-                    "Wrinkle Reduction",
-                    "Increase Collagen Production",
-                    "Tightens and Rejuvenates Skin",
-                    "Improved Circulation",
-                    "Area Specification Fat Reduction"
-                  ]
                 }
-              ]
-            },
-            {
-              "kind": "list",
-              "heading": "The Following Areas Can Be Treated",
-              "items": [
-                "Chin",
-                "Arms",
-                "Waist",
-                "Hips",
-                "Back",
-                "Buttocks",
-                "Legs (Front/Back)",
-                "Chest (men)"
               ]
             },
             {
@@ -32632,7 +31833,7 @@
           },
           "serviceJsonLd": {
             "name": "Peptide Weight Loss for Kaneville, IL patients",
-            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides and Lipo Laser Therapy to reset metabolism and reduce stubborn fat naturally. Serving patients from Kaneville, IL.",
+            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides to reset metabolism and reduce stubborn fat naturally. Serving patients from Kaneville, IL.",
             "canonicalServiceUrl": "https://genesisintegrativemed.com/areas-we-serve/kaneville/peptide-weight-loss/"
           },
           "sections": [
@@ -32649,20 +31850,6 @@
               "heading": "Lipotropic Peptides",
               "paragraphs": [
                 "Lipotropic compounds are a combination of amino acids, vitamins, and minerals that help metabolize fat in the body. Lipotropic peptides can speed up the process of fat breakdown and enhance your weight loss results."
-              ]
-            },
-            {
-              "kind": "prose",
-              "heading": "Lipo Laser Therapy",
-              "image": {
-                "src": "/images/services/peptide/lipo-laser.webp",
-                "alt": "Lipo laser therapy for body contouring",
-                "width": 1200,
-                "height": 800
-              },
-              "paragraphs": [
-                "Lipo Laser Therapy is a safe and non-invasive form of body sculpting. It reduces inches from your body by eliminating fat cells. Treatments target specific parts of the body using advanced laser technology that is virtually painless with little to no down time.",
-                "This non-invasive approach leverages laser energy to penetrate deep into adipose tissue, promoting the release of stored fat. Witness the magic unfold as your body naturally eliminates these fat cells, leaving you with noticeable and lasting results."
               ]
             },
             {
@@ -32722,13 +31909,6 @@
               ]
             },
             {
-              "kind": "prose",
-              "heading": "invisa-RED™ Laser Technology",
-              "paragraphs": [
-                "invisa-RED™ is the latest innovation in body slimming laser lipo technology that can be used to shorten the time it takes to reach your desired weight loss goal. Treatments are safe, non-invasive alternative to traditional fat reduction procedures. Each session removes up to an inch of unwanted fat from any problem area. Treatments are ideal for both men and women, eliminating fat in areas that are unresponsive to diet and exercise."
-              ]
-            },
-            {
               "kind": "subsections",
               "heading": "Program Benefits",
               "subs": [
@@ -32741,33 +31921,7 @@
                     "Lowers Cortisol Level",
                     "Lifestyle Modification Counseling"
                   ]
-                },
-                {
-                  "heading": "Body Contouring And Aesthetics",
-                  "items": [
-                    "Cellulite Elimination",
-                    "Stretch mark-Fading",
-                    "Wrinkle Reduction",
-                    "Increase Collagen Production",
-                    "Tightens and Rejuvenates Skin",
-                    "Improved Circulation",
-                    "Area Specification Fat Reduction"
-                  ]
                 }
-              ]
-            },
-            {
-              "kind": "list",
-              "heading": "The Following Areas Can Be Treated",
-              "items": [
-                "Chin",
-                "Arms",
-                "Waist",
-                "Hips",
-                "Back",
-                "Buttocks",
-                "Legs (Front/Back)",
-                "Chest (men)"
               ]
             },
             {
@@ -34268,7 +33422,7 @@
           },
           "serviceJsonLd": {
             "name": "Peptide Weight Loss for Pingree Grove, IL patients",
-            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides and Lipo Laser Therapy to reset metabolism and reduce stubborn fat naturally. Serving patients from Pingree Grove, IL.",
+            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides to reset metabolism and reduce stubborn fat naturally. Serving patients from Pingree Grove, IL.",
             "canonicalServiceUrl": "https://genesisintegrativemed.com/areas-we-serve/pingree-grove/peptide-weight-loss/"
           },
           "sections": [
@@ -34285,20 +33439,6 @@
               "heading": "Lipotropic Peptides",
               "paragraphs": [
                 "Lipotropic compounds are a combination of amino acids, vitamins, and minerals that help metabolize fat in the body. Lipotropic peptides can speed up the process of fat breakdown and enhance your weight loss results."
-              ]
-            },
-            {
-              "kind": "prose",
-              "heading": "Lipo Laser Therapy",
-              "image": {
-                "src": "/images/services/peptide/lipo-laser.webp",
-                "alt": "Lipo laser therapy for body contouring",
-                "width": 1200,
-                "height": 800
-              },
-              "paragraphs": [
-                "Lipo Laser Therapy is a safe and non-invasive form of body sculpting. It reduces inches from your body by eliminating fat cells. Treatments target specific parts of the body using advanced laser technology that is virtually painless with little to no down time.",
-                "This non-invasive approach leverages laser energy to penetrate deep into adipose tissue, promoting the release of stored fat. Witness the magic unfold as your body naturally eliminates these fat cells, leaving you with noticeable and lasting results."
               ]
             },
             {
@@ -34358,13 +33498,6 @@
               ]
             },
             {
-              "kind": "prose",
-              "heading": "invisa-RED™ Laser Technology",
-              "paragraphs": [
-                "invisa-RED™ is the latest innovation in body slimming laser lipo technology that can be used to shorten the time it takes to reach your desired weight loss goal. Treatments are safe, non-invasive alternative to traditional fat reduction procedures. Each session removes up to an inch of unwanted fat from any problem area. Treatments are ideal for both men and women, eliminating fat in areas that are unresponsive to diet and exercise."
-              ]
-            },
-            {
               "kind": "subsections",
               "heading": "Program Benefits",
               "subs": [
@@ -34377,33 +33510,7 @@
                     "Lowers Cortisol Level",
                     "Lifestyle Modification Counseling"
                   ]
-                },
-                {
-                  "heading": "Body Contouring And Aesthetics",
-                  "items": [
-                    "Cellulite Elimination",
-                    "Stretch mark-Fading",
-                    "Wrinkle Reduction",
-                    "Increase Collagen Production",
-                    "Tightens and Rejuvenates Skin",
-                    "Improved Circulation",
-                    "Area Specification Fat Reduction"
-                  ]
                 }
-              ]
-            },
-            {
-              "kind": "list",
-              "heading": "The Following Areas Can Be Treated",
-              "items": [
-                "Chin",
-                "Arms",
-                "Waist",
-                "Hips",
-                "Back",
-                "Buttocks",
-                "Legs (Front/Back)",
-                "Chest (men)"
               ]
             },
             {
@@ -35904,7 +35011,7 @@
           },
           "serviceJsonLd": {
             "name": "Peptide Weight Loss for Gilberts, IL patients",
-            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides and Lipo Laser Therapy to reset metabolism and reduce stubborn fat naturally. Serving patients from Gilberts, IL.",
+            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides to reset metabolism and reduce stubborn fat naturally. Serving patients from Gilberts, IL.",
             "canonicalServiceUrl": "https://genesisintegrativemed.com/areas-we-serve/gilberts/peptide-weight-loss/"
           },
           "sections": [
@@ -35921,20 +35028,6 @@
               "heading": "Lipotropic Peptides",
               "paragraphs": [
                 "Lipotropic compounds are a combination of amino acids, vitamins, and minerals that help metabolize fat in the body. Lipotropic peptides can speed up the process of fat breakdown and enhance your weight loss results."
-              ]
-            },
-            {
-              "kind": "prose",
-              "heading": "Lipo Laser Therapy",
-              "image": {
-                "src": "/images/services/peptide/lipo-laser.webp",
-                "alt": "Lipo laser therapy for body contouring",
-                "width": 1200,
-                "height": 800
-              },
-              "paragraphs": [
-                "Lipo Laser Therapy is a safe and non-invasive form of body sculpting. It reduces inches from your body by eliminating fat cells. Treatments target specific parts of the body using advanced laser technology that is virtually painless with little to no down time.",
-                "This non-invasive approach leverages laser energy to penetrate deep into adipose tissue, promoting the release of stored fat. Witness the magic unfold as your body naturally eliminates these fat cells, leaving you with noticeable and lasting results."
               ]
             },
             {
@@ -35994,13 +35087,6 @@
               ]
             },
             {
-              "kind": "prose",
-              "heading": "invisa-RED™ Laser Technology",
-              "paragraphs": [
-                "invisa-RED™ is the latest innovation in body slimming laser lipo technology that can be used to shorten the time it takes to reach your desired weight loss goal. Treatments are safe, non-invasive alternative to traditional fat reduction procedures. Each session removes up to an inch of unwanted fat from any problem area. Treatments are ideal for both men and women, eliminating fat in areas that are unresponsive to diet and exercise."
-              ]
-            },
-            {
               "kind": "subsections",
               "heading": "Program Benefits",
               "subs": [
@@ -36013,33 +35099,7 @@
                     "Lowers Cortisol Level",
                     "Lifestyle Modification Counseling"
                   ]
-                },
-                {
-                  "heading": "Body Contouring And Aesthetics",
-                  "items": [
-                    "Cellulite Elimination",
-                    "Stretch mark-Fading",
-                    "Wrinkle Reduction",
-                    "Increase Collagen Production",
-                    "Tightens and Rejuvenates Skin",
-                    "Improved Circulation",
-                    "Area Specification Fat Reduction"
-                  ]
                 }
-              ]
-            },
-            {
-              "kind": "list",
-              "heading": "The Following Areas Can Be Treated",
-              "items": [
-                "Chin",
-                "Arms",
-                "Waist",
-                "Hips",
-                "Back",
-                "Buttocks",
-                "Legs (Front/Back)",
-                "Chest (men)"
               ]
             },
             {
@@ -37540,7 +36600,7 @@
           },
           "serviceJsonLd": {
             "name": "Peptide Weight Loss for Carpentersville, IL patients",
-            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides and Lipo Laser Therapy to reset metabolism and reduce stubborn fat naturally. Serving patients from Carpentersville, IL.",
+            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides to reset metabolism and reduce stubborn fat naturally. Serving patients from Carpentersville, IL.",
             "canonicalServiceUrl": "https://genesisintegrativemed.com/areas-we-serve/carpentersville/peptide-weight-loss/"
           },
           "sections": [
@@ -37557,20 +36617,6 @@
               "heading": "Lipotropic Peptides",
               "paragraphs": [
                 "Lipotropic compounds are a combination of amino acids, vitamins, and minerals that help metabolize fat in the body. Lipotropic peptides can speed up the process of fat breakdown and enhance your weight loss results."
-              ]
-            },
-            {
-              "kind": "prose",
-              "heading": "Lipo Laser Therapy",
-              "image": {
-                "src": "/images/services/peptide/lipo-laser.webp",
-                "alt": "Lipo laser therapy for body contouring",
-                "width": 1200,
-                "height": 800
-              },
-              "paragraphs": [
-                "Lipo Laser Therapy is a safe and non-invasive form of body sculpting. It reduces inches from your body by eliminating fat cells. Treatments target specific parts of the body using advanced laser technology that is virtually painless with little to no down time.",
-                "This non-invasive approach leverages laser energy to penetrate deep into adipose tissue, promoting the release of stored fat. Witness the magic unfold as your body naturally eliminates these fat cells, leaving you with noticeable and lasting results."
               ]
             },
             {
@@ -37630,13 +36676,6 @@
               ]
             },
             {
-              "kind": "prose",
-              "heading": "invisa-RED™ Laser Technology",
-              "paragraphs": [
-                "invisa-RED™ is the latest innovation in body slimming laser lipo technology that can be used to shorten the time it takes to reach your desired weight loss goal. Treatments are safe, non-invasive alternative to traditional fat reduction procedures. Each session removes up to an inch of unwanted fat from any problem area. Treatments are ideal for both men and women, eliminating fat in areas that are unresponsive to diet and exercise."
-              ]
-            },
-            {
               "kind": "subsections",
               "heading": "Program Benefits",
               "subs": [
@@ -37649,33 +36688,7 @@
                     "Lowers Cortisol Level",
                     "Lifestyle Modification Counseling"
                   ]
-                },
-                {
-                  "heading": "Body Contouring And Aesthetics",
-                  "items": [
-                    "Cellulite Elimination",
-                    "Stretch mark-Fading",
-                    "Wrinkle Reduction",
-                    "Increase Collagen Production",
-                    "Tightens and Rejuvenates Skin",
-                    "Improved Circulation",
-                    "Area Specification Fat Reduction"
-                  ]
                 }
-              ]
-            },
-            {
-              "kind": "list",
-              "heading": "The Following Areas Can Be Treated",
-              "items": [
-                "Chin",
-                "Arms",
-                "Waist",
-                "Hips",
-                "Back",
-                "Buttocks",
-                "Legs (Front/Back)",
-                "Chest (men)"
               ]
             },
             {
@@ -39176,7 +38189,7 @@
           },
           "serviceJsonLd": {
             "name": "Peptide Weight Loss for Wheaton, IL patients",
-            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides and Lipo Laser Therapy to reset metabolism and reduce stubborn fat naturally. Serving patients from Wheaton, IL.",
+            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides to reset metabolism and reduce stubborn fat naturally. Serving patients from Wheaton, IL.",
             "canonicalServiceUrl": "https://genesisintegrativemed.com/areas-we-serve/wheaton/peptide-weight-loss/"
           },
           "sections": [
@@ -39193,20 +38206,6 @@
               "heading": "Lipotropic Peptides",
               "paragraphs": [
                 "Lipotropic compounds are a combination of amino acids, vitamins, and minerals that help metabolize fat in the body. Lipotropic peptides can speed up the process of fat breakdown and enhance your weight loss results."
-              ]
-            },
-            {
-              "kind": "prose",
-              "heading": "Lipo Laser Therapy",
-              "image": {
-                "src": "/images/services/peptide/lipo-laser.webp",
-                "alt": "Lipo laser therapy for body contouring",
-                "width": 1200,
-                "height": 800
-              },
-              "paragraphs": [
-                "Lipo Laser Therapy is a safe and non-invasive form of body sculpting. It reduces inches from your body by eliminating fat cells. Treatments target specific parts of the body using advanced laser technology that is virtually painless with little to no down time.",
-                "This non-invasive approach leverages laser energy to penetrate deep into adipose tissue, promoting the release of stored fat. Witness the magic unfold as your body naturally eliminates these fat cells, leaving you with noticeable and lasting results."
               ]
             },
             {
@@ -39266,13 +38265,6 @@
               ]
             },
             {
-              "kind": "prose",
-              "heading": "invisa-RED™ Laser Technology",
-              "paragraphs": [
-                "invisa-RED™ is the latest innovation in body slimming laser lipo technology that can be used to shorten the time it takes to reach your desired weight loss goal. Treatments are safe, non-invasive alternative to traditional fat reduction procedures. Each session removes up to an inch of unwanted fat from any problem area. Treatments are ideal for both men and women, eliminating fat in areas that are unresponsive to diet and exercise."
-              ]
-            },
-            {
               "kind": "subsections",
               "heading": "Program Benefits",
               "subs": [
@@ -39285,33 +38277,7 @@
                     "Lowers Cortisol Level",
                     "Lifestyle Modification Counseling"
                   ]
-                },
-                {
-                  "heading": "Body Contouring And Aesthetics",
-                  "items": [
-                    "Cellulite Elimination",
-                    "Stretch mark-Fading",
-                    "Wrinkle Reduction",
-                    "Increase Collagen Production",
-                    "Tightens and Rejuvenates Skin",
-                    "Improved Circulation",
-                    "Area Specification Fat Reduction"
-                  ]
                 }
-              ]
-            },
-            {
-              "kind": "list",
-              "heading": "The Following Areas Can Be Treated",
-              "items": [
-                "Chin",
-                "Arms",
-                "Waist",
-                "Hips",
-                "Back",
-                "Buttocks",
-                "Legs (Front/Back)",
-                "Chest (men)"
               ]
             },
             {
@@ -40812,7 +39778,7 @@
           },
           "serviceJsonLd": {
             "name": "Peptide Weight Loss for Glen Ellyn, IL patients",
-            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides and Lipo Laser Therapy to reset metabolism and reduce stubborn fat naturally. Serving patients from Glen Ellyn, IL.",
+            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides to reset metabolism and reduce stubborn fat naturally. Serving patients from Glen Ellyn, IL.",
             "canonicalServiceUrl": "https://genesisintegrativemed.com/areas-we-serve/glen-ellyn/peptide-weight-loss/"
           },
           "sections": [
@@ -40829,20 +39795,6 @@
               "heading": "Lipotropic Peptides",
               "paragraphs": [
                 "Lipotropic compounds are a combination of amino acids, vitamins, and minerals that help metabolize fat in the body. Lipotropic peptides can speed up the process of fat breakdown and enhance your weight loss results."
-              ]
-            },
-            {
-              "kind": "prose",
-              "heading": "Lipo Laser Therapy",
-              "image": {
-                "src": "/images/services/peptide/lipo-laser.webp",
-                "alt": "Lipo laser therapy for body contouring",
-                "width": 1200,
-                "height": 800
-              },
-              "paragraphs": [
-                "Lipo Laser Therapy is a safe and non-invasive form of body sculpting. It reduces inches from your body by eliminating fat cells. Treatments target specific parts of the body using advanced laser technology that is virtually painless with little to no down time.",
-                "This non-invasive approach leverages laser energy to penetrate deep into adipose tissue, promoting the release of stored fat. Witness the magic unfold as your body naturally eliminates these fat cells, leaving you with noticeable and lasting results."
               ]
             },
             {
@@ -40902,13 +39854,6 @@
               ]
             },
             {
-              "kind": "prose",
-              "heading": "invisa-RED™ Laser Technology",
-              "paragraphs": [
-                "invisa-RED™ is the latest innovation in body slimming laser lipo technology that can be used to shorten the time it takes to reach your desired weight loss goal. Treatments are safe, non-invasive alternative to traditional fat reduction procedures. Each session removes up to an inch of unwanted fat from any problem area. Treatments are ideal for both men and women, eliminating fat in areas that are unresponsive to diet and exercise."
-              ]
-            },
-            {
               "kind": "subsections",
               "heading": "Program Benefits",
               "subs": [
@@ -40921,33 +39866,7 @@
                     "Lowers Cortisol Level",
                     "Lifestyle Modification Counseling"
                   ]
-                },
-                {
-                  "heading": "Body Contouring And Aesthetics",
-                  "items": [
-                    "Cellulite Elimination",
-                    "Stretch mark-Fading",
-                    "Wrinkle Reduction",
-                    "Increase Collagen Production",
-                    "Tightens and Rejuvenates Skin",
-                    "Improved Circulation",
-                    "Area Specification Fat Reduction"
-                  ]
                 }
-              ]
-            },
-            {
-              "kind": "list",
-              "heading": "The Following Areas Can Be Treated",
-              "items": [
-                "Chin",
-                "Arms",
-                "Waist",
-                "Hips",
-                "Back",
-                "Buttocks",
-                "Legs (Front/Back)",
-                "Chest (men)"
               ]
             },
             {
@@ -42448,7 +41367,7 @@
           },
           "serviceJsonLd": {
             "name": "Peptide Weight Loss for Winfield, IL patients",
-            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides and Lipo Laser Therapy to reset metabolism and reduce stubborn fat naturally. Serving patients from Winfield, IL.",
+            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides to reset metabolism and reduce stubborn fat naturally. Serving patients from Winfield, IL.",
             "canonicalServiceUrl": "https://genesisintegrativemed.com/areas-we-serve/winfield/peptide-weight-loss/"
           },
           "sections": [
@@ -42465,20 +41384,6 @@
               "heading": "Lipotropic Peptides",
               "paragraphs": [
                 "Lipotropic compounds are a combination of amino acids, vitamins, and minerals that help metabolize fat in the body. Lipotropic peptides can speed up the process of fat breakdown and enhance your weight loss results."
-              ]
-            },
-            {
-              "kind": "prose",
-              "heading": "Lipo Laser Therapy",
-              "image": {
-                "src": "/images/services/peptide/lipo-laser.webp",
-                "alt": "Lipo laser therapy for body contouring",
-                "width": 1200,
-                "height": 800
-              },
-              "paragraphs": [
-                "Lipo Laser Therapy is a safe and non-invasive form of body sculpting. It reduces inches from your body by eliminating fat cells. Treatments target specific parts of the body using advanced laser technology that is virtually painless with little to no down time.",
-                "This non-invasive approach leverages laser energy to penetrate deep into adipose tissue, promoting the release of stored fat. Witness the magic unfold as your body naturally eliminates these fat cells, leaving you with noticeable and lasting results."
               ]
             },
             {
@@ -42538,13 +41443,6 @@
               ]
             },
             {
-              "kind": "prose",
-              "heading": "invisa-RED™ Laser Technology",
-              "paragraphs": [
-                "invisa-RED™ is the latest innovation in body slimming laser lipo technology that can be used to shorten the time it takes to reach your desired weight loss goal. Treatments are safe, non-invasive alternative to traditional fat reduction procedures. Each session removes up to an inch of unwanted fat from any problem area. Treatments are ideal for both men and women, eliminating fat in areas that are unresponsive to diet and exercise."
-              ]
-            },
-            {
               "kind": "subsections",
               "heading": "Program Benefits",
               "subs": [
@@ -42557,33 +41455,7 @@
                     "Lowers Cortisol Level",
                     "Lifestyle Modification Counseling"
                   ]
-                },
-                {
-                  "heading": "Body Contouring And Aesthetics",
-                  "items": [
-                    "Cellulite Elimination",
-                    "Stretch mark-Fading",
-                    "Wrinkle Reduction",
-                    "Increase Collagen Production",
-                    "Tightens and Rejuvenates Skin",
-                    "Improved Circulation",
-                    "Area Specification Fat Reduction"
-                  ]
                 }
-              ]
-            },
-            {
-              "kind": "list",
-              "heading": "The Following Areas Can Be Treated",
-              "items": [
-                "Chin",
-                "Arms",
-                "Waist",
-                "Hips",
-                "Back",
-                "Buttocks",
-                "Legs (Front/Back)",
-                "Chest (men)"
               ]
             },
             {
@@ -44084,7 +42956,7 @@
           },
           "serviceJsonLd": {
             "name": "Peptide Weight Loss for Warrenville, IL patients",
-            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides and Lipo Laser Therapy to reset metabolism and reduce stubborn fat naturally. Serving patients from Warrenville, IL.",
+            "description": "A doctor-directed medical weight loss program combining Lipotropic Peptides to reset metabolism and reduce stubborn fat naturally. Serving patients from Warrenville, IL.",
             "canonicalServiceUrl": "https://genesisintegrativemed.com/areas-we-serve/warrenville/peptide-weight-loss/"
           },
           "sections": [
@@ -44101,20 +42973,6 @@
               "heading": "Lipotropic Peptides",
               "paragraphs": [
                 "Lipotropic compounds are a combination of amino acids, vitamins, and minerals that help metabolize fat in the body. Lipotropic peptides can speed up the process of fat breakdown and enhance your weight loss results."
-              ]
-            },
-            {
-              "kind": "prose",
-              "heading": "Lipo Laser Therapy",
-              "image": {
-                "src": "/images/services/peptide/lipo-laser.webp",
-                "alt": "Lipo laser therapy for body contouring",
-                "width": 1200,
-                "height": 800
-              },
-              "paragraphs": [
-                "Lipo Laser Therapy is a safe and non-invasive form of body sculpting. It reduces inches from your body by eliminating fat cells. Treatments target specific parts of the body using advanced laser technology that is virtually painless with little to no down time.",
-                "This non-invasive approach leverages laser energy to penetrate deep into adipose tissue, promoting the release of stored fat. Witness the magic unfold as your body naturally eliminates these fat cells, leaving you with noticeable and lasting results."
               ]
             },
             {
@@ -44174,13 +43032,6 @@
               ]
             },
             {
-              "kind": "prose",
-              "heading": "invisa-RED™ Laser Technology",
-              "paragraphs": [
-                "invisa-RED™ is the latest innovation in body slimming laser lipo technology that can be used to shorten the time it takes to reach your desired weight loss goal. Treatments are safe, non-invasive alternative to traditional fat reduction procedures. Each session removes up to an inch of unwanted fat from any problem area. Treatments are ideal for both men and women, eliminating fat in areas that are unresponsive to diet and exercise."
-              ]
-            },
-            {
               "kind": "subsections",
               "heading": "Program Benefits",
               "subs": [
@@ -44193,33 +43044,7 @@
                     "Lowers Cortisol Level",
                     "Lifestyle Modification Counseling"
                   ]
-                },
-                {
-                  "heading": "Body Contouring And Aesthetics",
-                  "items": [
-                    "Cellulite Elimination",
-                    "Stretch mark-Fading",
-                    "Wrinkle Reduction",
-                    "Increase Collagen Production",
-                    "Tightens and Rejuvenates Skin",
-                    "Improved Circulation",
-                    "Area Specification Fat Reduction"
-                  ]
                 }
-              ]
-            },
-            {
-              "kind": "list",
-              "heading": "The Following Areas Can Be Treated",
-              "items": [
-                "Chin",
-                "Arms",
-                "Waist",
-                "Hips",
-                "Back",
-                "Buttocks",
-                "Legs (Front/Back)",
-                "Chest (men)"
               ]
             },
             {
@@ -56792,8 +55617,8 @@
             }
           },
           "prev": {
-            "title": "Five Things You Need to Know About Laser Lipo",
-            "href": "/need-to-know-about-laser-lipo/"
+            "title": "Telehealth: The Advantages of Telemedicine",
+            "href": "/telehealth-the-advantages-of-telemedicine/"
           },
           "meta": {
             "title": "Knee Pain: Find Relief and Treatment Options",
@@ -56804,163 +55629,6 @@
         },
         "excerpt": "Find knee pain relief! Genesis Integrative Medicine in Geneva, IL offers effective treatments for various causes. Regain mobility today.",
         "canonicalUrl": "https://genesisintegrativemed.com/blog/causes-of-knee-pain/",
-        "_status": "draft"
-      }
-    },
-    {
-      "collection": "posts",
-      "legacyId": "post:need-to-know-about-laser-lipo",
-      "sourceUrl": "https://genesisintegrativemed.com/blog/need-to-know-about-laser-lipo/",
-      "data": {
-        "title": "Five Things You Need to Know About Laser Lipo",
-        "slug": "need-to-know-about-laser-lipo",
-        "path": "/blog/need-to-know-about-laser-lipo",
-        "legacyId": "post:need-to-know-about-laser-lipo",
-        "sourceUrl": "https://genesisintegrativemed.com/blog/need-to-know-about-laser-lipo/",
-        "category": "Weight Loss",
-        "dek": "How the therapy of laser for weight loss works, who it’s designed for, and what to expect before, during, and after treatment at Genesis Integrative Medicine.",
-        "readTime": "5 min read",
-        "postDate": "2024-02-02",
-        "imageSrc": "/images/blog/need-to-know-about-laser-lipo.jpg",
-        "imageAlt": "Laser lipo treatment being performed on a patient’s midsection",
-        "content": {
-          "slug": "need-to-know-about-laser-lipo",
-          "title": "Five Things You Need to Know About Laser Lipo",
-          "dek": "How the therapy of laser for weight loss works, who it’s designed for, and what to expect before, during, and after treatment at Genesis Integrative Medicine.",
-          "date": "2024-02-02",
-          "category": "Weight Loss",
-          "readTime": "5 min read",
-          "image": {
-            "src": "/images/blog/need-to-know-about-laser-lipo.jpg",
-            "alt": "Laser lipo treatment being performed on a patient’s midsection"
-          },
-          "sections": [
-            {
-              "heading": "A Non-Invasive Path to Body Sculpting in Geneva",
-              "blocks": [
-                {
-                  "kind": "paragraph",
-                  "text": "If you are wondering how the therapy of laser for weight loss works, contact one of our lipo laser experts at Genesis Integrative Medicine now!"
-                },
-                {
-                  "kind": "paragraph",
-                  "text": "Lipo laser treatment is different than traditional liposuction in that it doesn’t involve suctioning; this makes the treatment less traumatic with faster recovery time and reduced risks of complications. Our expert for laser weight loss will study your condition and come up with the best-suited lipo laser therapy for your condition. Visit Genesis Integrative Medicine now!"
-                }
-              ]
-            },
-            {
-              "heading": "How to Prepare for Laser Lipo?",
-              "blocks": [
-                {
-                  "kind": "paragraph",
-                  "text": "Laser lipo is suitable for individuals near their target body weight seeking to enhance their physique, in contrast to CoolSculpting, which is designed for those dealing with significant overweight conditions. Laser liposuction for weight loss is not designed as an alternative weight-loss treatment and should not be seen as replacing diet and regular exercise in terms of results."
-                },
-                {
-                  "kind": "paragraph",
-                  "text": "Before getting laser lipo, your medical provider will gather an in-depth medical history and complete a full body exam. In preparation for treatment, avoid eating fatty or sugary sweets before commencing laser lipo. Staying well-hydrated is crucial in facilitating this process. Exercise can further stimulate the lymphatic system, expediting the release of glycerol and water from deceased fat cells."
-                },
-                {
-                  "kind": "paragraph",
-                  "text": "Lipo laser treatment is a non-invasive alternative to surgical liposuction that does not involve needles and incisions, takes approximately half an hour per area, and is performed in your doctor’s office. It is an ideal option for individuals trying to eliminate stubborn pockets of fat that remain resistant to diet and exercise alone."
-                }
-              ]
-            },
-            {
-              "heading": "What to Expect During the Procedure?",
-              "blocks": [
-                {
-                  "kind": "paragraph",
-                  "text": "Laser lipo is an easy and non-painful procedure to heat away unwanted fat beneath your skin, producing noticeable results in one treatment session. Lipo therapy is performed while you are awake, making it both safe and non-invasive compared to standard liposuction procedures. A doctor will numb the area with an anesthetic so you won’t experience any pain from this form of treatment. To learn about the benefits of laser lipo treatment, visit Genesis Integrative Medicine Center today!"
-                },
-                {
-                  "kind": "paragraph",
-                  "text": "Before getting laser lipo, it is wise to avoid certain foods and supplements that could increase the risk of bruising, such as tobacco smoking, which reduces blood flow to the area and can create complications during recovery. Furthermore, it is also wise to drink enough water throughout your session to stay hydrated, this will help flush out fat cells more effectively and speed up recovery time. Learn more about this innovative laser belly fat removal therapy by contacting one of our laser lipo therapy experts at Genesis Integrative Medicine today!"
-                }
-              ]
-            },
-            {
-              "heading": "After the Procedure",
-              "blocks": [
-                {
-                  "kind": "paragraph",
-                  "text": "Laser liposuction for weight loss is a non-invasive procedure that uses laser energy to destroy fat cells beneath the skin. It’s non-invasive than traditional liposuction due to fewer complications like bruising and swelling from conventional liposuction procedures. Laser energy also causes collagen fibers to contract, tightening skin around an area and making body-sculpting results possible with reduced recovery times. By learning and understanding more about this innovative and non-invasive therapy, you can make more informed decisions about whether you need this treatment or not. To stay informed about lipo laser treatment, consult a leading laser lipo specialist at Genesis Integrative Medicine today. We are known to offer patient-centric and reliable treatments and therapies for our patients, helping them lead a better and healthier life."
-                },
-                {
-                  "kind": "paragraph",
-                  "text": "Patients may need to take some time off from work, depending on the size and scope of the treatment, as well as their overall health considerations. It is advisable to rest and ensure adequate fluid intake, with water or fruit juice being excellent options. Furthermore, alcohol should be avoided since this may reduce blood flow to your treated areas, making healing harder overall."
-                }
-              ]
-            },
-            {
-              "heading": "The Benefits of Laser Lipo",
-              "blocks": [
-                {
-                  "kind": "paragraph",
-                  "text": "The therapy of laser liposuction for weight loss has a shorter recovery period than traditional liposuction; patients typically return to work and other activities within days. Lasers not only reduce fat, but they can also tighten the skin in the treatment area. This is particularly beneficial for people with loose skin after weight loss, the heat generated from lasers helps stimulate new collagen production for tight and sculpted-looking skin."
-                },
-                {
-                  "kind": "paragraph",
-                  "text": "Opposed to CoolSculpting’s freezing of fat cells, laser liposuction for weight loss does not directly destroy fat cells but does inhibit their ability to store any additional fat; they will still develop elsewhere on your body for optimal results; it’s important to continue exercising and eating healthily, after treatment."
-                }
-              ]
-            },
-            {
-              "heading": "Getting Laser Lipo from the Professional",
-              "blocks": [
-                {
-                  "kind": "paragraph",
-                  "text": "Lipo laser treatment is an effective, safe, and non-invasive solution to help you safely reduce fat in your stomach area. The treatment enables you to achieve a more defined physique by eliminating stubborn pockets of fat resistant to diet and exercise."
-                },
-                {
-                  "kind": "paragraph",
-                  "text": "Before laser sculpting lipo treatment, consult one of our reputable specialists at Genesis Integrative Medicine, who can develop a customized treatment plan that best meets your needs. Also, make sure that you drink sufficient water and consume a low-fat diet for optimum results. It’s important to note that laser liposuction is not intended for individuals who are obese; instead, it serves as a body-sculpting treatment for those approaching their ideal weight and can be an excellent addition to a healthier lifestyle."
-                }
-              ]
-            },
-            {
-              "heading": "Conclusion",
-              "blocks": [
-                {
-                  "kind": "paragraph",
-                  "text": "At your consultation, our practitioners at Genesis Integrative Medicine will assess whether the laser belly fat removal procedure suits you by reviewing your health and examining the size and location of your fatty deposits that need removal."
-                },
-                {
-                  "kind": "paragraph",
-                  "text": "Before beginning the laser weight loss therapy, a local anesthetic injection will be given so you do not feel any pain during it. When this has an effect, your clinician will make a small incision at the target site and insert a cannula with a laser-emitting device into it."
-                },
-                {
-                  "kind": "paragraph",
-                  "text": "Lipo laser therapy is an FDA-approved technique that utilizes laser energy to heat and liquefy fat cells, making them easier for surgeons to suction away. To learn more about this innovative and non-invasive treatment, visit Genesis Integrative Medicine today. Book your appointment with us now!"
-                }
-              ]
-            }
-          ],
-          "cta": {
-            "kicker": "Curious if laser lipo is right for you?",
-            "heading": "Book a body-sculpting consultation in Geneva",
-            "body": "Our specialists will review your health, examine your target areas, and design a customized plan that fits your goals.",
-            "primary": {
-              "label": "Peptide & weight loss options",
-              "href": "/services/peptide-weight-loss/"
-            },
-            "secondary": {
-              "label": "Contact us",
-              "href": "/contact/"
-            }
-          },
-          "next": {
-            "title": "Must-know Causes of Knee Pain and the Best-suited Treatments",
-            "href": "/causes-of-knee-pain/"
-          },
-          "meta": {
-            "title": "Laser Lipo Guide | 2025",
-            "description": "Unlock the secrets of Laser Lipo in 5 points: effectiveness, safety, target areas, procedure details, and post-care. read now!",
-            "canonical": "https://genesisintegrativemed.com/need-to-know-about-laser-lipo/",
-            "ogImage": "/images/blog/need-to-know-about-laser-lipo.jpg"
-          }
-        },
-        "excerpt": "Unlock the secrets of Laser Lipo in 5 points: effectiveness, safety, target areas, procedure details, and post-care. read now!",
-        "canonicalUrl": "https://genesisintegrativemed.com/blog/need-to-know-about-laser-lipo/",
         "_status": "draft"
       }
     },
@@ -57299,105 +55967,6 @@
         },
         "excerpt": "Relieve chronic headaches and migraines with chiropractic care and alternative therapies at Genesis Integrative Medicine. Discover the root cause and find long-term relief.",
         "canonicalUrl": "https://genesisintegrativemed.com/blog/get-to-the-root-cause-of-headaches/",
-        "_status": "draft"
-      }
-    },
-    {
-      "collection": "posts",
-      "legacyId": "post:eliminate-unwanted-fat-with-invisa-red-laser-treatments",
-      "sourceUrl": "https://genesisintegrativemed.com/blog/eliminate-unwanted-fat-with-invisa-red-laser-treatments/",
-      "data": {
-        "title": "Eliminate Unwanted Fat With invisa-RED™ Laser Treatments",
-        "slug": "eliminate-unwanted-fat-with-invisa-red-laser-treatments",
-        "path": "/blog/eliminate-unwanted-fat-with-invisa-red-laser-treatments",
-        "legacyId": "post:eliminate-unwanted-fat-with-invisa-red-laser-treatments",
-        "sourceUrl": "https://genesisintegrativemed.com/blog/eliminate-unwanted-fat-with-invisa-red-laser-treatments/",
-        "category": "Wellness",
-        "dek": "Carrying excess weight can be quite harmful to your health. In fact, obesity is a chronic condition impacting more than two in three adults. Obesity can place you at risk for a variety of preventable illnesses,...",
-        "readTime": "2 min read",
-        "postDate": "2020-02-01",
-        "imageSrc": "/images/blog/eliminate-unwanted-fat-with-invisa-red-laser-treatments.jpg",
-        "imageAlt": "Eliminate Unwanted Fat With invisa-RED™ Laser Treatments",
-        "content": {
-          "slug": "eliminate-unwanted-fat-with-invisa-red-laser-treatments",
-          "title": "Eliminate Unwanted Fat With invisa-RED™ Laser Treatments",
-          "dek": "Carrying excess weight can be quite harmful to your health. In fact, obesity is a chronic condition impacting more than two in three adults. Obesity can place you at risk for a variety of preventable illnesses,...",
-          "date": "2020-02-01",
-          "category": "Wellness",
-          "readTime": "2 min read",
-          "image": {
-            "src": "/images/blog/eliminate-unwanted-fat-with-invisa-red-laser-treatments.jpg",
-            "alt": "Eliminate Unwanted Fat With invisa-RED™ Laser Treatments"
-          },
-          "sections": [
-            {
-              "heading": "How invisa-RED™ works",
-              "blocks": [
-                {
-                  "kind": "paragraph",
-                  "text": "Carrying excess weight can be quite harmful to your health. In fact, obesity is a chronic condition impacting more than two in three adults. Obesity can place you at risk for a variety of preventable illnesses, including:"
-                },
-                {
-                  "kind": "list",
-                  "items": [
-                    "Heart disease",
-                    "Type 2 diabetes",
-                    "Stroke",
-                    "Kidney disease",
-                    "Fatty liver disease",
-                    "Chronic illness"
-                  ]
-                },
-                {
-                  "kind": "paragraph",
-                  "text": "At Genesis Integrative Medicine, Dr. Nathan Conroy and our team are here to provide you with the best solutions for your overall healthcare. We believe in holistic medicine that doesn’t rely on harmful chemicals but instead, produces lasting and effective solutions. That’s why we’re excited to provide you with visa-RED™ laser treatments."
-                },
-                {
-                  "kind": "paragraph",
-                  "text": "Invisa-RED™ uses advanced laser technology to target areas of unwanted fat. It’s the only clinically proven weight loss device that effectively reduces fat and inches off your body. The treatment works by stimulating cellular respiration, improving lymphatic function, and increasing your metabolism."
-                },
-                {
-                  "kind": "paragraph",
-                  "text": "The treatment is great for losing weight, toning your body, and tightening your skin. It effectively eliminates vanity fat, and pockets of fat close to the surface of your skin, and boosts your metabolism to burn fat and lose weight. Invisa-RED™ also works by treating cellulite, stretch marks, wrinkles, and acne. Invisa-RED™ also helps promote collagen production and increases your skin’s elasticity."
-                }
-              ]
-            },
-            {
-              "heading": "What makes visa-RED™ different",
-              "blocks": [
-                {
-                  "kind": "paragraph",
-                  "text": "Unlike other non-surgical weight-loss methods, invisa-RED™ doesn’t just tighten your skin and tone your body. The lymphatic system takes over and eliminates dead fat cells naturally so you lose pounds over the course of the treatment. What’s even better, you’ll shed those pounds without the addition of diet and exercise. Not to mention, after the treatment, your fat will continue to break down."
-                }
-              ]
-            },
-            {
-              "heading": "How many treatments will you need?",
-              "blocks": [
-                {
-                  "kind": "paragraph",
-                  "text": "Generally, you’ll want to start your weight-loss program by focusing on losing your first 20 pounds of body fat. This is usually done in about 24 treatments, spaced out two to three times per week. If you need to lose more weight, you can continue treatments until your goal is reached."
-                },
-                {
-                  "kind": "paragraph",
-                  "text": "Each individual has a different objective, so you’ll have to schedule a consultation to assess the number of sessions needed to reach your weight-loss goals. Once you’ve reached your goals, you can still benefit from treatments from time to time to help maintain your results. Additionally, we can refer you to specialists if you’d like to incorporate a diet and exercise program into your invisa-RED™ treatments."
-                },
-                {
-                  "kind": "paragraph",
-                  "text": "Achieve lasting weight loss without having to worry about pain, incisions, or downtime. Visit our website today to schedule an appointment."
-                }
-              ]
-            }
-          ],
-          "meta": {
-            "title": "Eliminate Unwanted Fat With invisa-RED™ Laser Treatments",
-            "description": "Achieve lasting weight loss with invisa-RED™ laser treatments at Genesis Integrative Medicine. Reduce fat, tone your body, and improve skin health naturally and painlessly.",
-            "canonical": "https://genesisintegrativemed.com/eliminate-unwanted-fat-with-invisa-red-laser-treatments/",
-            "ogImage": "https://genesisintegrativemed.com/images/blog/eliminate-unwanted-fat-with-invisa-red-laser-treatments.jpg"
-          }
-        },
-        "excerpt": "Achieve lasting weight loss with invisa-RED™ laser treatments at Genesis Integrative Medicine. Reduce fat, tone your body, and improve skin health naturally and painlessly.",
-        "canonicalUrl": "https://genesisintegrativemed.com/blog/eliminate-unwanted-fat-with-invisa-red-laser-treatments/",
         "_status": "draft"
       }
     },
@@ -58936,8 +57505,8 @@
             }
           },
           "prev": {
-            "title": "Laser Lipo Effectiveness for Stubborn Midlife Belly Fat",
-            "href": "/laser-lipo-effectiveness-for-stubborn-midlife-belly-fat/"
+            "title": "Understanding Neuropathy Treatment Options in Geneva IL",
+            "href": "/understanding-neuropathy-treatment-options-in-geneva-il/"
           },
           "next": {
             "title": "Inside Medical Weight Loss in Geneva IL: Beyond Quick-Fix Diets",
@@ -58952,198 +57521,6 @@
         },
         "excerpt": "Explore treatment choices with a disc pain specialist in Geneva, from conservative care to advanced therapies, and understand when surgery may help",
         "canonicalUrl": "https://genesisintegrativemed.com/blog/geneva-disc-pain-care-non-surgical-and-surgical-paths/",
-        "_status": "draft"
-      }
-    },
-    {
-      "collection": "posts",
-      "legacyId": "post:laser-lipo-effectiveness-for-stubborn-midlife-belly-fat",
-      "sourceUrl": "https://genesisintegrativemed.com/blog/laser-lipo-effectiveness-for-stubborn-midlife-belly-fat/",
-      "data": {
-        "title": "Laser Lipo Effectiveness for Stubborn Midlife Belly Fat",
-        "slug": "laser-lipo-effectiveness-for-stubborn-midlife-belly-fat",
-        "path": "/blog/laser-lipo-effectiveness-for-stubborn-midlife-belly-fat",
-        "legacyId": "post:laser-lipo-effectiveness-for-stubborn-midlife-belly-fat",
-        "sourceUrl": "https://genesisintegrativemed.com/blog/laser-lipo-effectiveness-for-stubborn-midlife-belly-fat/",
-        "category": "Cold Laser",
-        "dek": "Shrinking Stubborn Belly Fat Without Major Surgery",
-        "readTime": "4 min read",
-        "postDate": "2026-09-07",
-        "imageSrc": "/images/blog/laser-lipo-for-stubborn-belly-fat.webp",
-        "imageAlt": "Non-invasive laser lipo body contouring treatment for midlife belly fat in Geneva, IL",
-        "content": {
-          "slug": "laser-lipo-effectiveness-for-stubborn-midlife-belly-fat",
-          "title": "Laser Lipo Effectiveness for Stubborn Midlife Belly Fat",
-          "dek": "Shrinking Stubborn Belly Fat Without Major Surgery",
-          "date": "2026-09-07",
-          "modifiedDate": "2026-09-07",
-          "category": "Cold Laser",
-          "readTime": "4 min read",
-          "image": {
-            "src": "/images/blog/laser-lipo-for-stubborn-belly-fat.webp",
-            "alt": "Non-invasive laser lipo body contouring treatment for midlife belly fat in Geneva, IL"
-          },
-          "sections": [
-            {
-              "heading": "Shrinking Stubborn Belly Fat Without Major Surgery",
-              "blocks": [
-                {
-                  "kind": "paragraph",
-                  "text": "Midlife belly fat can feel very unfair. You eat better than you did when you were younger, you try to move more, yet your waistband still feels tight. Hormone shifts, stress, and a slower metabolism all tend to send extra fat straight to the midsection, and it often becomes the last place to slim down."
-                },
-                {
-                  "kind": "paragraph",
-                  "text": "For many adults, that “belly bulge” is not about a lack of effort. It is about the body changing with age. When healthy habits are in place but the belly still will not budge, non-surgical body contouring can be a helpful tool."
-                },
-                {
-                  "kind": "paragraph",
-                  "text": "Laser lipo is one of those options. It uses gentle, low-level laser energy to shrink fat cells without cuts or anesthesia, which is appealing for busy people in their 40s, 50s, and beyond. Here, we will explain laser lipo effectiveness, who tends to get the best results, and how it fits into a bigger wellness plan like we offer at Genesis Integrative Medicine in Geneva, IL."
-                }
-              ]
-            },
-            {
-              "heading": "What Laser Lipo Is and How It Targets Belly Fat",
-              "blocks": [
-                {
-                  "kind": "paragraph",
-                  "text": "Laser lipo is a type of non-invasive body contouring. During a treatment, low-level laser pads or paddles are placed on the belly or waist. The light passes through the skin and reaches the fat cells underneath."
-                },
-                {
-                  "kind": "paragraph",
-                  "text": "In simple terms, this light energy helps:"
-                },
-                {
-                  "kind": "list",
-                  "items": [
-                    "Disrupt the outer wall of fat cells",
-                    "Let stored fat inside the cell become more fluid",
-                    "Allow that fat to be released into the space between cells",
-                    "Give your body a chance to move that fat into the circulation so it can be processed and removed"
-                  ]
-                },
-                {
-                  "kind": "paragraph",
-                  "text": "Traditional liposuction, on the other hand, uses small incisions and suction to physically remove fat from the body. Fat-freezing methods work by cooling fat cells, which can damage some of them so the body clears them over time. Laser lipo is different. It is non-surgical, does not require anesthesia, and is usually followed by little to no downtime."
-                },
-                {
-                  "kind": "paragraph",
-                  "text": "The abdomen, waist, and love-handle areas are very common spots for treatment. Many midlife patients find that these are the places that hold on to fat the most, even when they are eating well and staying active between work, family, and other responsibilities."
-                },
-                {
-                  "kind": "paragraph",
-                  "text": "It is important to remember that laser lipo is a body contouring tool, not a fix for major weight loss. It is not meant to replace healthy habits, and it is not a treatment for significant obesity. Think of it as a way to help smooth and shrink those stubborn pockets that do not respond to what you are already doing."
-                }
-              ]
-            },
-            {
-              "heading": "Measuring Laser Lipo Effectiveness for Midlife Patients",
-              "blocks": [
-                {
-                  "kind": "paragraph",
-                  "text": "So how do we talk about laser lipo effectiveness in real life terms? For most people, it is less about the number on the scale and more about how their belly and waist look and feel."
-                },
-                {
-                  "kind": "paragraph",
-                  "text": "Common ways to measure results include:"
-                },
-                {
-                  "kind": "list",
-                  "items": [
-                    "Fewer inches around the waist and lower belly",
-                    "Pants and skirts fitting more comfortably at the waistband",
-                    "A smoother look to the midsection in fitted clothes",
-                    "Feeling less “puffy” or bloated around the middle"
-                  ]
-                },
-                {
-                  "kind": "paragraph",
-                  "text": "Laser lipo is usually done as a series of short sessions spread over several weeks. Many people start to notice small changes in how their clothes fit during the process, with more visible contouring as they complete the plan."
-                },
-                {
-                  "kind": "paragraph",
-                  "text": "Research and day-to-day clinical experience both point to modest but meaningful changes in circumference. Those changes tend to be better when treatments are paired with:"
-                },
-                {
-                  "kind": "list",
-                  "items": [
-                    "Steady, moderate movement like walking",
-                    "Hydration and good daily water intake",
-                    "A balanced eating pattern that supports stable blood sugar",
-                    "A focus on long-term wellness, not quick fixes"
-                  ]
-                },
-                {
-                  "kind": "paragraph",
-                  "text": "It is important to keep expectations grounded. Laser lipo is not meant to drop large amounts of body weight. It helps with shape, stubborn zones of fat, and how your midsection fits into your clothes. It works best as a fine-tuning tool, not as the main driver of your health."
-                }
-              ]
-            },
-            {
-              "heading": "Who Gets the Best Results From Laser Lipo",
-              "blocks": [
-                {
-                  "kind": "paragraph",
-                  "text": "The people who usually see the best results from laser lipo tend to have a few things in common. An ideal candidate is often:"
-                },
-                {
-                  "kind": "list",
-                  "items": [
-                    "Generally healthy overall",
-                    "Close to a stable weight, not yo-yoing up and down",
-                    "Living a mostly active lifestyle",
-                    "Struggling with localized belly fat that has not responded to diet and exercise"
-                  ]
-                },
-                {
-                  "kind": "paragraph",
-                  "text": "Midlife brings hormone changes, more stress, more sitting, and often less sleep. All of this can:"
-                },
-                {
-                  "kind": "list",
-                  "items": [
-                    "Raise cortisol, the stress hormone, which likes to store fat in the belly",
-                    "Slow metabolism, so the body burns fewer calories at rest",
-                    "Change where the body prefers to store and keep fat",
-                    "Make it harder to recover from workouts or keep up regular exercise"
-                  ]
-                },
-                {
-                  "kind": "paragraph",
-                  "text": "In this setting, laser lipo can help “tip the scales” on an area that has been stuck, especially while you are already working on habits like better food choices, more walking, or stress relief."
-                }
-              ]
-            }
-          ],
-          "cta": {
-            "kicker": "Ready to tackle stubborn belly fat?",
-            "heading": "Talk to our team about laser lipo",
-            "body": "We’ll review your goals and health history, then recommend a personalized body contouring plan that fits your lifestyle.",
-            "primary": {
-              "label": "Lipo & weight loss in Geneva",
-              "href": "/lipo-peptides-weight/"
-            },
-            "secondary": {
-              "label": "Contact us",
-              "href": "/contact/"
-            }
-          },
-          "prev": {
-            "title": "Understanding Neuropathy Treatment Options in Geneva IL",
-            "href": "/understanding-neuropathy-treatment-options-in-geneva-il/"
-          },
-          "next": {
-            "title": "Questioning Disc Surgery? Disc Pain Specialists in Geneva Explain Options",
-            "href": "/geneva-disc-pain-care-non-surgical-and-surgical-paths/"
-          },
-          "meta": {
-            "title": "Laser Lipo Effectiveness for Stubborn Midlife Belly Fat",
-            "description": "Learn how laser lipo targets stubborn midlife belly fat, who gets the best results, and how it fits into a bigger wellness plan in Geneva, IL.",
-            "canonical": "https://genesisintegrativemed.com/laser-lipo-effectiveness-for-stubborn-midlife-belly-fat/",
-            "ogImage": "/images/blog/laser-lipo-for-stubborn-belly-fat.webp"
-          }
-        },
-        "excerpt": "Learn how laser lipo targets stubborn midlife belly fat, who gets the best results, and how it fits into a bigger wellness plan in Geneva, IL.",
-        "canonicalUrl": "https://genesisintegrativemed.com/blog/laser-lipo-effectiveness-for-stubborn-midlife-belly-fat/",
         "_status": "draft"
       }
     },
@@ -59324,8 +57701,8 @@
             "href": "/prp-for-sports-joint-injuries-timeline-return-to-play/"
           },
           "next": {
-            "title": "Laser Lipo Effectiveness for Stubborn Midlife Belly Fat",
-            "href": "/laser-lipo-effectiveness-for-stubborn-midlife-belly-fat/"
+            "title": "Questioning Disc Surgery? Disc Pain Specialists in Geneva Explain Options",
+            "href": "/geneva-disc-pain-care-non-surgical-and-surgical-paths/"
           },
           "meta": {
             "title": "Understanding Neuropathy Treatment Options in Geneva IL",

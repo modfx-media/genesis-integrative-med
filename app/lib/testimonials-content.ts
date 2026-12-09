@@ -111,13 +111,6 @@ export const GOOGLE_REVIEWS: readonly GoogleReview[] = [
     text: "Dr. Nate is so great, he is always open to helping you with anything you need! The rest of the staff that I've interacted with have been great, super friendly and helpful as well! The team at Genesis Integrative Medicine is the one you want to go to for any of your holistic medicine needs!",
   },
   {
-    name: "SueEllen Edwards",
-    meta: "10 reviews",
-    time: "26 Mar 2025",
-    rating: 5,
-    text: "Angela is just fabulous! Easy, helpful, caring and a great reset to feeling your best! Treat yourself and your friends to more energy today!",
-  },
-  {
     name: "Kurt Weber",
     meta: "7 reviews • 8 photos",
     time: "26 Mar 2025",
