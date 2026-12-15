@@ -23,7 +23,6 @@ import { CONTACT, SITE_ORIGIN } from "@/app/lib/site-config";
 import { INSURANCE_MISSION } from "@/app/lib/services-content";
 import {
   BLOG_POSTS,
-  formatPostDate,
   isRemoteImage,
   postHref,
   type BlogPost,
@@ -279,13 +278,6 @@ function MetaStrip({ post }: { post: BlogPostContent }) {
         </div>
       </div>
       <span aria-hidden className="h-4 w-px bg-brand-line" />
-      <div className="flex items-center gap-2">
-        <CalendarIcon aria-hidden className="h-4 w-4 text-brand-blue" />
-        <time dateTime={post.date} className="font-semibold text-brand-ink/80">
-          {formatPostDate(post.date)}
-        </time>
-      </div>
-      <span aria-hidden className="hidden h-4 w-px bg-brand-line sm:block" />
       <div className="flex items-center gap-2">
         <ClockIcon aria-hidden className="h-4 w-4 text-brand-blue" />
         <span className="font-semibold text-brand-ink/80">{post.readTime}</span>
@@ -898,7 +890,6 @@ function RelatedCard({ post }: { post: BlogPost }) {
             {post.category}
           </span>
         )}
-        <span className="text-brand-ink/50">{formatPostDate(post.date)}</span>
       </div>
       <h3 className="mt-4 text-lg font-extrabold leading-snug text-brand-navy transition-colors group-hover:text-brand-blue">
         {post.title}
@@ -982,15 +973,6 @@ function ArrowRight(props: React.SVGProps<SVGSVGElement>) {
         strokeLinecap="round"
         strokeLinejoin="round"
       />
-    </svg>
-  );
-}
-
-function CalendarIcon(props: React.SVGProps<SVGSVGElement>) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" {...props}>
-      <rect x="3.5" y="5" width="17" height="15" rx="2.5" stroke="currentColor" strokeWidth="1.6" />
-      <path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
     </svg>
   );
 }

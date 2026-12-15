@@ -15,7 +15,6 @@ import {
 import { CONTACT } from "@/app/lib/site-config";
 import { CONSULTATION_CTA, INSURANCE_MISSION } from "@/app/lib/services-content";
 import {
-  formatPostDate,
   isRemoteImage,
   pageHref,
   postHref,
@@ -432,9 +431,6 @@ function FeaturedCard({ post }: { post: BlogPost }) {
                     {post.category}
                   </span>
                 )}
-                <span className="text-[11px] font-semibold uppercase tracking-[0.14em] text-white/60">
-                  {formatPostDate(post.date)}
-                </span>
               </div>
               <h2 className="mt-6 text-3xl font-extrabold leading-[1.1] tracking-tight sm:text-4xl lg:text-[2.75rem]">
                 {post.title}
@@ -520,9 +516,6 @@ function PostCard({ post }: { post: BlogPost }) {
 
       {/* Body */}
       <div className="flex flex-1 flex-col p-6">
-        <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-brand-ink/50">
-          {formatPostDate(post.date)}
-        </p>
         <h3 className="mt-3 text-lg font-bold leading-snug text-brand-navy transition-colors group-hover:text-brand-blue sm:text-xl">
           {post.title}
         </h3>
