@@ -6,6 +6,7 @@ import { cmsMetadata } from "@/lib/cms/metadata";
 import ConditionsIndexView from "@/app/components/conditions/ConditionsIndexView";
 import { CONDITIONS_INDEX_META } from "@/app/lib/conditions-content";
 import { buildConditionsIndexJsonLd } from "@/app/components/services/service-jsonld";
+import EnrichmentSections from "@/app/components/EnrichmentSections";
 
 const FALLBACK_METADATA: Metadata = {
   title: CONDITIONS_INDEX_META.title,
@@ -42,6 +43,7 @@ export default function ConditionsIndexPage() {
     dateModified: CONDITIONS_INDEX_META.dateModified,
   });
   return (
+    <>
     <CMSRoute path={"/conditions-treated"}>
     <>
       {blocks.map((block, i) => (
@@ -55,5 +57,7 @@ export default function ConditionsIndexPage() {
       <ConditionsIndexView />
     </>
   </CMSRoute>
+    <EnrichmentSections path={"/conditions-treated"} />
+    </>
   );
 }

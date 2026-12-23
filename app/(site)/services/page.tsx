@@ -8,6 +8,7 @@ import {
   SERVICES_INDEX_META,
 } from "@/app/lib/services-content";
 import { buildServicesIndexJsonLd } from "@/app/components/services/service-jsonld";
+import EnrichmentSections from "@/app/components/EnrichmentSections";
 
 const FALLBACK_METADATA: Metadata = {
   title: SERVICES_INDEX_META.title,
@@ -44,6 +45,7 @@ export default function ServicesIndexPage() {
     dateModified: SERVICES_INDEX_META.dateModified,
   });
   return (
+    <>
     <CMSRoute path={"/services"}>
     <>
       {blocks.map((block, i) => (
@@ -57,5 +59,7 @@ export default function ServicesIndexPage() {
       <ServicesIndexView />
     </>
   </CMSRoute>
+    <EnrichmentSections path={"/services"} />
+    </>
   );
 }
