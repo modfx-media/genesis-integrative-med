@@ -91,7 +91,7 @@ test("batch A: the 11 remaining root slugs map 1:1 to their /blog/ posts", () =>
     "when-shoulder-pain-demands-specialist",
   ];
   const all = new Set<string>(LEGACY_POST_SLUGS);
-  assert.equal(LEGACY_POST_SLUGS.length, 34);
+  assert.equal(LEGACY_POST_SLUGS.length, 36);
   for (const slug of batchA) assert.ok(all.has(slug), slug);
 });
 
@@ -136,4 +136,21 @@ test("redirect sources are slashed and cover the retired routes (kept out of the
   // Live destinations must never be treated as redirect sources.
   assert.equal(sources.has("/conditions-treated/sciatica/"), false);
   assert.equal(sources.has("/services/"), false);
+});
+
+test("Dec 23: the two remaining legacy root 404s map 1:1 to their /blog/ posts", () => {
+  const redirects = buildLegacyRedirects();
+  for (const slug of [
+    "summer-sports-injuries-hip-pain-doctor",
+    "knee-joint-pain-treatment-options",
+  ]) {
+    assert.ok((LEGACY_POST_SLUGS as readonly string[]).includes(slug), slug);
+    for (const source of [`/${slug}/`, `/${slug}`]) {
+      const hit = redirects.find((item) => item.source === source);
+      assert.ok(hit, source);
+      assert.equal(hit.destination, `/blog/${slug}/`);
+      assert.equal(hit.statusCode, 301);
+    }
+  }
+  assert.equal(LEGACY_POST_SLUGS.length, 36);
 });

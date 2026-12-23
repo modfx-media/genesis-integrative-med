@@ -50,6 +50,11 @@ export const LEGACY_POST_SLUGS = [
   "shockwave-and-cold-laser-heel-pain",
   "turning-to-shockwave-therapy-for-tendonitis",
   "when-shoulder-pain-demands-specialist",
+  // Dec 23 2026: root WordPress URLs that Google still reports as
+  // "Not found (404)" (URL Inspection) although the migrated post is live
+  // at /blog/<slug>/ and in the sitemap (verified with curl).
+  "summer-sports-injuries-hip-pain-doctor",
+  "knee-joint-pain-treatment-options",
 ] as const;
 
 export const LEGACY_ONE_OFF_REDIRECTS = [
