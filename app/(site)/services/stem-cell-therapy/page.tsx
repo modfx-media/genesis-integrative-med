@@ -6,6 +6,7 @@ import { cmsMetadata } from "@/lib/cms/metadata";
 import ServicePageTemplate from "@/app/components/services/ServicePageTemplate";
 import { STEM_CELL_THERAPY_CONTENT } from "@/app/lib/services-content";
 import { buildServicePageJsonLd } from "@/app/components/services/service-jsonld";
+import EnrichmentSections from "@/app/components/EnrichmentSections";
 
 const FALLBACK_METADATA: Metadata = {
   title: STEM_CELL_THERAPY_CONTENT.meta.title,
@@ -39,6 +40,7 @@ export default function StemCellTherapyPage() {
     faqEnabled: true,
   });
   return (
+    <>
     <CMSRoute path={"/services/stem-cell-therapy"}>
     <>
       {blocks.map((block, i) => (
@@ -52,5 +54,7 @@ export default function StemCellTherapyPage() {
       <ServicePageTemplate content={STEM_CELL_THERAPY_CONTENT} />
     </>
   </CMSRoute>
+    <EnrichmentSections path={"/services/stem-cell-therapy"} />
+    </>
   );
 }

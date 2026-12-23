@@ -12,6 +12,7 @@ import {
   getCity,
 } from "@/app/lib/areas-we-serve-content";
 import { SITE_ORIGIN } from "@/app/lib/site-config";
+import EnrichmentSections from "@/app/components/EnrichmentSections";
 
 type PageProps = {
   params: Promise<{ city: string }>;
@@ -62,6 +63,7 @@ export default async function AreaCityPage({ params }: PageProps) {
   });
 
   return (
+    <>
     <CMSRoute path={`/areas-we-serve/${citySlug}`}>
     <>
       {blocks.map((block, i) => (
@@ -75,5 +77,7 @@ export default async function AreaCityPage({ params }: PageProps) {
       <AreaCityHubView city={city} />
     </>
   </CMSRoute>
+    <EnrichmentSections path={`/areas-we-serve/${citySlug}`} />
+    </>
   );
 }

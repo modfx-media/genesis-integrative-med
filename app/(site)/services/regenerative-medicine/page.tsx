@@ -6,6 +6,7 @@ import { cmsMetadata } from "@/lib/cms/metadata";
 import ServicePageTemplate from "@/app/components/services/ServicePageTemplate";
 import { REGENERATIVE_MEDICINE_CONTENT } from "@/app/lib/services-content";
 import { buildServicePageJsonLd } from "@/app/components/services/service-jsonld";
+import EnrichmentSections from "@/app/components/EnrichmentSections";
 
 const FALLBACK_METADATA: Metadata = {
   title: REGENERATIVE_MEDICINE_CONTENT.meta.title,
@@ -39,6 +40,7 @@ export default function RegenerativeMedicinePage() {
     faqEnabled: true,
   });
   return (
+    <>
     <CMSRoute path={"/services/regenerative-medicine"}>
     <>
       {blocks.map((block, i) => (
@@ -52,5 +54,7 @@ export default function RegenerativeMedicinePage() {
       <ServicePageTemplate content={REGENERATIVE_MEDICINE_CONTENT} />
     </>
   </CMSRoute>
+    <EnrichmentSections path={"/services/regenerative-medicine"} />
+    </>
   );
 }
