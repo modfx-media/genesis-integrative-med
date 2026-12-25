@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
 import { CMSRoute } from "@/lib/cms/CMSRoute";
+import EnrichmentSections from "@/app/components/EnrichmentSections";
 import { cmsMetadata } from "@/lib/cms/metadata";
 
 import ServicePageTemplate from "@/app/components/services/ServicePageTemplate";
@@ -75,6 +76,7 @@ export default async function AreaComboPage({ params }: PageProps) {
   });
 
   return (
+    <>
     <CMSRoute path={`/areas-we-serve/${citySlug}/${topicSlug}`}>
     <>
       {blocks.map((block, i) => (
@@ -88,5 +90,7 @@ export default async function AreaComboPage({ params }: PageProps) {
       <ServicePageTemplate content={content} />
     </>
   </CMSRoute>
+    <EnrichmentSections path={`/areas-we-serve/${citySlug}/${topicSlug}`} />
+    </>
   );
 }
