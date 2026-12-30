@@ -7,6 +7,8 @@ import TeamPageView from "@/app/components/team/TeamPageView";
 import { NATHAN_CONROY_PERSON } from "@/app/lib/clinic-jsonld";
 import { SITE_ORIGIN } from "@/app/lib/site-config";
 
+export const revalidate = 3600;
+
 const CANONICAL = "https://genesisintegrativemed.com/our-providers/";
 
 const FALLBACK_METADATA: Metadata = {

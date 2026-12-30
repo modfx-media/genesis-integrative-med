@@ -7,6 +7,8 @@ import ServicePageTemplate from "@/app/components/services/ServicePageTemplate";
 import { CHIROPRACTIC_CARE_CONTENT } from "@/app/lib/services-content";
 import { buildServicePageJsonLd } from "@/app/components/services/service-jsonld";
 
+export const revalidate = 3600;
+
 const FALLBACK_METADATA: Metadata = {
   title: CHIROPRACTIC_CARE_CONTENT.meta.title,
   description: CHIROPRACTIC_CARE_CONTENT.meta.description,

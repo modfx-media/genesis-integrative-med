@@ -7,6 +7,8 @@ import ServicePageTemplate from "@/app/components/services/ServicePageTemplate";
 import { ALLERGY_TESTING_CONTENT } from "@/app/lib/services-content";
 import { buildServicePageJsonLd } from "@/app/components/services/service-jsonld";
 
+export const revalidate = 3600;
+
 const FALLBACK_METADATA: Metadata = {
   title: ALLERGY_TESTING_CONTENT.meta.title,
   description: ALLERGY_TESTING_CONTENT.meta.description,

@@ -3,6 +3,10 @@ import path from "path";
 import { fileURLToPath } from "url";
 
 import { anyone, authenticated } from "./access";
+import {
+  revalidateCmsAfterChange,
+  revalidateCmsAfterDelete,
+} from "../lib/cms/revalidate-cms";
 
 const filename = fileURLToPath(import.meta.url);
 const dirname = path.dirname(filename);
@@ -14,6 +18,10 @@ export const Media: CollectionConfig = {
     delete: authenticated,
     read: anyone,
     update: authenticated,
+  },
+  hooks: {
+    afterChange: [revalidateCmsAfterChange("media")],
+    afterDelete: [revalidateCmsAfterDelete("media")],
   },
   fields: [
     {

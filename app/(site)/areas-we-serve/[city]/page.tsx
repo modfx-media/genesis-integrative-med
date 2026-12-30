@@ -14,6 +14,8 @@ import {
 import { SITE_ORIGIN } from "@/app/lib/site-config";
 import EnrichmentSections from "@/app/components/EnrichmentSections";
 
+export const revalidate = 3600;
+
 type PageProps = {
   params: Promise<{ city: string }>;
 };

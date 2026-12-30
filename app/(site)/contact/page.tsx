@@ -7,6 +7,8 @@ import ContactPageView from "@/app/components/contact/ContactPageView";
 import { HOME_META } from "@/app/lib/home-content";
 import { CONTACT, SITE_ORIGIN } from "@/app/lib/site-config";
 
+export const revalidate = 3600;
+
 const CANONICAL = "https://genesisintegrativemed.com/contact/";
 
 const TITLE = "Contact | Genesis Integrative Medicine";

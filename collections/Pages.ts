@@ -7,6 +7,10 @@ import {
   revalidateBlogAfterPostChange,
   revalidateBlogAfterPostDelete,
 } from "../lib/cms/revalidate-blog";
+import {
+  revalidateCmsAfterChange,
+  revalidateCmsAfterDelete,
+} from "../lib/cms/revalidate-cms";
 import { normalizeCmsPath } from "../lib/cms/urls";
 
 const seoExtras = [
@@ -144,6 +148,8 @@ export const Pages: CollectionConfig = {
         return data;
       },
     ],
+    afterChange: [revalidateCmsAfterChange("pages")],
+    afterDelete: [revalidateCmsAfterDelete("pages")],
   },
   versions: {
     drafts: {
@@ -236,8 +242,8 @@ export const Posts: CollectionConfig = {
         return data;
       },
     ],
-    afterChange: [revalidateBlogAfterPostChange],
-    afterDelete: [revalidateBlogAfterPostDelete],
+    afterChange: [revalidateBlogAfterPostChange, revalidateCmsAfterChange("posts")],
+    afterDelete: [revalidateBlogAfterPostDelete, revalidateCmsAfterDelete("posts")],
   },
   versions: {
     drafts: {

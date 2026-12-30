@@ -1,6 +1,19 @@
 import type { NextRequest } from "next/server";
 import { NextResponse } from "next/server";
 
+import { DRAFT_BYPASS_COOKIE, DRAFT_OFF, DRAFT_PARAM } from "./lib/cms/draft";
+
+/**
+ * Editors with Draft Mode on are sent to the dynamic /next/draft route, so the
+ * public, cacheable page never reads draft state. `?cms_draft=off` opts out.
+ */
+function wantsDraft(request: NextRequest): boolean {
+  return (
+    request.cookies.has(DRAFT_BYPASS_COOKIE) &&
+    request.nextUrl.searchParams.get(DRAFT_PARAM) !== DRAFT_OFF
+  );
+}
+
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
   if (
@@ -20,6 +33,11 @@ export function middleware(request: NextRequest) {
     const url = new URL(request.url);
     url.pathname = `${pathname}/`;
     return NextResponse.redirect(url, 308);
+  }
+  if (wantsDraft(request)) {
+    const url = new URL(request.url);
+    url.pathname = `/next/draft${pathname}`;
+    return NextResponse.rewrite(url);
   }
   return NextResponse.next();
 }

@@ -1,5 +1,7 @@
 import type { GlobalConfig } from "payload";
 
+import { revalidateCmsAfterGlobalChange } from "../lib/cms/revalidate-cms";
+
 const navChild = {
   type: "array" as const,
   name: "children",
@@ -12,6 +14,7 @@ const navChild = {
 export const Header: GlobalConfig = {
   slug: "header",
   access: { read: () => true },
+  hooks: { afterChange: [revalidateCmsAfterGlobalChange("header")] },
   fields: [
     { name: "logoUrl", type: "text" },
     { name: "logoAlt", type: "text" },
@@ -30,6 +33,7 @@ export const Header: GlobalConfig = {
 export const Footer: GlobalConfig = {
   slug: "footer",
   access: { read: () => true },
+  hooks: { afterChange: [revalidateCmsAfterGlobalChange("footer")] },
   fields: [
     { name: "tagline", type: "textarea" },
     {
@@ -47,6 +51,7 @@ export const SiteSettings: GlobalConfig = {
   slug: "site-settings",
   label: "Site Settings",
   access: { read: () => true },
+  hooks: { afterChange: [revalidateCmsAfterGlobalChange("site-settings")] },
   fields: [
     { name: "siteName", type: "text" },
     { name: "tagline", type: "text" },

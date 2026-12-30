@@ -8,6 +8,8 @@ import { STEM_CELL_THERAPY_CONTENT } from "@/app/lib/services-content";
 import { buildServicePageJsonLd } from "@/app/components/services/service-jsonld";
 import EnrichmentSections from "@/app/components/EnrichmentSections";
 
+export const revalidate = 3600;
+
 const FALLBACK_METADATA: Metadata = {
   title: STEM_CELL_THERAPY_CONTENT.meta.title,
   description: STEM_CELL_THERAPY_CONTENT.meta.description,

@@ -6,6 +6,8 @@ import { cmsMetadata } from "@/lib/cms/metadata";
 import TeamPageView from "@/app/components/team/TeamPageView";
 import { SITE_ORIGIN } from "@/app/lib/site-config";
 
+export const revalidate = 3600;
+
 const CANONICAL =
   "https://genesisintegrativemed.com/about-practice/meet-the-staff/";
 

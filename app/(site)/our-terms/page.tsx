@@ -7,6 +7,8 @@ import LegalPageView from "@/app/components/legal/LegalPageView";
 import { TERMS_PAGE } from "@/app/lib/legal-content";
 import { SITE_ORIGIN } from "@/app/lib/site-config";
 
+export const revalidate = 3600;
+
 const CANONICAL = TERMS_PAGE.meta.canonical;
 
 const FALLBACK_METADATA: Metadata = {

@@ -8,6 +8,8 @@ import { REGENERATIVE_MEDICINE_CONTENT } from "@/app/lib/services-content";
 import { buildServicePageJsonLd } from "@/app/components/services/service-jsonld";
 import EnrichmentSections from "@/app/components/EnrichmentSections";
 
+export const revalidate = 3600;
+
 const FALLBACK_METADATA: Metadata = {
   title: REGENERATIVE_MEDICINE_CONTENT.meta.title,
   description: REGENERATIVE_MEDICINE_CONTENT.meta.description,

@@ -7,6 +7,8 @@ import ServicePageTemplate from "@/app/components/services/ServicePageTemplate";
 import type { ServicePageContent } from "@/app/lib/services-content";
 import { SITE_ORIGIN } from "@/app/lib/site-config";
 
+export const revalidate = 3600;
+
 /**
  * /lipo-peptides-weight/, root-level route mirroring the live page at
  * https://genesisintegrativemed.com/lipo-peptides-weight/.

@@ -26,6 +26,8 @@ import { HOME_FAQ, HOME_META } from "@/app/lib/home-content";
 import { SITE_ORIGIN } from "@/app/lib/site-config";
 import { getDisplayedGoogleReviews } from "@/lib/google-reviews";
 
+export const revalidate = 3600;
+
 const CANONICAL = `${SITE_ORIGIN}/`;
 
 /**

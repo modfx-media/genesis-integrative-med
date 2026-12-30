@@ -9,7 +9,7 @@ import { toPublicPath } from "@/lib/cms/urls";
 import { redirectSourcePaths } from "@/lib/legacy-redirects";
 
 
-export const revalidate = 300;
+export const revalidate = 3600;
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://genesisintegrativemed.com";
 
 type Entry = MetadataRoute.Sitemap[number];

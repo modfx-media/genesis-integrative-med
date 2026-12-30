@@ -9,6 +9,8 @@ import { SITE_ORIGIN } from "@/app/lib/site-config";
 import { getDisplayedGoogleReviews } from "@/lib/google-reviews";
 import { isFiveStarReview } from "@/lib/reviews";
 
+export const revalidate = 3600;
+
 const CANONICAL = "https://genesisintegrativemed.com/testimonials/";
 
 const TITLE = "Testimonials | Genesis Integrative Medicine";
