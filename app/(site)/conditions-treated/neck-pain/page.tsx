@@ -7,6 +7,8 @@ import ServicePageTemplate from "@/app/components/services/ServicePageTemplate";
 import { NECK_PAIN_CONTENT } from "@/app/lib/conditions-content";
 import { buildServicePageJsonLd } from "@/app/components/services/service-jsonld";
 
+export const revalidate = 3600;
+
 const FALLBACK_METADATA: Metadata = {
   title: NECK_PAIN_CONTENT.meta.title,
   description: NECK_PAIN_CONTENT.meta.description,

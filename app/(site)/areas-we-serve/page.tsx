@@ -7,6 +7,8 @@ import AreaIndexView from "@/app/components/areas/AreaIndexView";
 import { buildAreasIndexJsonLd } from "@/app/components/services/service-jsonld";
 import { AREAS_INDEX_META, AREA_CITIES } from "@/app/lib/areas-we-serve-content";
 
+export const revalidate = 3600;
+
 const FALLBACK_METADATA: Metadata = {
   title: AREAS_INDEX_META.title,
   description: AREAS_INDEX_META.description,

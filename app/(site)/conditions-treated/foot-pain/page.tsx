@@ -7,6 +7,8 @@ import ServicePageTemplate from "@/app/components/services/ServicePageTemplate";
 import { FOOT_PAIN_CONTENT } from "@/app/lib/conditions-content";
 import { buildServicePageJsonLd } from "@/app/components/services/service-jsonld";
 
+export const revalidate = 3600;
+
 const FALLBACK_METADATA: Metadata = {
   title: FOOT_PAIN_CONTENT.meta.title,
   description: FOOT_PAIN_CONTENT.meta.description,

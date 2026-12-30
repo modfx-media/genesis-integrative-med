@@ -7,6 +7,8 @@ import ServicePageTemplate from "@/app/components/services/ServicePageTemplate";
 import { ED_SHOCKWAVE_CONTENT } from "@/app/lib/services-content";
 import { buildServicePageJsonLd } from "@/app/components/services/service-jsonld";
 
+export const revalidate = 3600;
+
 const FALLBACK_METADATA: Metadata = {
   title: ED_SHOCKWAVE_CONTENT.meta.title,
   description: ED_SHOCKWAVE_CONTENT.meta.description,

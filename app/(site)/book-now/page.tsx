@@ -7,6 +7,8 @@ import BookNowPageView from "@/app/components/booking/BookNowPageView";
 import { HOME_META } from "@/app/lib/home-content";
 import { SITE_ORIGIN } from "@/app/lib/site-config";
 
+export const revalidate = 3600;
+
 const CANONICAL = "https://genesisintegrativemed.com/book-now/";
 
 const TITLE = "Book Now | Genesis Integrative Medicine";

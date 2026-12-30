@@ -7,6 +7,8 @@ import ServicePageTemplate from "@/app/components/services/ServicePageTemplate";
 import { PERIPHERAL_NEUROPATHY_CONTENT } from "@/app/lib/services-content";
 import { buildServicePageJsonLd } from "@/app/components/services/service-jsonld";
 
+export const revalidate = 3600;
+
 const FALLBACK_METADATA: Metadata = {
   title: PERIPHERAL_NEUROPATHY_CONTENT.meta.title,
   description: PERIPHERAL_NEUROPATHY_CONTENT.meta.description,

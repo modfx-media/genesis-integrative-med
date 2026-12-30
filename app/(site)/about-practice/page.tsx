@@ -6,6 +6,8 @@ import { cmsMetadata } from "@/lib/cms/metadata";
 import AboutPageView from "@/app/components/about/AboutPageView";
 import { SITE_ORIGIN } from "@/app/lib/site-config";
 
+export const revalidate = 3600;
+
 const CANONICAL = "https://genesisintegrativemed.com/about-practice/";
 
 const FALLBACK_METADATA: Metadata = {

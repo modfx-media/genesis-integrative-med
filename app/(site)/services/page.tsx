@@ -10,6 +10,8 @@ import {
 import { buildServicesIndexJsonLd } from "@/app/components/services/service-jsonld";
 import EnrichmentSections from "@/app/components/EnrichmentSections";
 
+export const revalidate = 3600;
+
 const FALLBACK_METADATA: Metadata = {
   title: SERVICES_INDEX_META.title,
   description: SERVICES_INDEX_META.description,

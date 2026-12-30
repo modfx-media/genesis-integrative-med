@@ -8,6 +8,8 @@ import { CONDITIONS_INDEX_META } from "@/app/lib/conditions-content";
 import { buildConditionsIndexJsonLd } from "@/app/components/services/service-jsonld";
 import EnrichmentSections from "@/app/components/EnrichmentSections";
 
+export const revalidate = 3600;
+
 const FALLBACK_METADATA: Metadata = {
   title: CONDITIONS_INDEX_META.title,
   description: CONDITIONS_INDEX_META.description,

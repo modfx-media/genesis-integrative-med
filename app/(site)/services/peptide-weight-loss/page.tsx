@@ -7,6 +7,8 @@ import ServicePageTemplate from "@/app/components/services/ServicePageTemplate";
 import { PEPTIDE_WEIGHT_LOSS_CONTENT } from "@/app/lib/services-content";
 import { buildServicePageJsonLd } from "@/app/components/services/service-jsonld";
 
+export const revalidate = 3600;
+
 const FALLBACK_METADATA: Metadata = {
   title: PEPTIDE_WEIGHT_LOSS_CONTENT.meta.title,
   description: PEPTIDE_WEIGHT_LOSS_CONTENT.meta.description,

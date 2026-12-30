@@ -1,8 +1,8 @@
 import { cache } from "react";
-import { draftMode } from "next/headers";
-import { getPayload } from "payload";
+import { getPayload, type Where } from "payload";
 import config from "@payload-config";
 
+import { cachedCmsRead, cmsCollectionTag, cmsGlobalTag } from "./cache";
 import { withCMS } from "./safe";
 import { fromPublicPath } from "./urls";
 
@@ -10,62 +10,95 @@ export const getCMS = cache(async () => {
   return getPayload({ config });
 });
 
+export function cmsConfigured(): boolean {
+  return Boolean(
+    (process.env.DATABASE_URL || process.env.POSTGRES_URL) && process.env.PAYLOAD_SECRET,
+  );
+}
+
+export function publishedWhere(clause: Where): Where {
+  return { and: [clause, { _status: { equals: "published" } }] };
+}
+
 export type RoutedDoc = {
   collection: "pages" | "posts";
   doc: Record<string, unknown>;
 };
 
-export async function queryRoutedContentByPath(
-  publicOrCmsPath: string,
-): Promise<RoutedDoc | null> {
-  if (!process.env.DATABASE_URL && !process.env.POSTGRES_URL) return null;
-  if (!process.env.PAYLOAD_SECRET) return null;
-  const path = fromPublicPath(publicOrCmsPath);
-  return withCMS(async () => {
+const readPublishedRoutedContent = cachedCmsRead(
+  "cms-routed-published",
+  async (path: string): Promise<RoutedDoc | null> => {
     const payload = await getCMS();
-    // draftMode() throws outside a request scope. That must not abort the
-    // published lookup, or every page falls back and branded titles double.
-    let draftEnabled = false;
-    try {
-      draftEnabled = (await draftMode()).isEnabled;
-    } catch (error) {
-      console.error(
-        "[cms] draftMode unavailable; reading published content",
-        path,
-        error,
-      );
-    }
-    const findOpts = {
-      limit: 1,
-      depth: 1,
-      draft: draftEnabled,
-      overrideAccess: draftEnabled,
-    } as const;
+    const opts = { limit: 1, depth: 1, draft: false, overrideAccess: false } as const;
 
-    const pages = await payload.find({
-      collection: "pages",
-      where: { path: { equals: path } },
-      ...findOpts,
-    });
-    const page = pages.docs[0];
+    const page = (
+      await payload.find({
+        collection: "pages",
+        where: publishedWhere({ path: { equals: path } }),
+        ...opts,
+      })
+    ).docs[0];
     if (page) return { collection: "pages", doc: page as unknown as Record<string, unknown> };
 
-    const posts = await payload.find({
-      collection: "posts",
-      where: { path: { equals: path } },
-      ...findOpts,
-    });
-    const post = posts.docs[0];
+    const post = (
+      await payload.find({
+        collection: "posts",
+        where: publishedWhere({ path: { equals: path } }),
+        ...opts,
+      })
+    ).docs[0];
     if (post) return { collection: "posts", doc: post as unknown as Record<string, unknown> };
 
     return null;
-  }, null, `routed content ${path}`);
+  },
+  [cmsCollectionTag("pages"), cmsCollectionTag("posts")],
+);
+
+/** Published routed document for a public path. Cached; never reads drafts. */
+export async function queryRoutedContentByPath(
+  publicOrCmsPath: string,
+): Promise<RoutedDoc | null> {
+  if (!cmsConfigured()) return null;
+  const path = fromPublicPath(publicOrCmsPath);
+  return withCMS(() => readPublishedRoutedContent(path), null, `routed content ${path}`);
 }
 
-export async function queryPublishedPagesForSitemap() {
-  if (!process.env.DATABASE_URL && !process.env.POSTGRES_URL) return [] as Record<string, unknown>[];
-  if (!process.env.PAYLOAD_SECRET) return [] as Record<string, unknown>[];
-  return withCMS(async () => {
+/** Latest draft (or published) routed document. Uncached; only for /next/draft. */
+export async function queryDraftRoutedContentByPath(
+  publicOrCmsPath: string,
+): Promise<RoutedDoc | null> {
+  if (!cmsConfigured()) return null;
+  const path = fromPublicPath(publicOrCmsPath);
+  return withCMS(
+    async () => {
+      const payload = await getCMS();
+      const opts = { limit: 1, depth: 1, draft: true, overrideAccess: true } as const;
+      const page = (
+        await payload.find({
+          collection: "pages",
+          where: { path: { equals: path } },
+          ...opts,
+        })
+      ).docs[0];
+      if (page) return { collection: "pages", doc: page as unknown as Record<string, unknown> };
+      const post = (
+        await payload.find({
+          collection: "posts",
+          where: { path: { equals: path } },
+          ...opts,
+        })
+      ).docs[0];
+      if (post) return { collection: "posts", doc: post as unknown as Record<string, unknown> };
+      return null;
+    },
+    null,
+    `draft routed content ${path}`,
+  );
+}
+
+const readPublishedPagesForSitemap = cachedCmsRead(
+  "cms-sitemap-pages",
+  async (): Promise<Record<string, unknown>[]> => {
     const payload = await getCMS();
     const result = await payload.find({
       collection: "pages",
@@ -82,13 +115,18 @@ export async function queryPublishedPagesForSitemap() {
       overrideAccess: false,
     });
     return result.docs as unknown as Record<string, unknown>[];
-  }, [] as Record<string, unknown>[], "published pages for sitemap");
+  },
+  [cmsCollectionTag("pages")],
+);
+
+export async function queryPublishedPagesForSitemap(): Promise<Record<string, unknown>[]> {
+  if (!cmsConfigured()) return [];
+  return withCMS(() => readPublishedPagesForSitemap(), [], "published pages for sitemap");
 }
 
-export async function queryPublishedPostsForSitemap() {
-  if (!process.env.DATABASE_URL && !process.env.POSTGRES_URL) return [] as Record<string, unknown>[];
-  if (!process.env.PAYLOAD_SECRET) return [] as Record<string, unknown>[];
-  return withCMS(async () => {
+const readPublishedPostsForSitemap = cachedCmsRead(
+  "cms-sitemap-posts",
+  async (): Promise<Record<string, unknown>[]> => {
     const payload = await getCMS();
     const result = await payload.find({
       collection: "posts",
@@ -100,32 +138,44 @@ export async function queryPublishedPostsForSitemap() {
       pagination: false,
     });
     return result.docs as unknown as Record<string, unknown>[];
-  }, [] as Record<string, unknown>[], "published posts for sitemap");
+  },
+  [cmsCollectionTag("posts")],
+);
+
+export async function queryPublishedPostsForSitemap(): Promise<Record<string, unknown>[]> {
+  if (!cmsConfigured()) return [];
+  return withCMS(() => readPublishedPostsForSitemap(), [], "published posts for sitemap");
 }
 
+const readHeaderGlobal = cachedCmsRead(
+  "cms-global-header",
+  async () => (await getCMS()).findGlobal({ slug: "header", draft: false }),
+  [cmsGlobalTag("header")],
+);
+
+const readFooterGlobal = cachedCmsRead(
+  "cms-global-footer",
+  async () => (await getCMS()).findGlobal({ slug: "footer", draft: false }),
+  [cmsGlobalTag("footer")],
+);
+
+const readSiteSettingsGlobal = cachedCmsRead(
+  "cms-global-site-settings",
+  async () => (await getCMS()).findGlobal({ slug: "site-settings", draft: false }),
+  [cmsGlobalTag("site-settings")],
+);
+
 export async function getHeaderGlobal() {
-  if (!process.env.DATABASE_URL && !process.env.POSTGRES_URL) return null;
-  if (!process.env.PAYLOAD_SECRET) return null;
-  return withCMS(async () => {
-    const payload = await getCMS();
-    return payload.findGlobal({ slug: "header", draft: false });
-  }, null, "header global");
+  if (!cmsConfigured()) return null;
+  return withCMS(() => readHeaderGlobal(), null, "header global");
 }
 
 export async function getFooterGlobal() {
-  if (!process.env.DATABASE_URL && !process.env.POSTGRES_URL) return null;
-  if (!process.env.PAYLOAD_SECRET) return null;
-  return withCMS(async () => {
-    const payload = await getCMS();
-    return payload.findGlobal({ slug: "footer", draft: false });
-  }, null, "footer global");
+  if (!cmsConfigured()) return null;
+  return withCMS(() => readFooterGlobal(), null, "footer global");
 }
 
 export async function getSiteSettingsGlobal() {
-  if (!process.env.DATABASE_URL && !process.env.POSTGRES_URL) return null;
-  if (!process.env.PAYLOAD_SECRET) return null;
-  return withCMS(async () => {
-    const payload = await getCMS();
-    return payload.findGlobal({ slug: "site-settings", draft: false });
-  }, null, "site settings global");
+  if (!cmsConfigured()) return null;
+  return withCMS(() => readSiteSettingsGlobal(), null, "site settings global");
 }

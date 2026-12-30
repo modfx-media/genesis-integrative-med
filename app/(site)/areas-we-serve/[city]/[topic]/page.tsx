@@ -15,6 +15,8 @@ import {
   getTopic,
 } from "@/app/lib/areas-we-serve-content";
 
+export const revalidate = 3600;
+
 type PageProps = {
   params: Promise<{ city: string; topic: string }>;
 };
