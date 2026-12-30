@@ -38,8 +38,7 @@ export async function fetchGoogleDocHtml(url: string | null | undefined): Promis
   })
 
   if (!res.ok) {
-    console.error(`[ranked] Google Doc export ${res.status} for ${id}`)
-    return null
+    throw new Error(`[ranked] Google Doc export ${res.status} for ${id}`)
   }
 
   const html = await res.text()

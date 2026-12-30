@@ -91,7 +91,7 @@ export function paginateItems<T>(items: readonly T[], page: number): readonly T[
 export async function getBlogListing(): Promise<BlogPost[]> {
   const [posts, cmsCards] = await Promise.all([
     getPublishedBlogPosts(),
-    listPublishedCmsCards().catch(() => [] as BlogPost[]),
+    listPublishedCmsCards(),
   ])
   const bySlug = new Map<string, BlogPost>()
   for (const post of posts) {
