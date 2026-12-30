@@ -9,16 +9,17 @@ import { CONDITION_PAGES } from "./conditions-content";
 import { SERVICE_PAGES, type ServicePageContent } from "./services-content";
 
 export const HOME_META = {
-  title: "Multidisciplinary Medicine | Genesis Integrative Medicine",
+  title: "Chiropractor & Integrative Medicine in Geneva, IL | Genesis",
   description:
-    "Find a path to recovery through multidisciplinary medicine at Genesis Integrative Medicine. Our clinic serves the people of Geneva, IL. Schedule an exam now.",
+    "Genesis Integrative Medicine is a chiropractor in Geneva, IL offering shockwave therapy, regenerative care and root-cause pain relief. Book your visit.",
   canonicalPath: "/",
   ogImage: "/images/logo/Genesis_Logo.png",
 } as const;
 
 export const HERO = {
-  kicker: "Integrative Medicine, Geneva, IL",
+  kicker: "Genesis Integrative Medicine",
   siteTitle: "Genesis Integrative Medicine",
+  h1: "Chiropractor & Integrative Medicine in Geneva, IL",
   headline: "Geneva\u2019s Trusted Partner in Wellness",
   intro:
     "Welcome to Genesis Integrative Medicine! At our center, we are dedicated to providing you with comprehensive wellness and effective pain relief solutions. Our integrative approach combines advanced medical practices with holistic therapies to address the root causes of your health concerns. With our team of compassionate and skilled providers, your journey to optimal health and pain-free living is within reach. Experience personalized care designed to meet your unique needs and help you achieve lasting well-being.",
@@ -265,6 +266,39 @@ export const GET_STARTED = {
     width: 1200,
     height: 800,
   },
+} as const;
+
+/**
+ * Homepage FAQ. Answers use facts already published on this site.
+ * Insurance names are the carriers shown in the homepage "In-network with" strip.
+ */
+export const HOME_FAQ = {
+  kicker: "Common questions",
+  heading: "FAQ",
+  intro:
+    "Short answers about insurance, a first visit, shockwave therapy, and integrative medicine at Genesis Integrative Medicine in Geneva, IL.",
+  items: [
+    {
+      question: "What insurance does Genesis Integrative Medicine work with?",
+      answer:
+        "The homepage lists Blue Cross Blue Shield, Aetna, UnitedHealthcare, Medicare, Cigna, and Humana as carriers the clinic is in-network with. Coverage still depends on your plan, so call 630-845-8925 to confirm benefits before your visit. The clinic also explains finances up front.",
+    },
+    {
+      question: "What does the first visit include?",
+      answer:
+        "New patients can complete intake, medical history, and consent forms before the first visit to speed up check-in. Patients under 18 need a parent or legal guardian to complete and sign the intake. The first consultation is the starting point for a tailored plan: the team reviews your concerns and goals, then recommends next steps. Call 630-845-8925 or request an appointment online.",
+    },
+    {
+      question: "What is shockwave therapy at Genesis?",
+      answer:
+        "Shockwave therapy is a non-invasive acoustic-wave treatment used at the Geneva clinic for stubborn elbow, wrist, hip, knee, shoulder, and plantar fasciitis pain. The aim is healing without drugs or surgery. Learn more on the shockwave therapy page.",
+    },
+    {
+      question: "What does integrative medicine mean at Genesis?",
+      answer:
+        "At Genesis Integrative Medicine, patients in Geneva have access to traditional medical services and alternative therapies such as chiropractic care under the same roof. Providers work together to look for the root of a health concern, with a holistic view of the person rather than a single isolated symptom.",
+    },
+  ],
 } as const;
 
 export const HOME_CONTACT = {

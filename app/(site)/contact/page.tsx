@@ -102,6 +102,7 @@ const jsonLd = [
           },
         ],
         sameAs: [
+          CONTACT.reviewsUrl,
           CONTACT.social.facebook,
           CONTACT.social.instagram,
           CONTACT.social.yelp,

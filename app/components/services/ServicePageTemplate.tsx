@@ -133,6 +133,7 @@ export default function ServicePageTemplate({
           faqs={content.faqs}
         />
       )}
+      <PeptideWeightLossGuideLink urlPath={content.urlPath} slug={content.slug} />
       <AllServicesList
         currentSlug={content.slug}
         relatedNav={content.relatedNav}
@@ -1918,6 +1919,40 @@ function FAQItem({
         )}
       </AnimatePresence>
     </div>
+  );
+}
+
+function PeptideWeightLossGuideLink({
+  urlPath,
+  slug,
+}: {
+  urlPath?: string;
+  slug: string;
+}) {
+  const isPeptidePage =
+    urlPath === "/services/peptide-weight-loss/" ||
+    urlPath === "/lipo-peptides-weight/" ||
+    slug === "peptide-weight-loss" ||
+    slug === "lipo-peptides-weight";
+  if (!isPeptidePage) {
+    return null;
+  }
+
+  return (
+    <section className="bg-white py-10">
+      <div className="mx-auto max-w-3xl px-6">
+        <p className="text-base leading-relaxed text-brand-ink/80 sm:text-lg">
+          If you are comparing options before a consult, read our guide to{" "}
+          <Link
+            href="/blog/best-peptides-weight-loss/"
+            className="font-semibold text-brand-blue underline decoration-brand-blue/30 underline-offset-4 hover:text-brand-navy"
+          >
+            the best peptides for weight loss
+          </Link>
+          .
+        </p>
+      </div>
+    </section>
   );
 }
 
