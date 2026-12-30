@@ -120,7 +120,7 @@ export function HomeHero({
           </StaggerItem>
           <StaggerItem>
             <h1 className="mt-5 text-4xl font-extrabold leading-[1.05] tracking-tight text-brand-ink sm:text-5xl lg:text-6xl">
-              {HERO.siteTitle}
+              {HERO.h1}
             </h1>
           </StaggerItem>
           <StaggerItem>
@@ -1847,15 +1847,23 @@ export function DoctorSnippet() {
             </Stagger>
 
             <Reveal delay={0.2}>
-              <MagneticButton>
+              <div className="mt-9 flex flex-wrap items-center gap-3">
+                <MagneticButton>
+                  <Link
+                    href="/our-providers/"
+                    className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-brand-blue to-brand-cyan px-6 py-3.5 text-xs font-bold uppercase tracking-[0.12em] text-white shadow-lg shadow-brand-blue/25 transition-shadow hover:shadow-xl hover:shadow-brand-blue/40"
+                  >
+                    Meet the full team
+                    <ArrowRightIcon className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
+                  </Link>
+                </MagneticButton>
                 <Link
-                  href="/our-providers/"
-                  className="group mt-9 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-brand-blue to-brand-cyan px-6 py-3.5 text-xs font-bold uppercase tracking-[0.12em] text-white shadow-lg shadow-brand-blue/25 transition-shadow hover:shadow-xl hover:shadow-brand-blue/40"
+                  href="/about-practice/meet-the-staff/"
+                  className="inline-flex items-center gap-2 rounded-full border border-brand-navy/15 bg-white px-6 py-3.5 text-xs font-bold uppercase tracking-[0.12em] text-brand-navy transition-colors hover:border-brand-blue hover:bg-brand-mist"
                 >
-                  Meet the full team
-                  <ArrowRightIcon className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
+                  Meet the staff at Genesis Integrative Medicine
                 </Link>
-              </MagneticButton>
+              </div>
             </Reveal>
           </div>
 

@@ -1,3 +1,5 @@
+import { buildMedicalClinicJsonLd } from "@/app/lib/clinic-jsonld";
+
 import type { GoogleReview, GoogleReviewsMeta } from "./reviews";
 
 // Review and AggregateRating markup was removed. Google does not show
@@ -12,10 +14,5 @@ export function buildGoogleReviewsJsonLd(
   void reviews;
   void meta;
 
-  return {
-    "@context": "https://schema.org",
-    "@type": "MedicalClinic",
-    name: "Genesis Integrative Medicine",
-    url: "https://genesisintegrativemed.com/",
-  };
+  return buildMedicalClinicJsonLd();
 }

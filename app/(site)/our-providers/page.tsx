@@ -4,6 +4,7 @@ import { CMSRoute } from "@/lib/cms/CMSRoute";
 import { cmsMetadata } from "@/lib/cms/metadata";
 
 import TeamPageView from "@/app/components/team/TeamPageView";
+import { NATHAN_CONROY_PERSON } from "@/app/lib/clinic-jsonld";
 import { SITE_ORIGIN } from "@/app/lib/site-config";
 
 const CANONICAL = "https://genesisintegrativemed.com/our-providers/";
@@ -73,12 +74,7 @@ const jsonLd = [
       {
         "@type": "ListItem",
         position: 1,
-        item: {
-          "@type": "Person",
-          name: "Nathan Conroy, DC",
-          jobTitle: "Chiropractic & Physical Medicine",
-          worksFor: { "@type": "MedicalClinic", name: "Genesis Integrative Medicine" },
-        },
+        item: NATHAN_CONROY_PERSON,
       },
       {
         "@type": "ListItem",

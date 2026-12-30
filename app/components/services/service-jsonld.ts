@@ -1,3 +1,4 @@
+import { CLINIC_ID } from "@/app/lib/clinic-jsonld";
 import type { ServicePageContent } from "@/app/lib/services-content";
 import { SITE_ORIGIN } from "@/app/lib/site-config";
 
@@ -40,38 +41,6 @@ const WEBSITE_SIMPLE = {
     target: "{search_term_string}",
     "query-input": "required name=search_term_string",
   },
-} as const;
-
-const MEDICAL_CLINIC = {
-  "@context": "https://schema.org",
-  "@type": "MedicalClinic",
-  name: "Genesis Integrative Medicine",
-  image: `${SITE_ORIGIN}/images/logo/Genesis_Logo.png`,
-  "@id": `${SITE_ORIGIN}/#medicalclinic`,
-  url: `${SITE_ORIGIN}/`,
-  telephone: "630-845-8925",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "1881 S. Randall Rd, Suite C",
-    addressLocality: "Geneva, IL",
-    addressRegion: "IL",
-    postalCode: "60134",
-    addressCountry: "US",
-  },
-  openingHoursSpecification: [
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Wednesday", "Friday"],
-      opens: "08:00",
-      closes: "11:00",
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday"],
-      opens: "15:00",
-      closes: "18:00",
-    },
-  ],
 } as const;
 
 /** Build the full JSON-LD block array for a service sub-page. */
@@ -132,19 +101,7 @@ export function buildServicePageJsonLd(
     name: content.serviceJsonLd.name,
     url: content.serviceJsonLd.canonicalServiceUrl,
     description: content.serviceJsonLd.description,
-    provider: {
-      "@type": "MedicalClinic",
-      name: "Genesis Integrative Medicine",
-      url: `${SITE_ORIGIN}/`,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "1881 S. Randall Rd, Suite C",
-        addressLocality: "Geneva",
-        addressRegion: "IL",
-        postalCode: "60134",
-        addressCountry: "US",
-      },
-    },
+    provider: { "@id": CLINIC_ID },
     areaServed: {
       "@type": "City",
       name: opts.areaServedCity ?? "Geneva",
@@ -156,7 +113,6 @@ export function buildServicePageJsonLd(
     { "@context": "https://schema.org", "@graph": graph },
     serviceBlock,
     WEBSITE_SIMPLE,
-    MEDICAL_CLINIC,
   ];
 
   // Add FAQPage schema when the page has FAQs
@@ -232,11 +188,7 @@ export function buildServicesIndexJsonLd(opts: {
       url: opts.canonicalUrl,
       description:
         "Genesis Integrative Medicine offers a wide range of holistic, regenerative, and non-invasive medical services in Geneva, IL.",
-      provider: {
-        "@type": "MedicalClinic",
-        name: "Genesis Integrative Medicine",
-        url: `${SITE_ORIGIN}/`,
-      },
+      provider: { "@id": CLINIC_ID },
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: "Our Medical Services",
@@ -265,7 +217,6 @@ export function buildServicesIndexJsonLd(opts: {
       },
     },
     WEBSITE_SIMPLE,
-    MEDICAL_CLINIC,
   ];
 }
 
@@ -320,7 +271,6 @@ export function buildConditionsIndexJsonLd(opts: {
       ],
     },
     WEBSITE_SIMPLE,
-    MEDICAL_CLINIC,
   ];
 }
 
@@ -367,7 +317,6 @@ export function buildAreasIndexJsonLd(opts: {
       })),
     },
     WEBSITE_SIMPLE,
-    MEDICAL_CLINIC,
   ];
 }
 
@@ -407,17 +356,7 @@ export function buildAreaCityJsonLd(opts: {
     },
     {
       "@context": "https://schema.org",
-      "@type": "MedicalClinic",
-      name: "Genesis Integrative Medicine",
-      url: `${SITE_ORIGIN}/`,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "1881 S. Randall Rd, Suite C",
-        addressLocality: "Geneva",
-        addressRegion: "IL",
-        postalCode: "60134",
-        addressCountry: "US",
-      },
+      "@id": CLINIC_ID,
       areaServed: {
         "@type": "City",
         name: opts.cityName,
@@ -425,6 +364,5 @@ export function buildAreaCityJsonLd(opts: {
       },
     },
     WEBSITE_SIMPLE,
-    MEDICAL_CLINIC,
   ];
 }

@@ -4,6 +4,7 @@ import { CMSRoute } from "@/lib/cms/CMSRoute";
 import { cmsMetadata } from "@/lib/cms/metadata";
 
 import { GoogleReviews } from "@/app/components/home/GoogleReviews";
+import { HomeFaq } from "@/app/components/home/HomeFaq";
 import { HomeTestimonials } from "@/app/components/home/HomeTestimonials";
 import {
   ConditionsShowcase,
@@ -21,21 +22,21 @@ import {
   WhyChooseUsSection,
   WhyIntegrativeMedicine,
 } from "@/app/components/home/HomeSections";
-import { HOME_META } from "@/app/lib/home-content";
+import { HOME_FAQ, HOME_META } from "@/app/lib/home-content";
 import { SITE_ORIGIN } from "@/app/lib/site-config";
 import { getDisplayedGoogleReviews } from "@/lib/google-reviews";
 
 const CANONICAL = `${SITE_ORIGIN}/`;
 
 /**
- * Approved published SEO title (`pages` path `/`, meta.title). The seed
- * title in HOME_META is different; a CMS miss must not replace the live one.
- * The string already includes the brand, so cmsMetadata emits it as absolute.
+ * Fallback homepage SEO title used when Payload has no published `meta.title`.
+ * Live pages with a published home document still render `pages.meta.title`
+ * as written (see cmsMetadata / PR #4). The intended live value is HOME_META.title.
  */
-const SEO_TITLE = "Integrative Medicine | Genesis Integrative Medicine";
+const SEO_TITLE = HOME_META.title;
 
 const FALLBACK_METADATA: Metadata = {
-  title: SEO_TITLE,
+  title: { absolute: SEO_TITLE },
   description: HOME_META.description,
   alternates: { canonical: CANONICAL },
   openGraph: {
@@ -121,101 +122,23 @@ const jsonLdGraph = {
   ],
 };
 
-const physicianJsonLd = {
+const faqJsonLd = {
   "@context": "https://schema.org",
-  "@type": "Physician",
-  name: "Genesis Integrative Medicine",
-  image: `${SITE_ORIGIN}/images/logo/Genesis_Logo.png`,
-  "@id": CANONICAL,
-  url: CANONICAL,
-  telephone: "630-845-8925",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "1881 S. Randall Rd",
-    addressLocality: "Geneva",
-    addressRegion: "IL",
-    postalCode: "60134",
-    addressCountry: "US",
-  },
-  geo: {
-    "@type": "GeoCoordinates",
-    latitude: 41.8682334,
-    longitude: -88.3397087,
-  },
-  openingHoursSpecification: [
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Wednesday"],
-      opens: "09:00",
-      closes: "18:00",
+  "@type": "FAQPage",
+  mainEntity: HOME_FAQ.items.map((item) => ({
+    "@type": "Question",
+    name: item.question,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: item.answer,
     },
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Tuesday", "Thursday"],
-      opens: "15:00",
-      closes: "18:00",
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: "Friday",
-      opens: "09:00",
-      closes: "12:00",
-    },
-  ],
-  sameAs: [
-    "https://www.facebook.com/genesisintegrativemed/",
-    "https://www.instagram.com/genesis.integrative.med/?hl=en",
-  ],
-};
-
-const websiteSimpleJsonLd = {
-  "@context": "https://schema.org/",
-  "@type": "WebSite",
-  name: "Genesis Integrative Medicine",
-  url: CANONICAL,
-  potentialAction: {
-    "@type": "SearchAction",
-    target: "{search_term_string}",
-    "query-input": "required name=search_term_string",
-  },
-};
-
-const medicalClinicJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "MedicalClinic",
-  name: "Genesis Integrative Medicine",
-  image: `${SITE_ORIGIN}/images/logo/Genesis_Logo.png`,
-  "@id": `${SITE_ORIGIN}/#medicalclinic`,
-  url: CANONICAL,
-  telephone: "630-845-8925",
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "1881 S. Randall Rd, Suite C",
-    addressLocality: "Geneva, IL",
-    addressRegion: "IL",
-    postalCode: "60134",
-    addressCountry: "US",
-  },
-  openingHoursSpecification: [
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Wednesday", "Friday"],
-      opens: "08:00",
-      closes: "11:00",
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday"],
-      opens: "15:00",
-      closes: "18:00",
-    },
-  ],
+  })),
 };
 
 export default async function Home() {
   const { meta } = await getDisplayedGoogleReviews();
   // No star-rating markup here: self-serving review schema was removed.
-  const clinicJsonLd = medicalClinicJsonLd;
+  // The single MedicalClinic entity is emitted sitewide from the layout.
 
   return (
     <CMSRoute path={"/"}>
@@ -226,15 +149,7 @@ export default async function Home() {
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(physicianJsonLd) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSimpleJsonLd) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(clinicJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
 
       <HomeHero
@@ -268,6 +183,7 @@ export default async function Home() {
       <ConditionsStripSection reviewsUrl={meta.reviewsUrl} />
       <VideosShowcase />
       <GetStartedSection />
+      <HomeFaq />
       <ContactSection />
     </>
   </CMSRoute>
