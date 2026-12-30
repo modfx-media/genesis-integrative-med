@@ -1,10 +1,10 @@
-import { cache } from "react";
 import type { Payload, Where } from "payload";
 
 import type { BlogPost } from "@/app/lib/blog-content";
 import type { BlogPostContent } from "@/app/lib/blog-post-content";
 
 import { cachedCmsRead, cmsCollectionTag } from "./cache";
+import { isNextProductionBuild, serveUncachedFallback } from "./fallback";
 import { cmsPostToCard, isSlug, payloadPostToBlogContent, siteOrigin } from "./map-blog-post";
 import { cmsConfigured, getCMS, publishedWhere } from "./queries";
 import { withCMS } from "./safe";
@@ -20,34 +20,29 @@ const LIVE_POSTS_ORIGIN = "https://genesisintegrativemed.com";
 async function loadLivePublishedPosts(): Promise<BlogPostContent[]> {
   const posts: BlogPostContent[] = [];
   const seen = new Set<string>();
-  try {
-    for (let page = 1; page <= 20; page += 1) {
-      const url = new URL("/api/posts", LIVE_POSTS_ORIGIN);
-      url.searchParams.set("limit", "100");
-      url.searchParams.set("page", String(page));
-      url.searchParams.set("depth", "1");
-      url.searchParams.set("sort", "-postDate");
-      url.searchParams.set("where[_status][equals]", "published");
-      const response = await fetch(url, { next: { revalidate: 3600 } });
-      if (!response.ok) {
-        console.error("[cms] live blog fetch failed", response.status);
-        break;
-      }
-      const json = (await response.json()) as {
-        docs?: Record<string, unknown>[];
-        hasNextPage?: boolean;
-      };
-      for (const doc of json.docs ?? []) {
-        if (doc._status && doc._status !== "published") continue;
-        const post = payloadPostToBlogContent(doc);
-        if (!post || seen.has(post.slug)) continue;
-        seen.add(post.slug);
-        posts.push(post);
-      }
-      if (!json.hasNextPage) break;
+  for (let page = 1; page <= 20; page += 1) {
+    const url = new URL("/api/posts", LIVE_POSTS_ORIGIN);
+    url.searchParams.set("limit", "100");
+    url.searchParams.set("page", String(page));
+    url.searchParams.set("depth", "1");
+    url.searchParams.set("sort", "-postDate");
+    url.searchParams.set("where[_status][equals]", "published");
+    const response = await fetch(url, { next: { revalidate: 3600 } });
+    if (!response.ok) {
+      throw new Error(`[cms] live blog fetch failed: ${response.status}`);
     }
-  } catch (error) {
-    console.error("[cms] live blog fetch failed", error);
+    const json = (await response.json()) as {
+      docs?: Record<string, unknown>[];
+      hasNextPage?: boolean;
+    };
+    for (const doc of json.docs ?? []) {
+      if (doc._status && doc._status !== "published") continue;
+      const post = payloadPostToBlogContent(doc);
+      if (!post || seen.has(post.slug)) continue;
+      seen.add(post.slug);
+      posts.push(post);
+    }
+    if (!json.hasNextPage) break;
   }
   return posts;
 }
@@ -83,10 +78,17 @@ const readPublishedCmsPosts = cachedCmsRead(
   [cmsCollectionTag("posts")],
 );
 
-const loadPublishedCmsPosts = cache(async (): Promise<BlogPostContent[]> => {
-  if (!cmsConfigured()) return loadLivePublishedPosts();
+async function loadPublishedCmsPosts(): Promise<BlogPostContent[]> {
+  if (!cmsConfigured()) {
+    try {
+      return await loadLivePublishedPosts();
+    } catch (error) {
+      console.error("[cms] live blog fetch failed", error);
+      return serveUncachedFallback([]);
+    }
+  }
   return withCMS(() => readPublishedCmsPosts(), [], "published posts");
-});
+}
 
 export async function listPublishedCmsPosts(): Promise<BlogPostContent[]> {
   return loadPublishedCmsPosts();
@@ -150,10 +152,20 @@ const readPublishedCmsPostBySlug = cachedCmsRead(
 export async function getCmsBlogPost(slug: string): Promise<BlogPostContent | null> {
   if (!isSlug(slug)) return null;
   if (!cmsConfigured()) {
-    const posts = await loadPublishedCmsPosts();
+    const posts = await loadLivePublishedPosts();
     return posts.find((post) => post.slug === slug) ?? null;
   }
-  return withCMS(() => readPublishedCmsPostBySlug(slug), null, `blog post ${slug}`);
+  // Throw on a DB/read error so a blip cannot cache notFound(). A successful
+  // query with no document still returns null and the route calls notFound().
+  try {
+    return await readPublishedCmsPostBySlug(slug);
+  } catch (error) {
+    if (isNextProductionBuild()) {
+      console.error(`[cms] fetch failed (blog post ${slug})`, error);
+      return null;
+    }
+    throw error;
+  }
 }
 
 /** Latest draft of a post for /next/draft. Uncached; only reached in Draft Mode. */

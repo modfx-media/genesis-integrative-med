@@ -126,8 +126,7 @@ export async function isConfiguredProjectForThisSite(): Promise<boolean> {
     return true
   } catch (err) {
     console.error('[ranked] could not verify project belongs to this site', err)
-    verifiedThisSite = false
-    return false
+    throw err
   }
 }
 

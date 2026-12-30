@@ -121,7 +121,9 @@ const readPublishedPagesForSitemap = cachedCmsRead(
 
 export async function queryPublishedPagesForSitemap(): Promise<Record<string, unknown>[]> {
   if (!cmsConfigured()) return [];
-  return withCMS(() => readPublishedPagesForSitemap(), [], "published pages for sitemap");
+  // Strict: a failed read must throw so sitemap regeneration keeps the last
+  // good XML instead of caching a list that dropped CMS URLs or exclusions.
+  return readPublishedPagesForSitemap();
 }
 
 const readPublishedPostsForSitemap = cachedCmsRead(
@@ -144,7 +146,7 @@ const readPublishedPostsForSitemap = cachedCmsRead(
 
 export async function queryPublishedPostsForSitemap(): Promise<Record<string, unknown>[]> {
   if (!cmsConfigured()) return [];
-  return withCMS(() => readPublishedPostsForSitemap(), [], "published posts for sitemap");
+  return readPublishedPostsForSitemap();
 }
 
 const readHeaderGlobal = cachedCmsRead(

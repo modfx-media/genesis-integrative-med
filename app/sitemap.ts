@@ -4,6 +4,7 @@ import { CONDITIONS_SUBNAV, SERVICES_SUBNAV } from "@/app/lib/site-config";
 import { AREA_CITIES, AREA_TOPICS, areaCityUrlPath, areaComboUrlPath } from "@/app/lib/areas-we-serve-content";
 import { postHref } from "@/app/lib/blog-content";
 import { getPublishedBlogSlugs } from "@/app/lib/ranked/posts";
+import { isNextProductionBuild } from "@/lib/cms/fallback";
 import { queryPublishedPagesForSitemap, queryPublishedPostsForSitemap } from "@/lib/cms/queries";
 import { toPublicPath } from "@/lib/cms/urls";
 import { redirectSourcePaths } from "@/lib/legacy-redirects";
@@ -28,11 +29,28 @@ function url(
   };
 }
 
+async function loadSitemapCmsDocs(): Promise<
+  [Record<string, unknown>[], Record<string, unknown>[]]
+> {
+  try {
+    return await Promise.all([
+      queryPublishedPagesForSitemap(),
+      queryPublishedPostsForSitemap(),
+    ]);
+  } catch (error) {
+    // Runtime regeneration must fail so the previous sitemap stays cached.
+    // A production build with an unreachable DB may still emit the static URL
+    // list; that snapshot is replaced on the next successful revalidation.
+    if (isNextProductionBuild()) {
+      console.error("[sitemap] CMS read failed during build; using static URLs", error);
+      return [[], []];
+    }
+    throw error;
+  }
+}
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const [cmsPages, cmsPosts] = await Promise.all([
-    queryPublishedPagesForSitemap(),
-    queryPublishedPostsForSitemap(),
-  ]);
+  const [cmsPages, cmsPosts] = await loadSitemapCmsDocs();
 
   const skip = new Set<string>();
   const lastMod = new Map<string, Date>();
@@ -84,7 +102,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }),
   );
 
-  const rankedSlugs = await getPublishedBlogSlugs().catch(() => []);
+  const rankedSlugs = await getPublishedBlogSlugs();
   const cmsSlugs = cmsPosts
     .map((d) => (typeof d.slug === "string" ? d.slug : ""))
     .filter(Boolean);

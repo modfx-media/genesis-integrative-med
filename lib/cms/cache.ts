@@ -18,9 +18,10 @@ function toPlain<T>(value: T): T {
 
 /**
  * Cross-request cache for a public Payload read, tagged `cms` plus the given
- * tags. Errors propagate and are not cached, so callers can wrap the call in
- * `withCMS` and fall back to the designed page. Results are JSON-normalised so
- * a cache miss and a cache hit return the same shape (Dates become strings).
+ * tags. Errors propagate and are not cached. Callers that need a designed
+ * fallback must catch outside this cache and serve it uncached (`withCMS`).
+ * Results are JSON-normalised so a cache miss and a cache hit return the same
+ * shape (Dates become strings).
  */
 export function cachedCmsRead<Args extends unknown[], R>(
   keyPart: string,
