@@ -55,6 +55,12 @@ export const LEGACY_POST_SLUGS = [
   // at /blog/<slug>/ and in the sitemap (verified with curl).
   "summer-sports-injuries-hip-pain-doctor",
   "knee-joint-pain-treatment-options",
+  // Dec 30 2026: root WordPress URLs that still 404 although the migrated
+  // post is live at /blog/<slug>/ (verified with curl).
+  "choosing-the-right-chiropractor-in-geneva-illinois",
+  "suffering-from-chronic-headaches-chiropractic-care-can-help",
+  "get-to-the-root-cause-of-headaches",
+  "how-prp-is-revolutionizing-arthritis-treatment",
 ] as const;
 
 export const LEGACY_ONE_OFF_REDIRECTS = [
@@ -64,6 +70,15 @@ export const LEGACY_ONE_OFF_REDIRECTS = [
     // published service route).
     sourceSlug: "improve-your-overall-wellness-with-iv-nutrition-therapy",
     destination: "/services/",
+  },
+  {
+    // Older WordPress slug for the live post at /blog/best-peptides-weight-loss/.
+    sourceSlug: "best-peptides-for-weight-loss",
+    destination: "/blog/best-peptides-weight-loss/",
+  },
+  {
+    sourceSlug: "best-peptide-for-weight-loss",
+    destination: "/blog/best-peptides-weight-loss/",
   },
 ] as const;
 
@@ -124,6 +139,73 @@ export const RETIRED_ROUTE_REDIRECTS = [
   {
     sourcePath: "eliminate-unwanted-fat-with-invisa-red-laser-treatments",
     destination: "/services/peptide-weight-loss/",
+  },
+  // Dec 30 2026: pre-rebuild /services/<slug>/ URLs that 404. Each destination
+  // is the live page for the same service or condition. URLs with no matching
+  // live page (for example /services/trigger-point-injections/) stay 404.
+  {
+    sourcePath: "services/active-rehab",
+    destination: "/services/active-rehab-geneva/",
+  },
+  {
+    // Same condition as the live allergies page. Allergy testing is a related
+    // service, not this URL's equivalent.
+    sourcePath: "services/allergies",
+    destination: "/conditions-treated/allergies/",
+  },
+  {
+    sourcePath: "services/allergy-testing",
+    destination: "/services/allergy-testing-geneva/",
+  },
+  {
+    sourcePath: "services/back-pain",
+    destination: "/conditions-treated/back-pain/",
+  },
+  {
+    sourcePath: "services/back-pain-2",
+    destination: "/conditions-treated/back-pain/",
+  },
+  {
+    sourcePath: "services/bursitis",
+    destination: "/conditions-treated/bursitis/",
+  },
+  {
+    sourcePath: "services/foot-pain",
+    destination: "/conditions-treated/foot-pain/",
+  },
+  {
+    sourcePath: "services/headaches",
+    destination: "/conditions-treated/headaches/",
+  },
+  {
+    sourcePath: "services/herniated-disc",
+    destination: "/conditions-treated/herniated-disc/",
+  },
+  {
+    sourcePath: "services/neck-pain",
+    destination: "/conditions-treated/neck-pain/",
+  },
+  {
+    sourcePath: "services/shoulder-pain",
+    destination: "/conditions-treated/shoulder-pain/",
+  },
+  {
+    sourcePath: "services/tendonitis",
+    destination: "/conditions-treated/tendonitis/",
+  },
+  {
+    // No /conditions-treated/knee-pain/ page exists. The live joint-pain page
+    // is the knee-pain treatment page (knee-focused copy and video).
+    sourcePath: "services/knee-pain",
+    destination: "/conditions-treated/joint-pain/",
+  },
+  {
+    sourcePath: "services/neuropathy",
+    destination: "/services/peripheral-neuropathy-treatment/",
+  },
+  {
+    sourcePath: "services/prp",
+    destination: "/services/prp-injections-geneva/",
   },
 ] as const;
 
