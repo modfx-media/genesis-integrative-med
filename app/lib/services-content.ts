@@ -985,7 +985,7 @@ export const PEPTIDE_WEIGHT_LOSS_CONTENT: ServicePageContent = {
       kind: "prose",
       heading: "Is Peptide Therapy Safe?",
       paragraphs: [
-        "Peptide therapy is as a safe and effective way to accellerate weight loss. Many of our patients have found that it helps them lose those last stubborn pounds and inches that have refused to budge despite diet and exercise (no hitting a weight-loss wall with this therapy).",
+        "Peptide therapy is as a safe and effective way to accelerate weight loss. Many of our patients have found that it helps them lose those last stubborn pounds and inches that have refused to budge despite diet and exercise (no hitting a weight-loss wall with this therapy).",
         "Peptides are short strings of amino acids linked together, which act as messengers, instructing cells how to function properly and enhance different functions within the cell. This includes helping your body to use it\u2019s own weight loss tools and resources that were otherwise sluggish or unresponsive. Peptides are easy to use so compliance is high. The result is melting off those extra pounds and inches!",
       ],
     },

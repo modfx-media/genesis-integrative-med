@@ -4,6 +4,14 @@ import { SITE_ORIGIN } from "@/app/lib/site-config";
 
 const DEFAULT_COVER = "/images/blog/default-cover.jpg";
 
+/** CMS covers that do not match the article. Applied after Payload mapping. */
+const COVER_BY_SLUG: Record<string, { src: string; alt: string }> = {
+  "regenerative-medicine-in-geneva-il": {
+    src: "/images/blog/regenerative-medicine-in-geneva-il-prp-injection.webp",
+    alt: "Clinician giving a PRP injection into a knee",
+  },
+};
+
 function isRecord(value: unknown): value is Record<string, unknown> {
   return Boolean(value) && typeof value === "object" && !Array.isArray(value);
 }
@@ -184,14 +192,16 @@ export function payloadPostToBlogContent(doc: Record<string, unknown>): BlogPost
   if (!slug) return null;
 
   if (isRenderableBlogPost(doc.content)) {
-    return {
-      ...doc.content,
-      slug,
-      meta: {
-        ...doc.content.meta,
-        canonical: canonicalFor(slug, doc),
-      },
-    };
+    return withCopyFixes(
+      withCoverOverride({
+        ...doc.content,
+        slug,
+        meta: {
+          ...doc.content.meta,
+          canonical: canonicalFor(slug, doc),
+        },
+      }),
+    );
   }
 
   const title = text(doc.title) || text(content?.title);
@@ -264,25 +274,55 @@ export function payloadPostToBlogContent(doc: Record<string, unknown>): BlogPost
   const canonical = canonicalFor(slug, doc);
   const ogImage = image?.og || (imageSrc.startsWith("http") ? imageSrc : undefined);
 
+  return withCopyFixes(
+    withCoverOverride({
+      slug,
+      title,
+      dek: text(doc.dek) || clip(metaDescription),
+      date,
+      modifiedDate: calendarDate(doc.sourceUpdatedAt) || calendarDate(doc.updatedAt) || undefined,
+      category,
+      readTime: readTimeLabel(doc.readTime, words),
+      image: {
+        src: imageSrc,
+        alt: text(doc.imageAlt) || image?.alt || title,
+      },
+      sections,
+      ...(cta ? { cta } : {}),
+      meta: {
+        title: metaTitle,
+        description: metaDescription,
+        canonical,
+        ...(ogImage ? { ogImage } : {}),
+      },
+    }),
+  );
+}
+
+function withCopyFixes(post: BlogPostContent): BlogPostContent {
+  if (!post.cta?.body.includes("contact usto book")) return post;
   return {
-    slug,
-    title,
-    dek: text(doc.dek) || clip(metaDescription),
-    date,
-    modifiedDate: calendarDate(doc.sourceUpdatedAt) || calendarDate(doc.updatedAt) || undefined,
-    category,
-    readTime: readTimeLabel(doc.readTime, words),
-    image: {
-      src: imageSrc,
-      alt: text(doc.imageAlt) || image?.alt || title,
+    ...post,
+    cta: {
+      ...post.cta,
+      body: post.cta.body.replaceAll("contact usto book", "contact us to book"),
     },
-    sections,
-    ...(cta ? { cta } : {}),
+  };
+}
+
+function withCoverOverride(post: BlogPostContent): BlogPostContent {
+  const cover = COVER_BY_SLUG[post.slug];
+  if (!cover) return post;
+  return {
+    ...post,
+    image: {
+      ...post.image,
+      src: cover.src,
+      alt: cover.alt,
+    },
     meta: {
-      title: metaTitle,
-      description: metaDescription,
-      canonical,
-      ...(ogImage ? { ogImage } : {}),
+      ...post.meta,
+      ogImage: `${siteOrigin()}${cover.src}`,
     },
   };
 }

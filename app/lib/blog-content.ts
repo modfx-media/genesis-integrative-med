@@ -71,6 +71,14 @@ export function postsByCategory(category: string): readonly BlogPost[] {
  */
 export const BLOG_POSTS: readonly BlogPost[] = [
   {
+    slug: "medical-weight-loss-after-the-holidays-geneva",
+    title: "Medical Weight Loss After the Holidays in Geneva",
+    date: "2026-12-31",
+    excerpt: "Holiday meals, travel, and a disrupted routine can leave you heavier and more tired than you expected. A medically supervised plan can help you reset without another crash diet.",
+    image: "/images/blog/medical-weight-loss-options-in-geneva-il-explained.jpg",
+    category: "Weight Loss",
+  },
+  {
     slug: "stop-daily-habits-that-increase-joint-pain-fast",
     title: "Stop Daily Habits That Increase Joint Pain Fast",
     date: "2026-10-05",

@@ -247,3 +247,8 @@ export function redirectSourcePaths(): Set<string> {
       .filter((source) => source.endsWith("/")),
   );
 }
+
+/** True when /blog/<slug>/ 301s away, so the post must not appear as a card. */
+export function isRedirectedBlogSlug(slug: string): boolean {
+  return redirectSourcePaths().has(`/blog/${slug}/`);
+}

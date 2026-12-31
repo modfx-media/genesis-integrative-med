@@ -1886,7 +1886,142 @@ export const STOP_DAILY_HABITS_JOINT_PAIN_POST: BlogPostContent = {
  * All full-body posts, keyed by slug. Additional posts will be added
  * as they are cloned during upcoming Blog batches.
  */
+/**
+ * Medical Weight Loss After the Holidays in Geneva
+ * Published 31 Dec 2026 to complete the December posting target.
+ */
+export const MEDICAL_WEIGHT_LOSS_AFTER_HOLIDAYS_POST: BlogPostContent = {
+  slug: "medical-weight-loss-after-the-holidays-geneva",
+  title: "Medical Weight Loss After the Holidays in Geneva",
+  dek: "Holiday meals, travel, and a disrupted routine can leave you heavier and more tired than you expected. A medically supervised plan can help you reset without another crash diet.",
+  date: "2026-12-31",
+  modifiedDate: "2026-12-31",
+  category: "Weight Loss",
+  readTime: "6 min read",
+  image: {
+    src: "/images/blog/medical-weight-loss-options-in-geneva-il-explained.jpg",
+    alt: "Provider reviewing a personalized medical weight loss plan with a patient in Geneva, IL",
+  },
+  sections: [
+    {
+      heading: "Why the Scale Often Looks Different in Late December",
+      blocks: [
+        {
+          kind: "paragraph",
+          text: "The last week of December is when many people notice that clothes fit tighter, energy is lower, and the usual walk or workout has slipped. Holiday meals, later nights, travel days, and less movement can add up quickly. That does not mean you failed. It usually means your routine changed for a few weeks.",
+        },
+        {
+          kind: "paragraph",
+          text: "Some of the extra weight is water and salt from richer food. Some of it is a real change in eating patterns. Either way, jumping straight into a harsh diet on January 1 often backfires. Hunger climbs, sleep suffers, and the pounds return as soon as the rules loosen.",
+        },
+        {
+          kind: "paragraph",
+          text: "A better first step is to look at what actually shifted: meal timing, alcohol, sleep, stress, joint pain that kept you sitting more, or a medication change. Medical weight loss starts with those details instead of a one-size meal plan.",
+        },
+      ],
+    },
+    {
+      heading: "What a Medical Weight Loss Visit Looks At",
+      blocks: [
+        {
+          kind: "paragraph",
+          text: "At Genesis Integrative Medicine, a weight loss conversation is not only about calories. The team looks at health history, current medications, activity limits, and the habits that are realistic for your week. If joint pain, back pain, or fatigue is keeping you from moving, that belongs in the plan too.",
+        },
+        {
+          kind: "paragraph",
+          text: "A visit may include:",
+        },
+        {
+          kind: "list",
+          items: [
+            "A review of recent weight change and daily eating patterns",
+            "Questions about sleep, stress, and how much you can comfortably move",
+            "Discussion of peptide-based options when they fit your health picture",
+            "Nutrition guidance that you can follow after the holidays, not only for a few days",
+            "A plan for follow-up so progress is checked instead of guessed",
+          ],
+        },
+        {
+          kind: "paragraph",
+          text: "Peptide and lipotropic support is one tool the clinic uses for patients who are candidates. It is not a promise of a certain number of pounds, and it is not a substitute for food choices and daily movement. The point is to give your body structured support while you rebuild a routine.",
+        },
+      ],
+    },
+    {
+      heading: "Skip the January Crash Diet",
+      blocks: [
+        {
+          kind: "paragraph",
+          text: "Crash diets feel decisive, which is why they show up every January. They also tend to cut too much, too fast. You may lose water weight in the first week, then feel foggy, irritable, and ready to quit.",
+        },
+        {
+          kind: "paragraph",
+          text: "A steadier reset usually looks more ordinary:",
+        },
+        {
+          kind: "list",
+          items: [
+            "Return to regular meal times instead of grazing through leftover sweets",
+            "Drink water before coffee and keep alcohol lower on weeknights",
+            "Walk most days, even if the first walks are short",
+            "Protect sleep so hunger hormones are not working against you",
+            "Keep protein at meals so you are less likely to snack all afternoon",
+          ],
+        },
+        {
+          kind: "paragraph",
+          text: "These steps will not replace medical care when weight has been hard to change for months or years. They do make a supervised plan easier to follow.",
+        },
+      ],
+    },
+    {
+      heading: "When Extra Weight Is Also a Pain Problem",
+      blocks: [
+        {
+          kind: "paragraph",
+          text: "Holiday weight gain and pain often travel together. Extra pounds can load the knees, hips, and low back. Pain then makes people sit more, which makes weight and stiffness harder to reverse. If walking the Fox River Trail or climbing stairs already hurts, a weight plan that ignores those joints is incomplete.",
+        },
+        {
+          kind: "paragraph",
+          text: "This clinic treats both sides of that loop. Chiropractic care, cold laser therapy, shockwave therapy, and active rehab may help you move more comfortably while nutrition and medical weight loss support the metabolic side. Not every option fits every person. The evaluation is what sorts that out.",
+        },
+      ],
+    },
+    {
+      heading: "Who Should Ask About Medical Weight Loss Now",
+      blocks: [
+        {
+          kind: "paragraph",
+          text: "You do not need to wait for a perfect Monday. Consider a conversation if holiday weight has not come off after a couple of weeks of normal eating, if diets have stalled before, or if you want medical oversight instead of another app or cleanse.",
+        },
+        {
+          kind: "paragraph",
+          text: "Medical weight loss is not appropriate for everyone. Pregnancy, certain medical conditions, and some medications change what is safe. That is another reason to start with an exam and history rather than ordering a product online.",
+        },
+        {
+          kind: "paragraph",
+          text: "If you want help sorting out a realistic plan for January, contact Genesis Integrative Medicine in Geneva and ask about medical weight loss. Bring a short list of what changed over the holidays, what you have already tried, and any pain or health issues that affect how you move.",
+        },
+      ],
+    },
+  ],
+  cta: {
+    kicker: "Ready when you are",
+    heading: "Talk with our Geneva team",
+    body: "If holiday weight gain has lingered and you want a medically supervised plan, we can review your history and talk through next steps.",
+    primary: { label: "Book an Appointment", href: "/book-now/" },
+  },
+  meta: {
+    title: "Medical Weight Loss After the Holidays in Geneva",
+    description:
+      "Holiday weight gain does not have to lead to another crash diet. Learn how medical weight loss in Geneva, IL can help you reset with a supervised plan.",
+    canonical: "https://genesisintegrativemed.com/blog/medical-weight-loss-after-the-holidays-geneva/",
+    ogImage: "https://genesisintegrativemed.com/images/blog/medical-weight-loss-options-in-geneva-il-explained.jpg",
+  },
+};
+
 export const BLOG_POST_CONTENT: Readonly<Record<string, BlogPostContent>> = {
+  [MEDICAL_WEIGHT_LOSS_AFTER_HOLIDAYS_POST.slug]: MEDICAL_WEIGHT_LOSS_AFTER_HOLIDAYS_POST,
   [STOP_DAILY_HABITS_JOINT_PAIN_POST.slug]: STOP_DAILY_HABITS_JOINT_PAIN_POST,
   [PRP_CANDIDATES_ARTHRITIS_SPORTS_POST.slug]: PRP_CANDIDATES_ARTHRITIS_SPORTS_POST,
   [MEDICAL_WEIGHT_LOSS_OPTIONS_GENEVA_POST.slug]: MEDICAL_WEIGHT_LOSS_OPTIONS_GENEVA_POST,

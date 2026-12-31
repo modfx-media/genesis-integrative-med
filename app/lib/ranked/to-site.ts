@@ -4,6 +4,7 @@ import type { BlogPostData } from './types'
 import { isRemoteImage, POSTS_PER_PAGE, type BlogPost } from '@/app/lib/blog-content'
 import type { BlogPostContent } from '@/app/lib/blog-post-content'
 import { listPublishedCmsCards } from '@/lib/cms/blog-posts'
+import { isRedirectedBlogSlug } from '@/lib/legacy-redirects'
 
 function categoryFromTitle(title: string): string {
   const t = title.toLowerCase()
@@ -100,7 +101,7 @@ export async function getBlogListing(): Promise<BlogPost[]> {
   for (const card of cmsCards) {
     if (!bySlug.has(card.slug)) bySlug.set(card.slug, card)
   }
-  return [...bySlug.values()].sort(
-    (a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug),
-  )
+  return [...bySlug.values()]
+    .filter((post) => !isRedirectedBlogSlug(post.slug))
+    .sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug))
 }
